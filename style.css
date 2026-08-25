@@ -1,9 +1,16 @@
 :root{
-    --color_1:;
-    --color_2:;
-    --color_3:;
-    --color_4:;
-    --color_5:;
+    --color_1:#ffffff;
+    --color_2:rgb(0, 255, 255);
+    --color_3:rgb(0, 162, 255);
+    --color_4:rgb(174, 0, 255);
+    --color_5:rgb(230, 0, 255);
+
+    --border_radius_standard:10px;
+
+    --font_1:Amiko;
+    --font_2:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    --opacity_value:0.3;
 }
 
 body{
@@ -11,13 +18,249 @@ body{
     margin: 0;
     padding: 0;
 
+    background-image: url(media/bakgrund_bild_2.jpeg);
+    background-repeat: no-repeat ;
+    background-position: center;
+    background-size: 220vh;
+    
+    
 }
 
-header{}
+main{
+    
+    display: flex;
 
-main{}
+    width: 100vw;
+    height: 140vh;
 
-footer{}
+    justify-content: center;
+    align-items: start;
+
+    background-image: linear-gradient(to bottom right, rgb(0, 255, 255, var(--opacity_value)), rgb(0, 162, 255, var(--opacity_value)), rgb(174, 0, 255, var(--opacity_value)), rgb(230, 0, 255, var(--opacity_value)));
+
+
+}
+
+#main_container{
+
+    display: flex;
+
+    width: 70rem;
+    height: 85rem;
+
+    flex-direction: column;
+
+    justify-content: start ;
+    align-items: center ;
+
+    margin-top: 5vh;
+
+}
+
+#main_container_top_section{
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    height: 13%;
+    
+
+}
+
+
+#main_container_middle_section{ 
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    height: 10%;
+
+    
+
+}
+
+#main_container_bottom_section{
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    height: 70%;
+
+    
+
+    margin-top: 5%;
+
+
+}
+
+#name_box{
+
+    display: flex;
+    
+    width: 37%;
+    height: 85%;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-direction: column;
+
+
+}
+
+#name_box h1{
+
+    font-size: 3rem;
+    line-height: 3rem;
+
+    font-family: var(--font_1);
+
+    margin: 0;
+}
+
+
+#middle_line{
+
+    width: 1%;
+    height: 75%;
+
+    background-color: black;
+
+}
+
+#top_basic_info_box{
+
+    display: flex;
+    
+    width: 58%;
+    height: 85%;
+
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+#top_basic_info_box h1{
+
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+
+    font-family: var(--font_1);
+
+    margin: 0;
+
+}
+
+.middle_basic_information_boxes{
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    flex-direction: column;
+
+    width: 30%;
+    height: 85%;
+
+    
+}
+
+.middle_basic_information_boxes h2{
+
+    font-family: var(--font_2);
+
+    font-size: 1.7rem;
+
+    margin: 0;
+
+}
+
+.bottom_box_sub_sections{
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    height: 30%;
+
+}
+
+.bottom_box_sub_sections_picuture{
+
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+
+
+    background-color: white;
+    
+
+}
+
+.bottom_box_sub_sections_picuture_wrap{
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 25%;
+    height: 94%;
+
+    background-image: linear-gradient(to bottom right, var(--color_2), var(--color_3), var(--color_4), var(--color_5));
+
+}
+
+.bottom_box_sub_sections_text{
+
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+
+    background-color: white;
+    
+}
+
+.bottom_box_sub_sections_text_wrap{
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 65%;
+    height: 94%;
+
+
+    background-image: linear-gradient(to bottom right, var(--color_2), var(--color_3), var(--color_4), var(--color_5));
+
+}
+
+
+
+@font-face {
+    font-family: Amiko;
+    src: url(media/Amiko-Regular.ttf);
+}
+
+@font-face {
+    font-family: Amiko;
+    src: url(media/Amiko-Bold.ttf);
+    font-weight: bold;
+}
 
 @media only screen and (max-width: 320px){
 
