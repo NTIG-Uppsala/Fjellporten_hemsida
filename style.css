@@ -130,7 +130,7 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 60%;
+    height: 65%;
 
     min-width: fit-content;
 
@@ -253,25 +253,8 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 30%;
+    height: 33%;
 
-}
-
-.bottom_box_sub_sections_text_containser h1{
-
-    font-size: 3rem;
-    margin: 0;
-
-    margin-top: 2%;
-
-}
-
-.bottom_box_sub_sections_text_containser p{
-
-    font-size: 2rem;
-    margin: 0;
-
-    margin-top: 2%;
 }
 
 .bottom_box_sub_sections_text_containser{
@@ -281,10 +264,10 @@ main{
     justify-content: center;
     align-items: center;
 
-    flex-direction: column;
+    flex-direction: row;
 
     width: 95%;
-    height: 94%;
+    height: 98%;
 
     background-color: white;
 
@@ -293,6 +276,131 @@ main{
     box-shadow: 5px 5px 10px  rgb(0, 0, 0, 0.5)
 
 }
+
+.bottom_box_sub_sections_text_containser h1{
+
+    font-size: 3rem;
+
+    font-family: var(--font_2);
+
+    margin: 0;
+   
+
+}
+
+.bottom_box_sub_sections_text_containser p{
+
+    font-size: 2rem;
+
+    font-family: var(--font_2);
+
+    margin: 0;
+
+}
+
+#bottom_box_sub_sections_main_text_and_title_container{
+
+    width: 70%;
+    height: 100%;
+
+
+}
+
+#bottom_box_sub_sections_title_containser{
+
+    display: flex;
+
+    width: 100%;
+    height: 30%;
+
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+#bottom_box_sub_sections_title_buffer{
+
+    width: 40%;
+    height: 100%;
+
+}
+
+#bottom_box_sub_sections_main_text_containser{
+
+    display: flex;
+
+    width: 100%;
+    height: 70%;
+
+    align-items: center;
+    justify-content: center;
+    
+ 
+}
+
+#bottom_box_sub_sections_main_text_containser p{
+
+    margin-left: 10%;
+
+    font-size: 1.6rem;
+}
+
+.bottom_box_sub_sections_price_containsers{
+
+    display: flex;
+
+    font-weight: bold;
+
+    width: 30%;
+    height: 100%;
+
+    align-items: center;
+    justify-content: start;
+
+    background-repeat: no-repeat;
+    background-size: 20rem;
+    
+}
+
+
+.sub_bottom_box_sub_sections_price_text_containsers{
+
+    display: flex;
+
+    width: 87%;
+    height: 100%;
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sub_bottom_box_sub_sections_price_text_containsers p{
+
+    color: #ffffff;
+    font-size: 1.8rem;
+
+}
+
+#top_price_banner_picture{
+
+    background-image: url(media/Prisbild_1.png);
+}
+
+#middle_price_banner_picture{
+
+    background-image: url(media/Prisbild_2.png);
+}
+
+#bottom_price_banner_picture{
+
+   background-image: url(media/Prisbild_3.png);
+
+}
+
+
 
 @font-face {
     font-family: Amiko;
@@ -307,7 +415,7 @@ main{
 
 
 
-@media only screen and (max-width: 1000px){
+@media only screen and (max-width: 1150px){
 
     #main_container{
 
@@ -374,7 +482,7 @@ main{
 
 }
 
-@media only screen and (max-width: 920px){
+@media only screen and (max-width: 1100px){
 
     hr{
         width: 45%;
@@ -393,7 +501,6 @@ main{
    #sub_main_container_middle_section{
 
         flex-direction: column;
-
         height: 40%;
 
    } 
