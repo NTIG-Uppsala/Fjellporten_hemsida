@@ -5,7 +5,7 @@
     --color_4:rgb(174, 0, 255);
     --color_5:rgb(230, 0, 255);
 
-    --border_radius_standard:10px;
+    --border_radius_standard:5px;
 
     --font_1:Amiko;
     --font_2:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -18,13 +18,18 @@ body{
     margin: 0;
     padding: 0;
 
-    background-image: url(media/bakgrund_bild_2.jpeg);
+    background-image: url(media/bakgrund_bild_ferg.jpeg);
     background-repeat: no-repeat ;
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
     
-    
+}
+
+hr{
+
+    display: none;
+
 }
 
 main{
@@ -36,12 +41,10 @@ main{
     min-height: 140vh;
     height: 100%;
 
-
-
     justify-content: center;
     align-items: start;
 
-    background-image: linear-gradient(to bottom right, rgb(0, 255, 255, var(--opacity_value)), rgb(0, 162, 255, var(--opacity_value)), rgb(174, 0, 255, var(--opacity_value)), rgb(230, 0, 255, var(--opacity_value)));
+    /* background-image: linear-gradient(to bottom right, rgb(0, 255, 255, var(--opacity_value)), rgb(0, 162, 255, var(--opacity_value)), rgb(174, 0, 255, var(--opacity_value)), rgb(230, 0, 255, var(--opacity_value))); */
     background-attachment: fixed;
 
     background-repeat: repeat-x;
@@ -50,21 +53,45 @@ main{
 
 #main_container{
 
+    display: flex; 
+
+    width: 85rem;
+    height: 90rem;
+
+    justify-content: start;
+    align-items: center;
+
+    flex-direction: column;
+
+    background-color: white;
+
+    margin-top: 5vh;
+
+    border-radius: var(--border_radius_standard);
+}
+
+#flag_box{
+
+    width: 70rem;
+    height: 7rem;
+}
+
+#sub_main_container{
+
     display: flex;
 
     width: 70rem;
-    height: 85rem;
+    height: 70rem;
 
     flex-direction: column;
 
     justify-content: start ;
-    align-items: center ;
-
-    margin-top: 5vh;
+    align-items: center;
 
 }
 
-#main_container_top_section{
+
+#sub_main_container_top_section{
 
     display: flex;
 
@@ -72,13 +99,14 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 13%;
-    
+    height: 20%;
+
+    min-width: fit-content;
 
 }
 
 
-#main_container_middle_section{ 
+#sub_main_container_middle_section{ 
 
     display: flex;
 
@@ -86,13 +114,13 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 10%;
+    height: 15%;
 
-    
+    min-width: fit-content;  
 
 }
 
-#main_container_bottom_section{
+#sub_main_container_bottom_section{
 
     display: flex;
 
@@ -102,13 +130,11 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 70%;
+    height: 60%;
 
-    
+    min-width: fit-content;
 
     margin-top: 5%;
-
-
 }
 
 #name_box{
@@ -123,7 +149,10 @@ main{
 
     flex-direction: column;
 
+    min-width: fit-content;
 
+    /* background-color: darkblue; */
+    
 }
 
 #name_box h1{
@@ -139,7 +168,7 @@ main{
 
 #middle_line{
 
-    width: 1%;
+    width: 1.5%;
     height: 75%;
 
     background-color: black;
@@ -149,13 +178,14 @@ main{
 #top_basic_info_box{
 
     display: flex;
+
+    flex-wrap: wrap;
     
-    width: 58%;
+    width: 90%;
     height: 85%;
 
     justify-content: center;
     align-items: center;
-
 
 }
 
@@ -170,6 +200,20 @@ main{
 
 }
 
+#top_basic_info_and_line_box{
+
+    display: flex;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    height: 100%;
+    width: 63%;
+
+    /* background-color: aquamarine; */
+
+}
+
 .middle_basic_information_boxes{
 
     display: flex;
@@ -180,7 +224,13 @@ main{
     flex-direction: column;
 
     width: 30%;
-    height: 85%;
+    height: 95%;
+
+    background-color: #ffffff;
+
+    box-shadow: 5px 5px 10px  rgb(0, 0, 0, 0.5);
+
+    border-radius: var(--border_radius_standard);
 
     
 }
@@ -207,54 +257,7 @@ main{
 
 }
 
-.bottom_box_sub_sections_picuture{
-
-    width: calc(100% - 10px);
-    height: calc(100% - 10px);
-
-
-    background-color: white;
-
-    border-radius: 5px;
-    
-
-}
-
-.bottom_box_sub_sections_picuture_wrap{
-
-    display: flex;
-
-    justify-content: center;
-    align-items: center;
-
-    width: 25%;
-    height: 94%;
-
-    background-image: linear-gradient(to bottom right, var(--color_2), var(--color_3), var(--color_4), var(--color_5));
-
-    border-radius: 10px;
-
-}
-
-.bottom_box_sub_sections_text{
-
-    display: flex;
-
-    justify-content: start;
-    align-items: center;
-
-    flex-direction: column;
-
-    width: calc(100% - 10px);
-    height: calc(100% - 10px);
-
-    background-color: white;
-    
-    border-radius: 5px;
-    
-}
-
-.bottom_box_sub_sections_text h1{
+.bottom_box_sub_sections_text_containser h1{
 
     font-size: 3rem;
     margin: 0;
@@ -263,32 +266,33 @@ main{
 
 }
 
-.bottom_box_sub_sections_text p{
+.bottom_box_sub_sections_text_containser p{
 
     font-size: 2rem;
     margin: 0;
 
-    margin-top: 7%;
+    margin-top: 2%;
 }
 
-.bottom_box_sub_sections_text_wrap{
+.bottom_box_sub_sections_text_containser{
 
     display: flex;
 
     justify-content: center;
     align-items: center;
 
-    width: 65%;
+    flex-direction: column;
+
+    width: 95%;
     height: 94%;
 
-
-    background-image: linear-gradient(to bottom right, var(--color_2), var(--color_3), var(--color_4), var(--color_5));
+    background-color: white;
 
     border-radius: var(--border_radius_standard);
 
+    box-shadow: 5px 5px 10px  rgb(0, 0, 0, 0.5)
+
 }
-
-
 
 @font-face {
     font-family: Amiko;
@@ -301,18 +305,181 @@ main{
     font-weight: bold;
 }
 
-@media only screen and (max-width: 320px){
+
+
+@media only screen and (max-width: 1000px){
+
+    #main_container{
+
+        height: 100rem;
+
+    }
+
+    #sub_main_container{
+
+        height: 90rem;
+
+    }
+
+    #sub_main_container_top_section{
+
+        flex-direction: column;
+
+        height: 20%;
+
+    }
+
+    #sub_main_container_bottom_section{
+
+        margin: 0;
+    }
+
+    #name_box{
+
+        height: 30%;
+
+    }
+
+    #top_basic_info_and_line_box{
+
+        flex-direction: column;
+        width: 40%;
+        height: 50%;
+
+    }
+
+    #middle_line{
+
+        width: 100%;
+        height: 0.3rem;
+
+        min-width: 22rem;
+
+    }
+
+    #top_basic_info_box{
+
+        min-width: 20rem;
+
+    }
+
+    #top_basic_info_box h1{
+
+        font-size: 1.4rem;
+        line-height: 1.4rem;
+
+        text-align: center;
+
+    }
+
+}
+
+@media only screen and (max-width: 920px){
+
+    hr{
+        width: 45%;
+        height: 0.3rem;
+
+        display: block;
+
+        background-color: black;
+
+        border: none;
+
+        min-width: 17rem;
+
+    }
+
+   #sub_main_container_middle_section{
+
+        flex-direction: column;
+
+        height: 40%;
+
+   } 
+
+   #top_basic_info_box h1{
+
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+
+   }
+
+   .middle_basic_information_boxes{
+    
+        width: 70%;
+
+   }
+
+   .middle_basic_information_boxes h2{
+
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+
+   }
+
+   .bottom_box_sub_sections_text_containser{
+
+        width: 50%;
+
+   }
+
+   .bottom_box_sub_sections_text_containser h1{
+
+        font-size: 2rem;
+
+   }
+
+   .bottom_box_sub_sections_text_containser p{
+
+        font-size: 1.5rem;
+
+   }
+
 
 
 }
 
-@media only screen and (max-width: 770px){
+@media only screen and (max-width: 430px){
+
+    #sub_main_container_middle_section{
+        
+        height: 30%;
+    }
+
+    #name_box h1{
+
+        font-size: 2rem;
+
+    }
+
+    hr{
+
+        min-width: 13rem;
+    
+    }
+
+    #middle_line{
+
+        width: 10%;
+        min-width: 16rem;
+
+    }
+
+    #top_basic_info_box{
+
+        min-width: 15rem;
+
+    }
+
+
+
+    .middle_basic_information_boxes h2{
+
+        font-size: 1.2rem;
+        line-height: 1.2rem;
+
+    }
 
 
 }
-
-@media only screen and (max-width: 1440px){
-
-
-}
-
