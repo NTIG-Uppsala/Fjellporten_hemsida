@@ -23,6 +23,9 @@ body{
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
+
+    overflow-y: scroll;
+    overflow-x: hidden;
     
 }
 
