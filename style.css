@@ -267,7 +267,7 @@ main{
 }
 
 /* Innehåller produkt titeln. texten och priset */
-.bottom_box_sub_sections_text_containser{ 
+.bottom_box_sub_sections_product_containers{ 
 
     display: flex;
 
@@ -287,7 +287,7 @@ main{
 
 }
 
-.bottom_box_sub_sections_text_containser h1{ 
+.bottom_box_sub_sections_product_containers h1{ 
 
     font-size: 3rem;
 
@@ -297,7 +297,7 @@ main{
    
 }
 
-.bottom_box_sub_sections_text_containser p{
+.bottom_box_sub_sections_product_containers p{
 
     font-size: 2rem;
 
@@ -308,14 +308,14 @@ main{
 }
 
 /* Innehåller både lådorna för titeln och texten */
-#bottom_box_sub_sections_main_text_and_title_container{ 
+.bottom_box_sub_sections_main_text_and_title_containers{ 
 
     width: 70%;
     height: 100%;
 
 }
 
-#bottom_box_sub_sections_title_containser{ 
+.bottom_box_sub_sections_title_containers{ 
 
     display: flex;
 
@@ -327,15 +327,15 @@ main{
 
 }
 
-/* En buffert på venstra sidan så att produkt titlarna blir centrerade */
-#bottom_box_sub_sections_title_buffer{ 
+/* En buffert på vänstra sidan så att produkt titlarna blir centrerade */
+.bottom_box_sub_sections_title_buffers{ 
 
     width: 40%;
     height: 100%;
 
 }
 
-#bottom_box_sub_sections_main_text_containser{
+.bottom_box_sub_sections_main_product_containers{
 
     display: flex;
 
@@ -347,15 +347,16 @@ main{
     
 }
 
-#bottom_box_sub_sections_main_text_containser p{
+.bottom_box_sub_sections_main_product_containers p{
 
     margin-left: 10%;
 
     font-size: 1.6rem;
+    
 }
 
-/* Bestämmer parametrarna för gradient bakgrunderna, har INTE bakgrunderna skjälv, innehåller en låda för price texten*/
-.bottom_box_sub_sections_price_containsers{  
+/* Bestämmer parametrarna för gradient bakgrunderna, har INTE bakgrunderna själv, innehåller en låda för price texten*/
+.bottom_box_sub_sections_price_containers{
 
     display: flex;
 
@@ -372,7 +373,7 @@ main{
     
 }
 
-.sub_bottom_box_sub_sections_price_text_containsers{
+.sub_bottom_box_sub_sections_price_text_containers{
 
     display: flex;
 
@@ -384,7 +385,7 @@ main{
 
 }
 
-.sub_bottom_box_sub_sections_price_text_containsers p{
+.sub_bottom_box_sub_sections_price_text_containers p{
 
     color: #ffffff;
     font-size: 1.8rem;
@@ -485,12 +486,12 @@ main{
 
     }
 
-    .sub_bottom_box_sub_sections_price_text_containsers{
+    .sub_bottom_box_sub_sections_price_text_containers{
 
         width: 100%;
     }
 
-    .sub_bottom_box_sub_sections_price_text_containsers p{
+    .sub_bottom_box_sub_sections_price_text_containers p{
 
         font-size: 1.5rem;
     }
@@ -564,26 +565,26 @@ main{
 
    }
 
-   .bottom_box_sub_sections_text_containser{
+   .bottom_box_sub_sections_product_containers{
 
         width: 60%;
         height: 90%;
 
    }
 
-   .bottom_box_sub_sections_text_containser h1{
+   .bottom_box_sub_sections_product_containers h1{
 
         font-size: 2rem;
 
    }
 
-   .bottom_box_sub_sections_text_containser p{
+   .bottom_box_sub_sections_product_containers p{
 
         font-size: 1.5rem;
 
    }
 
-   #bottom_box_sub_sections_title_containser{
+   .bottom_box_sub_sections_title_containers{
 
         align-items: center;
 
@@ -591,20 +592,20 @@ main{
 
    }
 
-   #bottom_box_sub_sections_title_containser h1{
+   .bottom_box_sub_sections_title_containers h1{
 
         line-height: 2rem;
 
    }
 
-   #bottom_box_sub_sections_main_text_containser{
+   #bottom_box_sub_sections_main_product_containers{
 
         align-items: start;
 
         height: 75%;
    }
 
-   #bottom_box_sub_sections_main_text_containser p{
+   #bottom_box_sub_sections_main_product_containers p{
 
         height: 80%;
 
@@ -612,14 +613,14 @@ main{
 
    }
 
-   .bottom_box_sub_sections_price_containsers{
+   .bottom_box_sub_sections_price_containers{
 
         background-size: 35rem;
         background-position: center;
 
    }
 
-   .sub_bottom_box_sub_sections_price_text_containsers{
+   .sub_bottom_box_sub_sections_price_text_containers{
 
         width: 100%;
 
@@ -684,7 +685,7 @@ main{
 
     }
 
-    .bottom_box_sub_sections_text_containser{
+    .bottom_box_sub_sections_product_containers{
 
         flex-direction: column;
 
@@ -692,29 +693,29 @@ main{
 
     }
 
-    #bottom_box_sub_sections_main_text_and_title_container{
+    .bottom_box_sub_sections_main_text_and_title_containers{
 
         width: 100%;
         height: 75%;
 
     }
 
-    #bottom_box_sub_sections_title_containser{
+    .bottom_box_sub_sections_title_containers{
 
         width: 100%;
 
     }
 
-    #bottom_box_sub_sections_main_text_containser{
+    #bottom_box_sub_sections_main_product_containers{
 
         align-items: center;
     }
 
-    #bottom_box_sub_sections_title_buffer{
+    .bottom_box_sub_sections_title_buffers{
         width: 0;
     }
 
-    .bottom_box_sub_sections_price_containsers{
+    .bottom_box_sub_sections_price_containers{
 
         background-size: 60rem;
 
@@ -750,7 +751,7 @@ main{
 
         }
 
-        .bottom_box_sub_sections_text_containser{
+        .bottom_box_sub_sections_product_containers{
 
             width: 80%;
             height: 95%;
@@ -763,7 +764,7 @@ main{
 
         }
 
-        #bottom_box_sub_sections_title_containser{
+        .bottom_box_sub_sections_title_containers{
 
             align-items: end;
 
@@ -771,7 +772,7 @@ main{
 
         }
 
-        #bottom_box_sub_sections_main_text_containser{
+        #bottom_box_sub_sections_main_product_containers{
 
             height: 85%;
         }
@@ -809,13 +810,13 @@ main{
         }
 
 
-        #bottom_box_sub_sections_main_text_containser{
+        #bottom_box_sub_sections_main_product_containers{
 
             text-align: center;
 
         }
 
-        #bottom_box_sub_sections_main_text_containser p{
+        #bottom_box_sub_sections_main_product_containers p{
 
             font-size: 1.5rem ;
 
@@ -841,14 +842,14 @@ main{
 
         }
 
-        .bottom_box_sub_sections_price_containsers{
+        .bottom_box_sub_sections_price_containers{
             
             height: 15%;
 
 
         }
 
-        #bottom_box_sub_sections_main_text_and_title_container{
+        .bottom_box_sub_sections_main_text_and_title_containers{
 
             height: 85%;
 
