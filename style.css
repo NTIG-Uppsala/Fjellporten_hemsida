@@ -44,7 +44,6 @@ main{
     justify-content: center;
     align-items: start;
 
-    /* background-image: linear-gradient(to bottom right, rgb(0, 255, 255, var(--opacity_value)), rgb(0, 162, 255, var(--opacity_value)), rgb(174, 0, 255, var(--opacity_value)), rgb(230, 0, 255, var(--opacity_value))); */
     background-attachment: fixed;
 
     background-repeat: repeat-x;
@@ -111,7 +110,6 @@ main{
 
 }
 
-
 #sub_main_container_middle_section{ 
 
     display: flex;
@@ -156,8 +154,6 @@ main{
     flex-direction: column;
 
     min-width: fit-content;
-
-    /* background-color: darkblue; */
     
 }
 
@@ -170,7 +166,6 @@ main{
 
     margin: 0;
 }
-
 
 #middle_line{
 
@@ -215,8 +210,6 @@ main{
 
     height: 100%;
     width: 63%;
-
-    /* background-color: aquamarine; */
 
 }
 
@@ -338,7 +331,6 @@ main{
     align-items: center;
     justify-content: center;
     
- 
 }
 
 #bottom_box_sub_sections_main_text_containser p{
@@ -364,7 +356,6 @@ main{
     background-size: 20rem;
     
 }
-
 
 .sub_bottom_box_sub_sections_price_text_containsers{
 
@@ -412,9 +403,7 @@ main{
     font-weight: bold;
 }
 
-
 @media only screen and (max-width: 1360px){
-
 
     #main_container{
 
@@ -517,6 +506,7 @@ main{
     }
 
     hr{
+
         width: 45%;
         height: 0.3rem;
 
@@ -539,8 +529,8 @@ main{
 
    #top_basic_info_box h1{
 
-    font-size: 1.2rem;
-    line-height: 1.2rem;
+        font-size: 1.2rem;
+        line-height: 1.2rem;
 
    }
 
@@ -587,7 +577,7 @@ main{
 
    #bottom_box_sub_sections_title_containser h1{
 
-    line-height: 2rem;
+        line-height: 2rem;
 
    }
 
@@ -609,7 +599,6 @@ main{
    .bottom_box_sub_sections_price_containsers{
 
         background-size: 35rem;
-
         background-position: center;
 
    }
@@ -623,7 +612,6 @@ main{
 }
 
 @media only screen and (max-width: 800px){
-
 
     #main_container{
 
