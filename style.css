@@ -1,9 +1,4 @@
 :root{
-    --color_1:#ffffff;
-    --color_2:rgb(0, 255, 255);
-    --color_3:rgb(0, 162, 255);
-    --color_4:rgb(174, 0, 255);
-    --color_5:rgb(230, 0, 255);
 
     --border_radius_standard:5px;
 
@@ -29,14 +24,8 @@ body{
     
 }
 
-hr{
-
-    display: none;
-
-}
-
 /* Tar upp hela skärmen*/
-main{  
+.window{  
     
     display: flex;
 
@@ -59,8 +48,10 @@ main{
 
     display: flex; 
 
-    width: 85rem;
-    height: 90rem;
+    width: 50rem;
+    height: fit-content;
+
+    min-height: 60rem;
 
     max-width: 100vw;
 
@@ -76,34 +67,10 @@ main{
     border-radius: var(--border_radius_standard);
 }
 
-/* Har just nu inget innehåll, befinner sig över titeln, ska läggas in flaggor för att kunne byta språk */
-#flag_box{ 
-
-    width: 70rem;
-    height: 7rem;
-
-    max-width: 100vw;
-}
  
-/* Innehåller tre sub containers, top, middle, bottom */
-#sub_main_container{
-
-    display: flex;
-
-    width: 70rem;
-    height: 70rem;
-
-    max-width: 100vw;
-
-    flex-direction: column;
-
-    justify-content: start ;
-    align-items: center;
-
-}
 
 /* Innehåller titeln, linjen och övre texten */
-#sub_main_container_top_section{ 
+header{ 
 
     display: flex;
 
@@ -111,122 +78,127 @@ main{
     justify-content: space-evenly;
 
     width: 100%;
-    height: 20%;
+    height: fit-content;
 
-    min-width: fit-content;
+    min-height: 12rem;
 
+    background-color: green;
+
+}
+
+main{ 
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    height: fit-content;
+
+    min-height: 40rem;
 }
 
 /* Innehåller telefon, adress och öppetids rutorna */
-#sub_main_container_middle_section{  
+footer{  
 
     display: flex;
 
     align-items: center;
     justify-content: space-evenly;
 
-    width: 100%;
-    height: 15%;
+    width: 80%;
+    height: fit-content;
 
-    min-width: fit-content;  
-
+    min-height: 8rem;
+    
 }
 
 /* Innehåller de 3 prdukt lådorna */
-#sub_main_container_bottom_section{ 
 
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-    justify-content: space-evenly;
-
-    width: 100%;
-    height: 65%;
-
-    min-width: fit-content;
-
-    margin-top: 5%;
-}
 
 /* Företagsnamnet */
 #name_box{
 
     display: flex;
     
-    width: 37%;
-    height: 85%;
+    width: 35%;
+    height: fit-content;
+
+    min-height: 6rem;
 
     justify-content: space-evenly;
     align-items: center;
 
     flex-direction: column;
+  
+}
 
-    min-width: fit-content;
+#flag_box{
+
+    height: 1rem;
+    width: 100%;
+    
+    background-color: green;
     
 }
 
 #name_box h1{
 
-    font-size: 3rem;
-    line-height: 3rem;
+    font-size: 1.8rem;
+    line-height: 1.8rem;
 
     font-family: var(--font_1);
 
     margin: 0;
+
+    color: #ffffff;
 }
 
 /* Den svarta linjen */
 #middle_line{ 
 
-    width: 1.5%;
-    height: 75%;
+    width: 1%;
+    height: 5rem;
 
-    background-color: black;
+    background-color: white;
 
 }
 
-#top_basic_info_box{
+#header_info_box{
 
     display: flex;
 
     flex-wrap: wrap;
     
-    width: 90%;
-    height: 85%;
+    width: 55%;
+    height: fit-content;
+
+    min-height: 10rem;
 
     justify-content: center;
     align-items: center;
 
 }
 
-#top_basic_info_box h1{
+#header_info_box h2{
 
-    font-size: 2.5rem;
-    line-height: 2.5rem;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
 
     font-family: var(--font_1);
 
     margin: 0;
 
-}
-
-/* Innehåller både basic texten och linjen. Viktig vis sidans responsivitet */
-#top_basic_info_and_line_box{ 
-
-    display: flex;
-
-    justify-content: space-evenly;
-    align-items: center;
-
-    height: 100%;
-    width: 63%;
+    color: #ffffff;
 
 }
+
 
 /* Telefon, adress och öppetid lådorna */
-.middle_basic_information_boxes{ 
+.footer_information_boxes{ 
 
     display: flex;
 
@@ -235,180 +207,23 @@ main{
 
     flex-direction: column;
 
-    width: 30%;
-    height: 95%;
+    width: 50%;
+    height: fit-content;
 
-    background-color: #ffffff;
-
-    box-shadow: 5px 5px 10px  rgb(0, 0, 0, 0.5);
+    min-height: 5rem;
+    
 
     border-radius: var(--border_radius_standard);
  
 }
 
-.middle_basic_information_boxes h2{
+.footer_information_boxes p{
 
     font-family: var(--font_2);
 
-    font-size: 1.7rem;
+    font-size: 1rem;
 
     margin: 0;
-
-}
-
-/* Osyndliga Lådor, tre stycken, innehåller en av de syndliga produktlådorna var*/
-.bottom_box_sub_sections{ 
-
-    display: flex;
-
-    align-items: center;
-    justify-content: space-evenly;
-
-    width: 100%;
-    height: 33%;
-
-}
-
-/* Innehåller produkt titeln. texten och priset */
-.bottom_box_sub_sections_product_containers{ 
-
-    display: flex;
-
-    justify-content: center;
-    align-items: center;
-
-    flex-direction: row;
-
-    width: 95%;
-    height: 98%;
-
-    background-color: white;
-
-    border-radius: var(--border_radius_standard);
-
-    box-shadow: 5px 5px 10px  rgb(0, 0, 0, 0.5)
-
-}
-
-.bottom_box_sub_sections_product_containers h1{ 
-
-    font-size: 3rem;
-
-    font-family: var(--font_2);
-
-    margin: 0;
-   
-}
-
-.bottom_box_sub_sections_product_containers p{
-
-    font-size: 2rem;
-
-    font-family: var(--font_2);
-
-    margin: 0;
-
-}
-
-/* Innehåller både lådorna för titeln och texten */
-.bottom_box_sub_sections_main_text_and_title_containers{ 
-
-    width: 70%;
-    height: 100%;
-
-}
-
-.bottom_box_sub_sections_title_containers{ 
-
-    display: flex;
-
-    width: 100%;
-    height: 30%;
-
-    justify-content: center;
-    align-items: center;
-
-}
-
-/* En buffert på vänstra sidan så att produkt titlarna blir centrerade */
-.bottom_box_sub_sections_title_buffers{ 
-
-    width: 40%;
-    height: 100%;
-
-}
-
-.bottom_box_sub_sections_main_product_containers{
-
-    display: flex;
-
-    width: 100%;
-    height: 70%;
-
-    align-items: center;
-    justify-content: center;
-    
-}
-
-.bottom_box_sub_sections_main_product_containers p{
-
-    margin-left: 10%;
-
-    font-size: 1.6rem;
-    
-}
-
-/* Bestämmer parametrarna för gradient bakgrunderna, har INTE bakgrunderna själv, innehåller en låda för price texten*/
-.bottom_box_sub_sections_price_containers{
-
-    display: flex;
-
-    font-weight: bold;
-
-    width: 30%;
-    height: 100%;
-
-    align-items: center;
-    justify-content: start;
-
-    background-repeat: no-repeat;
-    background-size: 20rem;
-    
-}
-
-.sub_bottom_box_sub_sections_price_text_containers{
-
-    display: flex;
-
-    width: 87%;
-    height: 100%;
-
-    align-items: center;
-    justify-content: center;
-
-}
-
-.sub_bottom_box_sub_sections_price_text_containers p{
-
-    color: #ffffff;
-    font-size: 1.8rem;
-
-}
-
-/* Bestämmer bakgrunden till priserna */
-#top_price_banner_picture{
-
-    background-image: url(media/Prisbild_1.png);
-}
-
-#middle_price_banner_picture{
-
-    background-image: url(media/Prisbild_2.png);
-}
-
-#bottom_price_banner_picture{
-
-   background-image: url(media/Prisbild_3.png);
 
 }
 
@@ -423,440 +238,167 @@ main{
     font-weight: bold;
 }
 
-@media only screen and (max-width: 1360px){
+@media screen and (max-width: 915px){
 
     #main_container{
 
-        width: 70rem;
-        height: 100rem;
+        width: 40rem;
+        
+    }
+
+    #header_info_box h2{
+
+        font-size: 1.3rem;
 
     }
 
-    #sub_main_container{
+    .footer_information_boxes p{
 
-        height: 90rem;
+        font-size: 0.8rem;
 
     }
 
-    #sub_main_container_top_section{
+}
+
+@media screen and (max-width: 750px){
+
+    #main_container{
+
+        width: 30rem;
+        
+    }
+
+    header{
 
         flex-direction: column;
 
-        height: 20%;
-
     }
 
-    #sub_main_container_bottom_section{
+    #header_info_box{
 
-        margin: 0;
-    }
-
-    #name_box{
-
-        height: 30%;
-
-    }
-
-    #top_basic_info_and_line_box{
-
-        flex-direction: column;
-        width: 40%;
-        height: 50%;
-
-    }
-
-    #middle_line{
-
-        width: 100%;
-        height: 0.3rem;
-
-        min-width: 22rem;
-
-    }
-
-    #top_basic_info_box{
-
-        min-width: 20rem;
-
-    }
-
-    #top_basic_info_box h1{
-
-        font-size: 1.4rem;
-        line-height: 1.4rem;
+        min-height: 7rem;
 
         text-align: center;
 
     }
 
-    .sub_bottom_box_sub_sections_price_text_containers{
+    #header_info_box h2{
 
-        width: 100%;
-    }
+        font-size: 1rem;
 
-    .sub_bottom_box_sub_sections_price_text_containers p{
-
-        font-size: 1.5rem;
-    }
-
-}
-
-@media only screen and (max-width: 1100px){
-
-    body{
-
-        background-image: url(media/bakgrund_bild_ferg.jpeg);
-
-    }
-
-    #main_container{
-
-        width: 50rem;
-
-        height: 140rem;
-
-    }
-
-    #sub_main_container{
-
-        width: 50rem;
-
-        height: 130rem;
-
-    }
-
-    hr{
-
-        width: 45%;
-        height: 0.3rem;
-
-        display: block;
-
-        background-color: black;
-
-        border: none;
-
-        min-width: 17rem;
-
-    }
-
-   #sub_main_container_middle_section{
-
-        flex-direction: column;
-        height: 40%;
-
-   } 
-
-   #top_basic_info_box h1{
-
-        font-size: 1.2rem;
-        line-height: 1.2rem;
-
-   }
-
-   .middle_basic_information_boxes{
-    
-        width: 60%;
-        height: 30%;
-
-   }
-
-   .middle_basic_information_boxes h2{
-
-        font-size: 1.5rem;
-        line-height: 1.5rem;
-
-   }
-
-   .bottom_box_sub_sections_product_containers{
-
-        width: 60%;
-        height: 90%;
-
-   }
-
-   .bottom_box_sub_sections_product_containers h1{
-
-        font-size: 2rem;
-
-   }
-
-   .bottom_box_sub_sections_product_containers p{
-
-        font-size: 1.5rem;
-
-   }
-
-   .bottom_box_sub_sections_title_containers{
-
-        align-items: center;
-
-        height: 25%;
-
-   }
-
-   .bottom_box_sub_sections_title_containers h1{
-
-        line-height: 2rem;
-
-   }
-
-   #bottom_box_sub_sections_main_product_containers{
-
-        align-items: start;
-
-        height: 75%;
-   }
-
-   #bottom_box_sub_sections_main_product_containers p{
-
-        height: 80%;
-
-        margin-right: 10%;
-
-   }
-
-   .bottom_box_sub_sections_price_containers{
-
-        background-size: 35rem;
-        background-position: center;
-
-   }
-
-   .sub_bottom_box_sub_sections_price_text_containers{
-
-        width: 100%;
-
-   }
-
-}
-
-@media only screen and (max-width: 800px){
-
-    #main_container{
-
-        width: 40rem;
-
-    }
-
-    #sub_main_container{
-
-        width: 35rem;
-
-    }
-
-    #sub_main_container_middle_section{
-        
-        height: 30%;
-    }
-
-    #name_box h1{
-
-        font-size: 2rem;
-
-    }
-
-    hr{
-
-        min-width: 13rem;
-    
     }
 
     #middle_line{
 
-        width: 10%;
-        min-width: 16rem;
+        height: 0.3rem;
+        width: 60%;
 
     }
 
-    #top_basic_info_box{
+    .footer_information_boxes{
 
-        min-width: 15rem;
+        height: fit-content;
+        min-height: fit-content;
 
-    }
-
-    .middle_basic_information_boxes{
-
-        width: 70%;
+        margin-bottom: 1rem;
 
     }
 
-    .middle_basic_information_boxes h2{
+    .footer_information_boxes p{
 
-        font-size: 1.2rem;
-        line-height: 1.2rem;
-
-    }
-
-    .bottom_box_sub_sections_product_containers{
-
-        flex-direction: column;
-
-        width: 70%;
+        font-size: 0.6rem;
 
     }
 
-    .bottom_box_sub_sections_main_text_and_title_containers{
+    @media screen and (max-width: 550px){
 
-        width: 100%;
-        height: 75%;
+        #main_container{
+
+            width: 23rem;
+
+        }
+
+        footer{
+
+            flex-direction: column;
+
+        }
+
+        #name_box{
+
+            min-height: 4rem;
+
+        }
+
+        #name_box h1{
+
+            font-size: 1.5rem;
+
+        }
+
+        #middle_line{
+
+            height: 0.2rem;
+
+        }
+
+        #header_info_box{
+
+            min-height: 5rem;
+
+        }
+
+        #header_info_box h2{
+
+            font-size: 0.8rem;            
+
+        }
+        
+
+        .footer_information_boxes{
+
+            margin-bottom: 0.5rem;
+
+        }
 
     }
 
-    .bottom_box_sub_sections_title_containers{
+    @media screen and (max-width: 410px){
 
-        width: 100%;
+        #main_container{
+
+            width: 20rem;
+
+        }
+
+        #name_box h1{
+
+            font-size: 1.3rem;
+
+        }
+
+        #header_info_box h2{
+
+            line-height: 1.2rem;
+
+        }
 
     }
-
-    #bottom_box_sub_sections_main_product_containers{
-
-        align-items: center;
-    }
-
-    .bottom_box_sub_sections_title_buffers{
-        width: 0;
-    }
-
-    .bottom_box_sub_sections_price_containers{
-
-        background-size: 60rem;
-
-        width: 100%;
-        height: 25%;
-
-    }  
-
     
-    @media only screen and (max-width: 640px){
+    @media screen and (max-width: 320px){
 
         body{
-            background-image: url(media/bakgrund_bild_ferg.jpeg);
+
+            background-image: none;
+
         }
 
         #main_container{
 
-            width: 30rem;
-            height: 150rem;
+            margin: 0;
 
         }
-
-        #sub_main_container{
-
-            width: 30rem;
-            height: 140rem;
-
-        }
-
-        .middle_basic_information_boxes{
-
-            width: 80%;
-
-        }
-
-        .bottom_box_sub_sections_product_containers{
-
-            width: 80%;
-            height: 95%;
-
-        }
-
-        .bottom_box_sub_sections{
-
-            height: 100%;
-
-        }
-
-        .bottom_box_sub_sections_title_containers{
-
-            align-items: end;
-
-            height: 15%;
-
-        }
-
-        #bottom_box_sub_sections_main_product_containers{
-
-            height: 85%;
-        }
-
-    }
-
-    @media only screen and (max-width: 480px){
-
-        #main_container{
-
-            width: 25rem;
-
-            height: 130rem;
-
-        }
-
-        #sub_main_container{
-
-            width: 25rem;
-
-            height: 120rem;
-
-        }
-
-        #sub_main_container_middle_section{
-
-            height: 20%;
-
-        }
-
-        #sub_main_container_bottom_section{
-
-            height: 60%;
-
-        }
-
-
-        #bottom_box_sub_sections_main_product_containers{
-
-            text-align: center;
-
-        }
-
-        #bottom_box_sub_sections_main_product_containers p{
-
-            font-size: 1.5rem ;
-
-        }
-
-    }
-
-    @media only screen and (max-width: 400px){
-
-        #main_container{
-
-            width: 20rem;
-
-            height: 150rem;
-
-        }
-
-        #sub_main_container{
-
-            width: 20rem;
-
-            height: 140rem;
-
-        }
-
-        .bottom_box_sub_sections_price_containers{
-            
-            height: 15%;
-
-
-        }
-
-        .bottom_box_sub_sections_main_text_and_title_containers{
-
-            height: 85%;
-
-        }   
 
     }
 }
+
