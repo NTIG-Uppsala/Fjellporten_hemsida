@@ -13,7 +13,7 @@ body{
     margin: 0;
     padding: 0;
 
-    background-image: url(media/bakgrund_bild_ferg.jpeg);
+    background-image: url(/media/bakgrund_bild_ferg.jpeg);
     background-repeat: no-repeat ;
     background-position: center;
     background-size: cover;
@@ -229,12 +229,12 @@ footer{
 
 @font-face {
     font-family: Amiko;
-    src: url(media/Amiko-Regular.ttf);
+    src: url(/media/Amiko-Regular.ttf);
 }
 
 @font-face {
     font-family: Amiko;
-    src: url(media/Amiko-Bold.ttf);
+    src: url(/media/Amiko-Bold.ttf);
     font-weight: bold;
 }
 
