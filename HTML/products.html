@@ -11,6 +11,7 @@
 <body>
 
     <div class="window">
+
         <div id="main_container">
 
             <div id="flag_box"></div>
@@ -20,6 +21,7 @@
                     <div id="name_box"> 
 
                         <h1> <i> FJELLPORTENS </i> </h1> 
+
                         <h1> <i> BILUTHYRNING </i></h1>
                     
                     </div>
@@ -35,6 +37,100 @@
                 </header>
 
                 <main>
+
+                        <div class="filter_content_and_button_container">
+
+                            <div class="filter_content_container">
+                                
+                                <div class="select_tags">
+
+                                    <select name="type" id="type_input">
+                                        
+                                        <option value="none">Välj biltyp</option>
+                                        <option value="mindre Bil">Mindre Bil</option>
+                                        <option value="större Bil">Större Bil</option>
+                                        <option value="campervan">Campervan</option>
+                                        <option value="helintegrerad">Helintegrerad</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="select_tags">
+
+                                    <select name="drivmedel" id="drivmedel_input">
+                                        <option value="none">Välj drivmedel</option>
+                                        <option value="bensin">Bensin</option>
+                                        <option value="hybrid">Hybrid</option>
+                                        <option value="el">El</option>
+                                        <option value="diesel">Diesel</option>
+                                        <option value="mildhybrid diesel">Mildhybrid diesel</option>
+                                    </select>
+
+                                </div>
+
+                                <div class="select_tags">
+                                    
+                                    <select name="växellåda" id="vaxellada_input">
+
+                                        <option value="none">Välj växellåda</option>
+                                        <option value="manuell">Manuell</option>
+                                        <option value="automat">Automat</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="select_tags">
+
+                                    <select name="drivning" id="drivning_input">
+
+                                        <option value="none">Välj drivning</option>
+                                        <option value="framhjul">Framhjul</option>
+                                        <option value="awd">AWD</option>
+                                        <option value="permanent_awd">Permanent AWD</option>
+                                        <option value="4WD_lasbar">4WD Låsbar</option>
+
+                                    </select>
+                                    
+                                </div>
+
+                                <div class="select_tags">
+
+                                    <select name="saten" id="saten_input">
+
+
+                                        <option value="none">Välj antal säten</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+                                        <option value="7">7</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="select_tags">
+
+                                    <select name="dorrar" id="dorrar_input">
+
+                                        <option value="none">Välj antal dörrar</option>
+                                        <option value="3">3</option>
+                                        <option value="4">4</option>
+                                        <option value="5">5</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <div class="filter_btn_container">
+
+                                <button>Filter</button>
+
+                            </div>
+
+                        </div>
 
                     <div class="categories_containers">
 
@@ -392,6 +488,7 @@
                 <div class="footer_information_boxes">
 
                     <p>Kurravaaravägen 4,</p>
+
                     <p>98137 Kiruna</p>
 
                 </div>
@@ -399,7 +496,9 @@
                 <div class="footer_information_boxes">
 
                     <p>Öppettider</p>
+
                     <p>9-18 vardagar</p>
+
                     <p>10-16 helger</p>
 
                 </div>
@@ -411,4 +510,5 @@
     </div>
     
 </body>
+
 </html>

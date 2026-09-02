@@ -1,6 +1,9 @@
 :root{
 
         --gradient_1: linear-gradient(to right, rgb(255, 0, 184), rgb(67, 0, 152), rgb(255, 0, 107));
+        --gradient_2: linear-gradient(to right, rgb(64, 219, 162), rgb(0, 177, 92));
+        --product_title_font: Amiko;
+        --font_1: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 
@@ -10,12 +13,12 @@
         display: flex;
         flex-direction: column;
 
-        background-color: aqua;
-
+        font-family: Sans;
         height: fit-content;
-        width: 100%;
+        width: 95%;
 
         min-width: 17rem;
+        min-height: 18rem;
 
         margin-top: 1.5rem;
 
@@ -33,7 +36,11 @@
 
         background-color: purple;
 
-        margin-top: 1rem;
+        min-width: 10rem;
+
+        margin-bottom: 1rem;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
 }
 
@@ -43,10 +50,11 @@
 
     justify-content: center;
     align-items: center;
+    
 
     background-color: white;
 
-    height: 2rem;
+    height: 3rem;
     width: 100%;
 }
 
@@ -76,7 +84,13 @@
 
         display: flex;
 
-        background-color: var(--gradient_1);
+        background-image: var(--gradient_1);
+
+        color: white;
+
+        font-family: var(--product_title_font);
+
+        font-size: 0.9rem;
 
         flex-direction: row;
 
@@ -98,7 +112,7 @@
 
         flex-wrap: wrap;
 
-        background-color: dimgrey;
+        /* background-color: dimgrey; */
 
         height: fit-content;
         width: 100%;
@@ -123,6 +137,82 @@
 
 #small_car2{
 
-        background-image: linear-gradient(to right, rgb(82, 255, 193), rgb(18, 59, 165), rgb(0, 191, 99));
+        background-image: var(--gradient_2)
+
+}
+
+@font-face {
+    font-family: Amiko;
+    src: url(/media/Amiko-Regular.ttf);
+}
+
+@font-face {
+    font-family: Amiko;
+    src: url(/media/Amiko-Bold.ttf);
+    font-weight: bold;
+}
+
+
+
+.filter_content_and_button_container{
+
+
+        display: flex;
+        height: fit-content;
+        
+        position: sticky;
+        top: 0;
+        flex-direction: column;
+        background-color: aqua;
+        justify-content: end;
+
+        /* top: 2rem; */
+
+
+        width: 100%;
+
+}
+
+
+.filter_btn_container{
+
+        display: flex;
+
+        justify-content: end;
+        align-items: center;
+        
+      
+        background-color: red;
+        height: 2rem;
+        width: 100%;
+
+}
+
+.filter_btn_container button{
+
+        background-color: white;
+        font-weight: bold;
+        
+        font-family: var(--font_1);
+        border: none;
+        border-radius: 2px;
+
+        margin-right: 3%;
+        height: 1.5rem;
+        width: 8%;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+}
+
+.filter_content_container{
+
+        display: flex;
+
+        flex-direction: row;
+
+        background-color: grey;
+        height: 5rem;
+        width: 100%;
+        overflow-y: hidden;
 
 }
