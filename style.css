@@ -1,10 +1,4 @@
 :root{
-    --color_1:#ffffff;
-    --color_2:rgb(0, 255, 255);
-    --color_3:rgb(0, 162, 255);
-    --color_4:rgb(174, 0, 255);
-    --color_5:rgb(230, 0, 255);
-
     --border_radius_standard:5px;
 
     --font_1:Amiko;
@@ -27,12 +21,6 @@ body{
     overflow-y: scroll;
     overflow-x: hidden;
     
-}
-
-hr{
-
-    display: none;
-
 }
 
 /* Tar upp hela skärmen*/
@@ -525,20 +513,6 @@ main{
 
     }
 
-    hr{
-
-        width: 45%;
-        height: 0.3rem;
-
-        display: block;
-
-        background-color: black;
-
-        border: none;
-
-        min-width: 17rem;
-
-    }
 
    #sub_main_container_middle_section{
 
@@ -654,12 +628,6 @@ main{
 
         font-size: 2rem;
 
-    }
-
-    hr{
-
-        min-width: 13rem;
-    
     }
 
     #middle_line{
