@@ -40,9 +40,9 @@
 
                         <div class="filter_content_and_button_container">
 
-                            <div class="filter_content_container">
+                            <div id="filter_content_container">
                                 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="type" id="type_input">
                                         
@@ -56,7 +56,7 @@
 
                                 </div>
 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="drivmedel" id="drivmedel_input">
                                         <option selected value="none">Välj drivmedel</option>
@@ -69,7 +69,7 @@
 
                                 </div>
 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
                                     
                                     <select onchange="filter_products()" name="växellåda" id="vaxellada_input">
 
@@ -81,7 +81,7 @@
 
                                 </div>
 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="drivning" id="drivning_input">
 
@@ -96,7 +96,7 @@
                                     
                                 </div>
 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="saten" id="saten_input">
 
@@ -110,7 +110,7 @@
 
                                 </div>
 
-                                <div class="select_tags_containers">
+                                <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="dorrar" id="dorrar_input">
 
@@ -161,11 +161,11 @@
 
                             </div>
 
-                            <div class="filter_btn_container">
+                            <div id="filter_btn_container">
 
 
                                 <button id="moms_btn">Moms</button>
-                                <button>Filter</button>
+                                <button id="filter_btn" onclick="move_btn()">Filter</button>
 
                                 
 
@@ -549,7 +549,11 @@
         </div>
 
     </div>
+
+    
     
 </body>
 <script src="/script/script.js"> </script>
 </html>
+
+<script src="/script/filter_content_transition.js"></script>
