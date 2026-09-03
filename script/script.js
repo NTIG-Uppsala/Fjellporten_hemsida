@@ -1,23 +1,134 @@
-const product_box = document.getElementById("products_container")
+const small_cars_box = document.getElementById("small_cars_container")
+const large_cars_box = document.getElementById("large_cars_container")
+const camper_cars_box = document.getElementById("camper_cars_container")
 
-async function add_products(){
+const typ_input = document.getElementById("type_input")
+const drivmedel_input = document.getElementById("drivmedel_input")
+const vaxellada_input = document.getElementById("vaxellada_input")
+const drivning_input = document.getElementById("drivning_input")
+const saten_input = document.getElementById("saten_input")
+const dorrar_input = document.getElementById("dorrar_input")
 
-    const response = await fetch("products.json")
+const pris_per_dygn_min_input = document.getElementById("price_day_min_input")
+const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
+
+
+async function add_products(filters){
+
+    const response = await fetch("/script/products.json")
     const data = await response.json()
-
-    console.log(data.products)
 
     var products = data.products;
 
-    for (var i = 0; i < products.length; i++) {
+    small_cars_box.innerHTML = ``
+    large_cars_box.innerHTML = ``
+    camper_cars_box.innerHTML = ``
 
-        console.log(products[i].name)
 
-        product_box.innerHTML += `<div class="products"> <p> ${ products[i].Modell} </p> <p> ${ products[i].Typ } </p> </div>`
 
+    if( filters.has_filters === false){
+
+        for (i in products) {
+
+            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="product_title_container"> <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+            if( products[i].typ === "Mindre bil" ){
+
+                small_cars_box.innerHTML +=  car_div
+
+            }
+            
+            else if( products[i].typ === "Större bil" ){
+
+                large_cars_box.innerHTML += car_div
+
+            } else {
+
+                camper_cars_box.innerHTML += car_div
+
+            }
+
+        }
+
+    } else if( filters.has_filters === true){
+
+        for (i in products) {
+
+            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="product_title_container"> <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+
+            if( products[i].typ === filters.typ || filters.typ=== "none" ){
+
+                if( products[i].drivmedel === filters.drivmedel || filters.drivmedel === "none" ){
+
+                    if( products[i].växellåda === filters.vaxellada || filters.vaxellada === "none" ){
+
+                        if( products[i].drivning === filters.drivning || filters.drivning === "none" ){
+
+                            if( products[i].säten === filters.saten || filters.saten === "none" ){
+
+                                if( products[i].dörrar === filters.dorrar || filters.dorrar === "none" ){
+
+                                        if(parseInt(filters.pris_per_dygn_min) <= parseInt(products[i].pris_per_dygn) && parseInt(products[i].pris_per_dygn) <= parseInt(filters.pris_per_dygn_max)){
+
+                                            if( products[i].typ === "Mindre bil" ){
+
+                                                small_cars_box.innerHTML += car_div
+
+                                            }
+                                        
+                                            else if( products[i].typ === "Större bil" ){
+
+                                                large_cars_box.innerHTML += car_div
+
+                                            } else {
+
+                                            camper_cars_box.innerHTML += car_div
+
+                                            }
+
+
+                                        }
+
+                                }     
+
+                    
+                
+                            }
+
+                    
+                
+                        }
+
+                    }
+                
+                }
+                
+            }
+        }
     }
+}
+
+function filter_products(){
+
+
+    var filters = {
+
+            "has_filters": true,
+            "typ": typ_input.value,
+            "drivmedel": drivmedel_input.value,
+            "vaxellada": vaxellada_input.value,
+            "drivning": drivning_input.value,
+            "saten": saten_input.value,
+            "dorrar": dorrar_input.value,
+            "pris_per_dygn_max": pris_per_dygn_max_input.value, 
+            "pris_per_dygn_min": pris_per_dygn_min_input.value
+    }
+
+
+    add_products( filters )
 
 }
 
-
-add_products()
+add_products( { "has_filters": false } )
+                                
