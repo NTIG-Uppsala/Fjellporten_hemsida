@@ -34,6 +34,8 @@
         height: fit-content;
         width: 30%;
 
+        position: relative;
+
         background-color: purple;
 
         min-width: 10rem;
@@ -42,6 +44,19 @@
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
+}
+
+.pop_up{
+
+        width: 30%;
+        height: 30%;
+
+        background-color: white;
+
+        visibility: hidden;
+
+        position: absolute;
+        z-index: 1;
 }
 
 .category_title_container{
@@ -234,3 +249,5 @@
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
 }
+
+
