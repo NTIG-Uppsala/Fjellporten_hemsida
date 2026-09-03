@@ -34,6 +34,8 @@
         height: fit-content;
         width: 30%;
 
+        position: relative;
+
         background-color: purple;
 
         min-width: 10rem;
@@ -42,6 +44,44 @@
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
+}
+
+.pop_up{
+
+        width: 100%;
+        height: fit-content;
+
+        background-color: white;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+        visibility: hidden;
+
+        position: absolute;
+
+        top: 110%;
+
+        z-index: 1;
+
+        text-align: center;
+
+        justify-content: center;
+        align-items: center;
+
+}
+
+.pop_up p{
+
+        font-family: var(--font_1);
+
+        font-size: 1rem;
+        line-height: 0.8rem;
+
+}
+
+.product_info_boxes:hover .pop_up{
+
+        visibility: visible;
 }
 
 .category_title_container{
@@ -309,3 +349,5 @@ p{
         font-size: 2rem;
 
 }
+
+
