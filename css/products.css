@@ -324,6 +324,7 @@
         flex-direction: row;
         overflow-x: none;
         margin-top: 2rem;
+        background-color: white;
 
         justify-content: center;
         text-align: center;
