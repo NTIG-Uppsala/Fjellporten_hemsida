@@ -14,7 +14,7 @@
             "dörrar": "5",
             "markfrigång": "180",
             "bagage": "2 ryggsäckar (55 l)",
-            "förbrukning": "0,52",
+            "förbrukning": "0.52",
             "pris_per_dygn": "545",
             "pris_per_vecka": "2995",
             "självrisk": "12000"
@@ -32,7 +32,7 @@
             "dörrar": "5",
             "markfrigång": "174",
             "bagage": "2 stora + 1liten",
-            "förbrukning": "0,58",
+            "förbrukning": "0.58",
             "pris_per_dygn": "495",
             "pris_per_vecka": "2695",
             "självrisk": "12000"
@@ -50,7 +50,7 @@
             "dörrar": "5",
             "markfrigång": "135",
             "bagage": "2 stora",
-            "förbrukning": "0,38",
+            "förbrukning": "0.38",
             "pris_per_dygn": "595",
             "pris_per_vecka": "3295",
             "självrisk": "12000"
@@ -68,7 +68,7 @@
             "dörrar": "5",
             "markfrigång": "170",
             "bagage": "3 stora",
-            "förbrukning": "0,47",
+            "förbrukning": "0.47",
             "pris_per_dygn": "845",
             "pris_per_vecka": "4695",
             "självrisk": "15000"
@@ -86,7 +86,7 @@
             "dörrar": "5",
             "markfrigång": "220",
             "bagage": "3 stora",
-            "förbrukning": "0,68",
+            "förbrukning": "0.68",
             "pris_per_dygn": "995",
             "pris_per_vecka": "5495",
             "självrisk": "15000"
@@ -98,7 +98,7 @@
             "prisklass": "Premium",
             "modell": "Volvo EX30 Twin Motor",
             "växellåda": "Automat",
-            "drivmedel": "EL",
+            "drivmedel": "El",  
             "drivning": "AWD",
             "säten": "5",
             "dörrar": "5",
@@ -122,7 +122,7 @@
             "dörrar": "5",
             "markfrigång": "214",
             "bagage": "3 stora + 2 små",
-            "förbrukning": "0,72",
+            "förbrukning": "0.72",
             "pris_per_dygn": "795",
             "pris_per_vecka": "4395",
             "självrisk": "12000"
@@ -140,7 +140,7 @@
             "dörrar": "5",
             "markfrigång": "141",
             "bagage": "34 stora + 2 små",
-            "förbrukning": "0,52",
+            "förbrukning": "0.52",
             "pris_per_dygn": "895",
             "pris_per_vecka": "4995",
             "självrisk": "12000"
@@ -158,7 +158,7 @@
             "dörrar": "5",
             "markfrigång": "200",
             "bagage": "2 stora (med 7 säten: 1 liten)",
-            "förbrukning": "0,62",
+            "förbrukning": "0.62",
             "pris_per_dygn": "845",
             "pris_per_vecka": "4695",
             "självrisk": "12000"
@@ -176,7 +176,7 @@
             "dörrar": "5",
             "markfrigång": "210",
             "bagage": "5 stora + 2 små",
-            "förbrukning": "0,57",
+            "förbrukning": "0.57",
             "pris_per_dygn": "1495",
             "pris_per_vecka": "8295",
             "självrisk": "15000"
@@ -194,7 +194,7 @@
             "dörrar": "5",
             "markfrigång": "238",
             "bagage": "3 stora + 2 små",
-            "förbrukning": "0,62",
+            "förbrukning": "0.62",
             "pris_per_dygn": "1795",
             "pris_per_vecka": "9995",
             "självrisk": "18000"
@@ -212,7 +212,7 @@
             "dörrar": "5",
             "markfrigång": "190",
             "bagage": "8 stora + skidor invändigt",
-            "förbrukning": "0,75",
+            "förbrukning": "0.75",
             "pris_per_dygn": "2095",
             "pris_per_vecka": "11495",
             "självrisk": "20000"
@@ -230,7 +230,7 @@
             "dörrar": "4-5",
             "markfrigång": "15",
             "bagage": "Flexibelt lastutrymme, ca 1–2 m³",
-            "förbrukning": "0,7-0,9",
+            "förbrukning": "0.8",
             "pris_per_dygn": "1295",
             "pris_per_vecka": "1695",
             "självrisk": "20000"
@@ -248,7 +248,7 @@
             "dörrar": "3",
             "markfrigång": "17-19",
             "bagage": "Stor bakre garage",
-            "förbrukning": " 0,9-1,1",
+            "förbrukning": " 1.0",
             "pris_per_dygn": "1695",
             "pris_per_vecka": "2195",
             "självrisk": "20000"
@@ -266,7 +266,7 @@
             "dörrar": "4",
             "markfrigång": "20+",
             "bagage": "Bakre last-/förvaringsutrymme, flexibelt",
-            "förbrukning": "0,9-1,1",
+            "förbrukning": "1.0",
             "pris_per_dygn": "2195",
             "pris_per_vecka": "2895",
             "självrisk": "25000"
@@ -284,7 +284,7 @@
             "dörrar": "3",
             "markfrigång": "17-19",
             "bagage": "Stor bakre garage, lastluckor ca 85 × 110–120 cm",
-            "förbrukning": " 1-1,2",
+            "förbrukning": " 1.1",
             "pris_per_dygn": "2395",
             "pris_per_vecka": "3095",
             "självrisk": "25000"

@@ -8,8 +8,7 @@ const vaxellada_input = document.getElementById("vaxellada_input")
 const drivning_input = document.getElementById("drivning_input")
 const saten_input = document.getElementById("saten_input")
 const dorrar_input = document.getElementById("dorrar_input")
-const forbrukning_min_input = document.getElementById("forbrukning_min_input")
-const forbrukning_max_input = document.getElementById("forbrukning_max_input")
+
 const pris_per_dygn_min_input = document.getElementById("price_day_min_input")
 const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
 
@@ -57,6 +56,7 @@ async function add_products(filters){
 
             const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="product_title_container"> <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
 
+
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
                 if( products[i].drivmedel === filters.drivmedel || filters.drivmedel === "none" ){
@@ -65,29 +65,32 @@ async function add_products(filters){
 
                         if( products[i].drivning === filters.drivning || filters.drivning === "none" ){
 
-                            if( products[i].saten === filters.saten || filters.saten === "none" ){
+                            if( products[i].säten === filters.saten || filters.saten === "none" ){
 
-                               if( products[i].dörrar === filters.dorrar || filters.dorrar === "none" ){
+                                if( products[i].dörrar === filters.dorrar || filters.dorrar === "none" ){
 
-                                    if( products[i].typ === "Mindre bil" ){
+                                        if(parseInt(filters.pris_per_dygn_min) <= parseInt(products[i].pris_per_dygn) && parseInt(products[i].pris_per_dygn) <= parseInt(filters.pris_per_dygn_max)){
 
-                                        small_cars_box.innerHTML +=  car_div
+                                            if( products[i].typ === "Mindre bil" ){
 
-                                    }
-                                    
-                                    else if( products[i].typ === "Större bil" ){
+                                                small_cars_box.innerHTML += car_div
 
-                                        large_cars_box.innerHTML += car_div
+                                            }
+                                        
+                                            else if( products[i].typ === "Större bil" ){
 
-                                    } else {
+                                                large_cars_box.innerHTML += car_div
 
-                                        camper_cars_box.innerHTML += car_div
+                                            } else {
 
-                                    }
-                                
-                    
-                
-                                } 
+                                            camper_cars_box.innerHTML += car_div
+
+                                            }
+
+
+                                        }
+
+                                }     
 
                     
                 
@@ -96,8 +99,7 @@ async function add_products(filters){
                     
                 
                         }
-                    
-                
+
                     }
                 
                 }
@@ -119,8 +121,6 @@ function filter_products(){
             "drivning": drivning_input.value,
             "saten": saten_input.value,
             "dorrar": dorrar_input.value,
-            "forbrukning_max": forbrukning_max_input.value,
-            "forbrukning_min": forbrukning_min_input.value,
             "pris_per_dygn_max": pris_per_dygn_max_input.value, 
             "pris_per_dygn_min": pris_per_dygn_min_input.value
     }
@@ -131,3 +131,4 @@ function filter_products(){
 }
 
 add_products( { "has_filters": false } )
+                                
