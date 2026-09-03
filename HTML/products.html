@@ -46,7 +46,7 @@
 
                                     <select onchange="filter_products()" name="type" id="type_input">
                                         
-                                        <option value="none">Välj biltyp</option>
+                                        <option selected value="none">Välj biltyp</option>
                                         <option value="mindre Bil">Mindre Bil</option>
                                         <option value="större Bil">Större Bil</option>
                                         <option value="campervan">Campervan</option>
@@ -59,7 +59,7 @@
                                 <div class="select_tags_containers">
 
                                     <select name="drivmedel" id="drivmedel_input">
-                                        <option value="none">Välj drivmedel</option>
+                                        <option selected value="none">Välj drivmedel</option>
                                         <option value="bensin">Bensin</option>
                                         <option value="hybrid">Hybrid</option>
                                         <option value="el">El</option>
@@ -73,7 +73,7 @@
                                     
                                     <select name="växellåda" id="vaxellada_input">
 
-                                        <option value="none">Välj växellåda</option>
+                                        <option selected value="none">Välj växellåda</option>
                                         <option value="manuell">Manuell</option>
                                         <option value="automat">Automat</option>
 
@@ -85,7 +85,7 @@
 
                                     <select name="drivning" id="drivning_input">
 
-                                        <option value="none">Välj drivning</option>
+                                        <option selected value="none">Välj drivning</option>
                                         <option value="framhjul">Framhjul</option>
                                         <option value="awd">AWD</option>
                                         <option value="permanent_awd">Permanent AWD</option>
@@ -100,7 +100,7 @@
                                     <select name="saten" id="saten_input">
 
 
-                                        <option value="none">Välj antal säten</option>
+                                        <option selected value="none">Välj antal säten</option>
                                         <option value="4">4</option>
                                         <option value="5">5</option>
                                         <option value="7">7</option>
@@ -113,7 +113,7 @@
 
                                     <select name="dorrar" id="dorrar_input">
 
-                                        <option value="none">Välj antal dörrar</option>
+                                        <option selected value="none">Välj antal dörrar</option>
                                         <option value="3">3</option>
                                         <option value="4">4</option>
                                         <option value="5">5</option>
@@ -126,7 +126,7 @@
 
                                     <select name="forbrukning_min" id="forbrukning_min_input">
 
-                                        <option value="none">Välj lägsta förbrukning</option>
+                                        <option selected value="none">Välj lägsta förbrukning</option>
                                         <option value="0.38">0.38 l/mil</option>
                                         <option value="0.5">0.5 l/mil</option>
                                         <option value="0.6">0.6 l/mil</option>
@@ -140,7 +140,7 @@
 
                                     <select name="forbrukning_max" id="forbrukning_max_input">
 
-                                        <option value="none">Välj lägsta förbrukning</option>
+                                        <option selected value="none">Välj lägsta förbrukning</option>
                                         <option value="0.5">0.5 l/mil</option>
                                         <option value="0.6">0.6 l/mil</option>
                                         <option value="0.7">0.7 l/mil</option>
@@ -158,7 +158,7 @@
 
                                     <select name="price_day_min" id="price_day_min_input">
 
-                                        <option value="none">Välj lägsta pris</option>
+                                        <option selected value="none">Välj lägsta pris</option>
                                         <option value="495">495 kr/dygn</option>
                                         <option value="800">800 kr/dygn</option>
                                         <option value="1100">1100 kr/dygn</option>
@@ -173,7 +173,7 @@
 
                                     <select name="price_day_max" id="price_day_max_input">
 
-                                        <option value="none">Välj högsta pris</option>
+                                        <option selected value="none">Välj högsta pris</option>
                                         <option value="800">800 kr/dygn</option>
                                         <option value="1100">1100 kr/dygn</option>
                                         <option value="1400">1400 kr/dygn</option>
@@ -194,7 +194,11 @@
 
                             <div class="filter_btn_container">
 
-                                <button >Filter</button>
+
+                                <button id="moms_btn">Moms</button>
+                                <button>Filter</button>
+
+                                
 
                             </div>
 
@@ -208,7 +212,7 @@
 
                             </div>
 
-                        <div class="smaller_cars_container">
+                        <div class="cars_container">
                         
                             <div class="product_info_boxes">
 
@@ -320,7 +324,7 @@
 
                             </div>
 
-                            <div class="smaller_cars_container">
+                            <div class="cars_container">
 
                                 <div class="product_info_boxes">
 
@@ -432,7 +436,7 @@
 
                             </div>
 
-                        <div class="smaller_cars_container">
+                        <div class="cars_container">
 
                             <div class="product_info_boxes">
 

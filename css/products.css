@@ -102,7 +102,7 @@
 
 }
 
-.smaller_cars_container{
+.cars_container{
 
         display: flex;
 
@@ -217,3 +217,20 @@
 
 }
 
+
+.filter_btn_container #moms_btn{
+
+        background-color: white;
+        font-weight: bold;
+        
+        font-family: var(--font_1);
+        border: none;
+        border-radius: 2px;
+
+        margin-right: 78%;
+        height: 1.5rem;
+        width: 8%;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+}
