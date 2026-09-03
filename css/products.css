@@ -213,6 +213,7 @@
         /* background-color: aqua; */
         justify-content: end;
 
+        z-index: 1;
 
         width: 100%;
 
@@ -223,14 +224,15 @@
 
         display: flex;
 
-        justify-content: end;
+        justify-content: space-between;
         align-items: center;
         
-      
+        
         background-color: white;
         height: 2rem;
         width: 100%;
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
+        min-width:;
 
 }
 
@@ -243,9 +245,9 @@
         border: none;
         border-radius: 2px;
 
-        margin-right: 3%;
         height: 1.5rem;
         width: 8%;
+        min-width: 7%;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 }
@@ -301,6 +303,8 @@
         background-color: white;
         align-items: center;
         text-align: center;
+        border: solid;
+        border-width: 0.01rem;
         
         border-color: lightgray;
         width: 15rem;
@@ -336,7 +340,7 @@
         
         border-color: lightgray;
         width: 40%;
-        min-width: 10rem;
+        min-width: 8rem;
 
         height: 2rem;
 
