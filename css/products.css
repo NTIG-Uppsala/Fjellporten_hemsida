@@ -201,6 +201,8 @@
 
         display: flex;
         height: fit-content;
+
+        background-color: yellow;
         
         position: sticky;
         top: 0;
@@ -219,7 +221,7 @@
 
         display: flex;
 
-        justify-content: space-evenly;
+        justify-content: space-between;
         align-items: center;
         
         
@@ -241,8 +243,7 @@
         border-radius: 2px;
 
         height: 1.5rem;
-        min-width: 7%;
-        width: 8%;
+        width: fit-content;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 }
@@ -279,9 +280,8 @@
         border: none;
         border-radius: 2px;
 
-        margin-right: 78%;
         height: 1.5rem;
-        width: 8%;
+        width: fit-content;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
