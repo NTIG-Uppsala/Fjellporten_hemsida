@@ -11,7 +11,7 @@ body{
     margin: 0;
     padding: 0;
 
-    background-image: url(/media/bakgrund_bild_ferg.jpeg);
+    background-image: url(/media/bakgrund_bild_ferg_compressed.jpg);
     background-repeat: no-repeat ;
     background-position: center;
     background-size: cover;
@@ -82,6 +82,7 @@ header{
 
     background-color: green;
 
+
 }
 
 main{ 
@@ -140,6 +141,9 @@ footer{
     width: 100%;
     
     background-color: green;
+    
+    border-top-left-radius: var(--border_radius_standard) ;
+    border-top-right-radius: var(--border_radius_standard) ;
     
 }
 
