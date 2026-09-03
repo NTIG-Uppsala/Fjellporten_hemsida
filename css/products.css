@@ -90,8 +90,7 @@
 
     justify-content: center;
     align-items: center;
-
-    font-family:var(--font_1);
+    
 
     background-color: white;
 
@@ -113,6 +112,8 @@
     justify-content: center;
     align-items: center;
 
+    font-family: var(--font_1);
+
     background-color: white;
 
     padding: 3%;
@@ -128,7 +129,7 @@
         background-image: var(--gradient_1);
 
         color: white;
-
+        
         font-family: var(--product_title_font);
 
         font-size: 0.9rem;
@@ -207,8 +208,6 @@
         background-color: aqua;
         justify-content: end;
 
-        /* top: 2rem; */
-
 
         width: 100%;
 
@@ -223,7 +222,7 @@
         align-items: center;
         
       
-        background-color: red;
+        background-color: white;
         height: 2rem;
         width: 100%;
 
@@ -251,13 +250,15 @@
 
         flex-direction: row;
 
-        background-color: grey;
+        background-color: rgb(244, 241, 241);
         height: 0rem;
         width: 100%;
         overflow-y: hidden;
 
-        -webkit-transition: 2s;
-        transition: height 2s;
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+        -webkit-transition: 1s;
+        transition: height 1s;
 
 
 }
