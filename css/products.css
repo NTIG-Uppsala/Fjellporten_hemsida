@@ -174,7 +174,7 @@
 }
 
 
-.filter_btn_container{
+#filter_btn_container{
 
         display: flex;
 
@@ -188,7 +188,7 @@
 
 }
 
-.filter_btn_container button{
+#filter_btn_container #filter_btn{
 
         background-color: white;
         font-weight: bold;
@@ -204,21 +204,25 @@
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 }
 
-.filter_content_container{
+#filter_content_container{
 
         display: flex;
 
         flex-direction: row;
 
         background-color: grey;
-        height: 5rem;
+        height: 0rem;
         width: 100%;
         overflow-y: hidden;
+
+        -webkit-transition: 2s;
+        transition: height 2s;
+
 
 }
 
 
-.filter_btn_container #moms_btn{
+#filter_btn_container #moms_btn{
 
         background-color: white;
         font-weight: bold;
