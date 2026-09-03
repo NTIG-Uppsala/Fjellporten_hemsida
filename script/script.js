@@ -1,3 +1,4 @@
+
 const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
@@ -15,10 +16,14 @@ const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
 
 async function add_products(filters){
 
+    // Hämtar information från json
+
     const response = await fetch("/script/products.json")
     const data = await response.json()
 
     var products = data.products;
+
+    // Tömmer några divar
 
     small_cars_box.innerHTML = ``
     large_cars_box.innerHTML = ``
@@ -56,7 +61,6 @@ async function add_products(filters){
 
             const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
 
-
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
                 if( products[i].drivmedel === filters.drivmedel || filters.drivmedel === "none" ){
@@ -83,7 +87,7 @@ async function add_products(filters){
 
                                             } else {
 
-                                            camper_cars_box.innerHTML += car_div
+                                                camper_cars_box.innerHTML += car_div
 
                                             }
 
