@@ -29,12 +29,12 @@ async function add_products(filters){
     large_cars_box.innerHTML = ``
     camper_cars_box.innerHTML = ``
 
-
+    // när funtionen kallas första gången är filters false, och filters är ej igång.
 
     if( filters.has_filters === false){
 
         for (i in products) {
-
+            // Innehåller rutona med modellnamn och pris sammt hover pop-upsen
             const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
 
             if( products[i].typ === "Mindre bil" ){
@@ -58,9 +58,9 @@ async function add_products(filters){
     } else if( filters.has_filters === true){
 
         for (i in products) {
-
+            // Innehåller rutona med modellnamn och pris sammt hover pop-upsen
             const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
-
+            // Släpper bara igeom de produkter som upfyller alla kriterier
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
                 if( products[i].drivmedel === filters.drivmedel || filters.drivmedel === "none" ){
@@ -114,8 +114,8 @@ async function add_products(filters){
 }
 
 function filter_products(){
-
-
+    
+    // Alla parametrar som krävs för hemsidas filtrering
     var filters = {
 
             "has_filters": true,
@@ -128,7 +128,6 @@ function filter_products(){
             "pris_per_dygn_max": pris_per_dygn_max_input.value, 
             "pris_per_dygn_min": pris_per_dygn_min_input.value
     }
-
 
     add_products( filters )
 
