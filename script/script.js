@@ -4,7 +4,7 @@ const camper_cars_box = document.getElementById("camper_cars_container")
 
 const typ_input = document.getElementById("type_input")
 const drivmedel_input = document.getElementById("drivmedel_input")
-const växellåda_input = document.getElementById("vaxellada_input")
+const vaxellada_input = document.getElementById("vaxellada_input")
 const drivning_input = document.getElementById("drivning_input")
 const saten_input = document.getElementById("saten_input")
 const dorrar_input = document.getElementById("dorrar_input")
@@ -61,7 +61,7 @@ async function add_products(filters){
 
                 if( products[i].drivmedel === filters.drivmedel || filters.drivmedel === "none" ){
 
-                    if( products[i].vaxellada === filters.vaxellada || filters.vaxellada === "none" ){
+                    if( products[i].växellåda === filters.vaxellada || filters.vaxellada === "none" ){
 
                         if( products[i].drivning === filters.drivning || filters.drivning === "none" ){
 
@@ -115,7 +115,7 @@ function filter_products(){
             "has_filters": true,
             "typ": typ_input.value,
             "drivmedel": drivmedel_input.value,
-            "vaxellada": växellåda_input.value,
+            "vaxellada": vaxellada_input.value,
             "drivning": drivning_input.value,
             "saten": saten_input.value,
             "dorrar": dorrar_input.value,
