@@ -165,7 +165,7 @@
         position: sticky;
         top: 0;
         flex-direction: column;
-        background-color: aqua;
+        /* background-color: aqua; */
         justify-content: end;
 
 
@@ -185,6 +185,7 @@
         background-color: white;
         height: 2rem;
         width: 100%;
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
 
 }
 
@@ -210,7 +211,10 @@
 
         flex-direction: row;
 
-        background-color: rgb(244, 241, 241);
+        flex-wrap: wrap;
+
+        justify-content: center;
+        background-color: white;
         height: 0rem;
         width: 100%;
         overflow-y: hidden;
@@ -238,5 +242,70 @@
         width: 8%;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+}
+
+#select_tags_containers select{
+
+        display: flex;
+        
+        flex-wrap: wrap;
+        flex-direction: row;
+        overflow-x: none;
+
+        
+        align-items: center;
+        text-align: center;
+        
+        border-color: lightgray;
+        width: 15rem;
+
+        height: 2rem;
+
+        z-index: 1;
+}
+
+.interval_select_tags_containers{
+        
+        display: flex;
+
+        flex-direction: row;
+
+        justify-content: space-between;
+
+        width: 50%;
+}
+
+
+.interval_select_tags_containers select{
+
+        display: flex;
+        
+        flex-direction: row;
+        overflow-x: none;
+        margin-top: 2rem;
+
+        justify-content: center;
+        text-align: center;
+        
+        border-color: lightgray;
+        width: 40%;
+        min-width: 10rem;
+
+        height: 2rem;
+
+}
+
+#select_tags_containers{
+
+        display: flex;
+
+        overflow-x: none;
+        flex-wrap: wrap;
+}
+
+p{
+        
+        font-size: 2rem;
 
 }
