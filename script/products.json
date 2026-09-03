@@ -16,8 +16,8 @@
             "bagage": "2 ryggsäckar (55 l)",
             "förbrukning": "0,52",
             "pris_per_dygn": "545",
-            "pris_per_vecka": "2 995",
-            "självrisk": "12 000"
+            "pris_per_vecka": "2995",
+            "självrisk": "12000"
         },
 
         {
@@ -31,11 +31,11 @@
             "säten": "5",
             "dörrar": "5",
             "markfrigång": "174",
-            "bagage": "2 stora + 1 liten",
+            "bagage": "2 stora + 1liten",
             "förbrukning": "0,58",
             "pris_per_dygn": "495",
-            "pris_per_vecka": "2 695",
-            "självrisk": "12 000"
+            "pris_per_vecka": "2695",
+            "självrisk": "12000"
         },
 
         {
@@ -52,8 +52,8 @@
             "bagage": "2 stora",
             "förbrukning": "0,38",
             "pris_per_dygn": "595",
-            "pris_per_vecka": "3 295",
-            "självrisk": "12 000"
+            "pris_per_vecka": "3295",
+            "självrisk": "12000"
         },
 
         {
@@ -70,8 +70,8 @@
             "bagage": "3 stora",
             "förbrukning": "0,47",
             "pris_per_dygn": "845",
-            "pris_per_vecka": "4 695",
-            "självrisk": "15 000"
+            "pris_per_vecka": "4695",
+            "självrisk": "15000"
         },
 
         {
@@ -88,8 +88,8 @@
             "bagage": "3 stora",
             "förbrukning": "0,68",
             "pris_per_dygn": "995",
-            "pris_per_vecka": "5 495",
-            "självrisk": "15 000"
+            "pris_per_vecka": "5495",
+            "självrisk": "15000"
         },
 
         {
@@ -106,8 +106,8 @@
             "bagage": "2 stora",
             "förbrukning": "460 km WLTP (ca 300 km vinter)",
             "pris_per_dygn": "895",
-            "pris_per_vecka": "4 995",
-            "självrisk": "15 000"
+            "pris_per_vecka": "4995",
+            "självrisk": "15000"
         },
 
         {
@@ -124,8 +124,8 @@
             "bagage": "3 stora + 2 små",
             "förbrukning": "0,72",
             "pris_per_dygn": "795",
-            "pris_per_vecka": "4 395",
-            "självrisk": "12 000"
+            "pris_per_vecka": "4395",
+            "självrisk": "12000"
         },
 
         {
@@ -142,8 +142,8 @@
             "bagage": "34 stora + 2 små",
             "förbrukning": "0,52",
             "pris_per_dygn": "895",
-            "pris_per_vecka": "4 995",
-            "självrisk": "12 000"
+            "pris_per_vecka": "4995",
+            "självrisk": "12000"
         },
 
         {
@@ -160,8 +160,8 @@
             "bagage": "2 stora (med 7 säten: 1 liten)",
             "förbrukning": "0,62",
             "pris_per_dygn": "845",
-            "pris_per_vecka": "4 695",
-            "självrisk": "12 000"
+            "pris_per_vecka": "4695",
+            "självrisk": "12000"
         },
 
         {
@@ -177,9 +177,9 @@
             "markfrigång": "210",
             "bagage": "5 stora + 2 små",
             "förbrukning": "0,57",
-            "pris_per_dygn": "1 495",
-            "pris_per_vecka": "8 295",
-            "självrisk": "15 000"
+            "pris_per_dygn": "1495",
+            "pris_per_vecka": "8295",
+            "självrisk": "15000"
         },
 
         {
@@ -195,9 +195,9 @@
             "markfrigång": "238",
             "bagage": "3 stora + 2 små",
             "förbrukning": "0,62",
-            "pris_per_dygn": "1 795",
-            "pris_per_vecka": "9 995",
-            "självrisk": "18 000"
+            "pris_per_dygn": "1795",
+            "pris_per_vecka": "9995",
+            "självrisk": "18000"
         },
 
         {
@@ -213,81 +213,81 @@
             "markfrigång": "190",
             "bagage": "8 stora + skidor invändigt",
             "förbrukning": "0,75",
-            "pris_per_dygn": "2 095",
-            "pris_per_vecka": "11 495",
-            "självrisk": "20 000"
+            "pris_per_dygn": "2095",
+            "pris_per_vecka": "11495",
+            "självrisk": "20000"
         },
 
         {
             "id": "13",
             "typ": "Campervan",
-            "prisklass": "",
-            "modell": " ",
-            "växellåda": " ",
-            "drivmedel": " ",
-            "drivning": " ",
-            "säten": " ",
-            "dörrar": " ",
-            "markfrigång": " ",
-            "bagage": " ",
-            "förbrukning": " ",
-            "pris_per_dygn": " ",
-            "pris_per_vecka": " ",
-            "självrisk": " "
+            "prisklass": "Budget",
+            "modell": "Ford Transit Custom Nugget",
+            "växellåda": "Automat",
+            "drivmedel": "Diesel",
+            "drivning": "Framhjul",
+            "säten": "4",
+            "dörrar": "4-5",
+            "markfrigång": "15",
+            "bagage": "Flexibelt lastutrymme, ca 1–2 m³",
+            "förbrukning": "0,7-0,9",
+            "pris_per_dygn": "1295",
+            "pris_per_vecka": "1695",
+            "självrisk": "20000"
         },
 
         {
             "id": "14",
             "typ": "Halvintegrerad",
-            "prisklass": " ",
-            "modell": " ",
-            "växellåda": " ",
-            "drivmedel": " ",
-            "drivning": " ",
-            "säten": " ",
-            "dörrar": " ",
-            "markfrigång": " ",
-            "bagage": " ",
-            "förbrukning": " ",
-            "pris_per_dygn": " ",
-            "pris_per_vecka": " ",
-            "självrisk": " "
+            "prisklass": "Budget",
+            "modell": "Sun Living S 70 SP",
+            "växellåda": "Manuell",
+            "drivmedel": "Diesel",
+            "drivning": "Framhjul",
+            "säten": "4-5",
+            "dörrar": "3",
+            "markfrigång": "17-19",
+            "bagage": "Stor bakre garage",
+            "förbrukning": " 0,9-1,1",
+            "pris_per_dygn": "1695",
+            "pris_per_vecka": "2195",
+            "självrisk": "20000"
         },
 
         {
             "id": "15",
             "typ": "Campervan",
-            "prisklass": " ",
-            "modell": " ",
-            "växellåda": " ",
-            "drivmedel": " ",
-            "drivning": " ",
-            "säten": " ",
-            "dörrar": " ",
-            "markfrigång": " ",
-            "bagage": " ",
-            "förbrukning": " ",
-            "pris_per_dygn": " ",
-            "pris_per_vecka": " ",
-            "självrisk": " "
+            "prisklass": "Premium",
+            "modell": "Hymer Grand CAnyon S 4x4",
+            "växellåda": "Automat",
+            "drivmedel": "Diesel",
+            "drivning": "Framhjul",
+            "säten": "4",
+            "dörrar": "4",
+            "markfrigång": "20+",
+            "bagage": "Bakre last-/förvaringsutrymme, flexibelt",
+            "förbrukning": "0,9-1,1",
+            "pris_per_dygn": "2195",
+            "pris_per_vecka": "2895",
+            "självrisk": "25000"
         },
         
         {
             "id": "16",
             "typ": "Helintegrerad",
-            "prisklass": " ",
-            "modell": " ",
-            "växellåda": " ",
-            "drivmedel": " ",
-            "drivning": " ",
-            "säten": " ",
-            "dörrar": " ",
-            "markfrigång": " ",
-            "bagage": " ",
-            "förbrukning": " ",
-            "pris_per_dygn": " ",
-            "pris_per_vecka": " ",
-            "självrisk": " "
+            "prisklass": "Premium",
+            "modell": "Adria Sonic Supreme 700 SC",
+            "växellåda": "Automat",
+            "drivmedel": "Diesel",
+            "drivning": "Framhjul",
+            "säten": "4",
+            "dörrar": "3",
+            "markfrigång": "17-19",
+            "bagage": "Stor bakre garage, lastluckor ca 85 × 110–120 cm",
+            "förbrukning": " 1-1,2",
+            "pris_per_dygn": "2395",
+            "pris_per_vecka": "3095",
+            "självrisk": "25000"
         }
 
     ]
