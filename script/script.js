@@ -1,4 +1,6 @@
-const product_box = document.getElementById("smaller_cars_container")
+const small_cars_box = document.getElementById("small_cars_container")
+const large_cars_box = document.getElementById("large_cars_container")
+const camper_cars_box = document.getElementById("camper_cars_container")
 
 const typ_input = document.getElementById("type_input")
 const drivmedel_input = document.getElementById("drivmedel_input")
@@ -14,22 +16,38 @@ const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
 
 async function add_products(filters){
 
-    const response = await fetch("products.json")
+    const response = await fetch("/script/products.json")
     const data = await response.json()
 
     console.log(data.products)
 
     var products = data.products;
 
-    product_box.innerHTML = ``
+    small_cars_box.innerHTML = ``
+    large_cars_box.innerHTML = ``
+    camper_cars_box.innerHTML = ``
 
     if( filters.Has_filters === false){
 
         for (i in products) {
 
-        console.log(products[i].name)
+            if( products[i].Typ === "Mindre bil" ){
 
-        product_box.innerHTML += `<div class="products"> <p> ${ products[i].Modell} </p> <p> ${ products[i].Typ } </p> </div>`
+                small_cars_box.innerHTML += `<div class="product_info_boxes" class="${products[i].Prisklass}" id="${products[i].Id}" > <div class="product_title_container"> <h3>${ products[i].Modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].Pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+            } 
+            
+            else if( products[i].Typ === "Större bil" ){
+
+                large_cars_box.innerHTML += `<div class="product_info_boxes" class="${products[i].Prisklass}" id="${products[i].Id}" > <div class="product_title_container"> <h3>${ products[i].Modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].Pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+            } else {
+
+                camper_cars_box.innerHTML += `<div class="product_info_boxes" class="${products[i].Prisklass}" id="${products[i].Id}" > <div class="product_title_container"> <h3>${ products[i].Modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].Pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+            }
+
+            
 
         }
 
@@ -73,4 +91,4 @@ function filter_products(){
 
 }
 
-// add_products( { "Has_filters": false } )
+add_products( { "Has_filters": false } )
