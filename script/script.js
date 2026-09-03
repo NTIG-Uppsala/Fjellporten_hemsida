@@ -67,7 +67,7 @@ async function add_products(filters){
 
                             if( products[i].saten === filters.saten || filters.saten === "none" ){
 
-                               if( products[i].dorrar === filters.dorrar || filters.dorrar === "none" ){
+                               if( products[i].dörrar === filters.dorrar || filters.dorrar === "none" ){
 
                                     if( products[i].typ === "Mindre bil" ){
 
