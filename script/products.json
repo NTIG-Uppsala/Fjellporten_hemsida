@@ -5,7 +5,7 @@
         {
             "id": "1",
             "typ": "Mindre bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Suzuki Ignis Allgrip",
             "växellåda": "Manuell",
             "drivmedel": "Bensin",
@@ -23,7 +23,7 @@
         {
             "id": "2",
             "typ": "Mindre bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Dacia Sandero Stepway",
             "växellåda": "Manuell",
             "drivmedel": "Bensin",
@@ -41,7 +41,7 @@
         {
             "id": "3",
             "typ": "Mindre bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Toyota Yaris Hybrid",
             "växellåda": "Automat",
             "drivmedel": "Hybrid",
@@ -59,7 +59,7 @@
         {
             "id": "4",
             "typ": "Mindre bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Toyota Yaris Cross AWD-i",
             "växellåda": "Automat",
             "drivmedel": "Hybrid",
@@ -77,7 +77,7 @@
         {
             "id": "5",
             "typ": "Mindre bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Subaru Crosstrek",
             "växellåda": "Automat",
             "drivmedel": "Hybrid",
@@ -95,7 +95,7 @@
         {
             "id": "6",
             "typ": "Mindre bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Volvo EX30 Twin Motor",
             "växellåda": "Automat",
             "drivmedel": "El",  
@@ -113,7 +113,7 @@
         {
             "id": "7",
             "typ": "Större bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Dacia Duster 4x4",
             "växellåda": "Manuell",
             "drivmedel": "Bensin",
@@ -131,7 +131,7 @@
         {
             "id": "8",
             "typ": "Större bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Škoda Octavia Kombi 4x4",
             "växellåda": "Automat",
             "drivmedel": "Diesel",
@@ -149,7 +149,7 @@
         {
             "id": "9",
             "typ": "Större bil",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Dacia Jogger 7-sits",
             "växellåda": "Manuell",
             "drivmedel": "Bensin",
@@ -167,7 +167,7 @@
         {
             "id": "10",
             "typ": "Större bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Volvo V90 Cross Country",
             "växellåda": "Automat",
            "drivmedel": "Mildhybrid diesel",
@@ -185,7 +185,7 @@
         {
             "id": "11",
             "typ": "Större bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Volvo XC90 7-sits",
             "växellåda": "Automat",
             "drivmedel": "Mildhybrid diesel",
@@ -203,7 +203,7 @@
         {
             "id": "12",
             "typ": "Större bil",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Volkswagen Multivan 4Motion",
             "växellåda": "Automat",
             "drivmedel": "Diesel",
@@ -221,7 +221,7 @@
         {
             "id": "13",
             "typ": "Campervan",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Ford Transit Custom Nugget",
             "växellåda": "Automat",
             "drivmedel": "Diesel",
@@ -239,7 +239,7 @@
         {
             "id": "14",
             "typ": "Halvintegrerad",
-            "prisklass": "Budget",
+            "prisklass": "budget",
             "modell": "Sun Living S 70 SP",
             "växellåda": "Manuell",
             "drivmedel": "Diesel",
@@ -257,7 +257,7 @@
         {
             "id": "15",
             "typ": "Campervan",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Hymer Grand CAnyon S 4x4",
             "växellåda": "Automat",
             "drivmedel": "Diesel",
@@ -275,7 +275,7 @@
         {
             "id": "16",
             "typ": "Helintegrerad",
-            "prisklass": "Premium",
+            "prisklass": "premium",
             "modell": "Adria Sonic Supreme 700 SC",
             "växellåda": "Automat",
             "drivmedel": "Diesel",
