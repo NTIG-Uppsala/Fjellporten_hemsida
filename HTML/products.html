@@ -10,6 +10,7 @@
 </head>
 <body>
 
+    <!-- /* Ruta runt hela skärmen för att centrera innehåll*/ -->
     <div class="window">
 
         <div id="main_container">
@@ -18,6 +19,7 @@
 
                 <header>
 
+                    <!-- /* Rubriker */ -->
                     <div id="name_box"> 
 
                         <h1> <i> FJELLPORTENS </i> </h1> 
@@ -38,10 +40,12 @@
 
                 <main>
 
+                        <!-- /* Ruta som knapparna och filterinnehållet ligger i -->
                         <div class="filter_content_and_button_container">
 
                             <div id="filter_content_container">
                                 
+                                <!-- /* filter alternativ */ -->
                                 <div id="select_tags_containers">
 
                                     <select onchange="filter_products()" name="type" id="type_input">
@@ -124,6 +128,7 @@
 
                                 </div>
 
+                                <!-- /* Filteralternativ med intervall */ -->
                                 <div class="interval_select_tags_containers">
 
                                     <select onchange="filter_products()" name="price_day_min" id="price_day_min_input">
@@ -141,6 +146,7 @@
 
                                     </select>
 
+                                    <!-- /* streck mellan intervallknappar */ -->
                                     <p>-</p>
 
                                     <select onchange="filter_products()" name="price_day_max" id="price_day_max_input">
@@ -170,8 +176,6 @@
                                 <button id="moms_btn">Moms</button>
                                 <button id="filter_btn" onclick="move_btn()">Filter</button>
 
-                                
-
                             </div>
 
                         </div>
@@ -199,11 +203,7 @@
 
                             </div>
 
-                            <div class="cars_container" id="large_cars_container" >
-
-
-
-                            </div>
+                            <div class="cars_container" id="large_cars_container"></div>
 
                         </div>
 
@@ -216,7 +216,6 @@
                             </div>
 
                         <div class="cars_container" id="camper_cars_container">
-
 
                     </div>
 
