@@ -3,12 +3,12 @@ const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
 // Input taggar
-const typ_input = document.getElementById("type_input")
-const drivmedel_input = document.getElementById("drivmedel_input")
-const vaxellada_input = document.getElementById("vaxellada_input")
-const drivning_input = document.getElementById("drivning_input")
-const saten_input = document.getElementById("saten_input")
-const dorrar_input = document.getElementById("dorrar_input")
+const type_input = document.getElementById("type_input")
+const fule_input = document.getElementById("drivmedel_input")
+const gearbox_input = document.getElementById("vaxellada_input")
+const drive_input = document.getElementById("drivning_input")
+const seats_input = document.getElementById("saten_input")
+const doors_input = document.getElementById("dorrar_input")
 const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
 // boolians
@@ -35,7 +35,7 @@ async function add_products(filters){
 
         for (i in products) {
 
-            product_price = get_product_price(i, products)
+            let product_price = get_product_price(i, products)
 
             let car_div = get_product_div(i, products, product_price)
              
@@ -91,12 +91,12 @@ function filter_products(){
     let filters = {
 
             "has_filters": true,
-            "type": typ_input.value,
-            "fuel": drivmedel_input.value,
-            "gearbox": vaxellada_input.value,
-            "drive": drivning_input.value,
-            "seats": saten_input.value,
-            "doors": dorrar_input.value,
+            "type": type_input.value,
+            "fuel": fule_input.value,
+            "gearbox": gearbox_input.value,
+            "drive": drive_input.value,
+            "seats": seats_input.value,
+            "doors": doors_input.value,
             "price_per_day_max": price_per_day_max_input.value, 
             "price_per_day_min": price_per_day_min_input.value
     }
