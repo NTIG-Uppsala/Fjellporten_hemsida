@@ -230,12 +230,11 @@
 
 }
 
-/* Ruta som filterknapp ligger i */
-#filter_btn_container{
+/* Ruta som filter och momsknapparna ligger i */
+#filter_and_moms_btn_container{
 
         display: flex;
 
-        
         height: 2rem;
         width: 100%;
         min-width: 7%;
@@ -245,15 +244,16 @@
 
         background-color: white;
         
-        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1); 
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
 
 }
 
 /* Styling för filterknapp */
-#filter_btn_container #filter_btn{
+#filter_and_moms_btn_container #filter_btn{
 
         height: 1.5rem;
         width: fit-content;
+        margin-right: 0.5rem;
 
         border-radius: 2px;
 
@@ -290,9 +290,10 @@
 }
 
 /* Styling för momsknapp */
-#filter_btn_container #moms_btn{
+#filter_and_moms_btn_container #moms_btn{
 
         height: 1.5rem;
+        margin-left: 0.5rem;
 
         background-color: white;
         font-weight: bold;
