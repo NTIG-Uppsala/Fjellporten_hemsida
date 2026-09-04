@@ -53,6 +53,7 @@
 
 /* Visar information om en specifik bil när man hovrar */
 .pop_up{
+        
 
         width: 100%;
         height: fit-content;
@@ -78,8 +79,8 @@
 /* text inuti popup */
 .pop_up p{
 
-        font-size: 1rem;
-        line-height: 0.8rem;
+        font-size: 0.9rem;
+        line-height: 1rem;
 
         font-family: var(--font_1);
 
