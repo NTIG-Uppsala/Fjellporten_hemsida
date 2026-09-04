@@ -165,6 +165,7 @@ function get_product_div(i, products, product_price){
 
 }
 
+// Lägger till produkt divarna på hemsidan
 function add_products_to_page(i, products, car_div){
 
     if( products[i].typ === "Mindre bil" ){
