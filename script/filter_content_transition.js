@@ -1,26 +1,25 @@
-const content = document.getElementById('filter_content_container');
-const moving_btn = document.getElementById("filter_btn")
-let is_first_use = true;
+const filter_conteiner = document.getElementById('filter_content_container');
+
+let is_first_press = true;
 
 function move_btn() {
 
-        if( is_first_use ){
+        if( is_first_press ){
 
-          content.style.height = "0rem";
-          is_first_use = false;  
+          filter_conteiner.style.height = "0rem";
+          is_first_press = false;
 
         }
 
-        console.log(content.style.height)
-
-        if (content.style.height === "0rem") {
-            content.style.height = "10rem";
+        if (filter_conteiner.style.height === "0rem") {
+            
+            filter_conteiner.style.height = "10rem";
 
         } 
         
         else {
 
-            content.style.height = "0rem";
+            filter_conteiner.style.height = "0rem";
             
         }
 };
