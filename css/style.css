@@ -115,25 +115,6 @@ footer{
     
 }
 
-/* Innehåller de 3 prdukt lådorna */
-
-
-/* Företagsnamnet */
-#name_box{
-
-    display: flex;
-    
-    width: 35%;
-    height: fit-content;
-
-    min-height: 6rem;
-
-    justify-content: space-evenly;
-    align-items: center;
-
-    flex-direction: column;
-  
-}
 
 #flag_box{
 
@@ -147,16 +128,39 @@ footer{
     
 }
 
+/* Företagsnamnet */
+#name_box{
+
+    display: flex;
+    
+    width: 35%;
+    height: fit-content;
+
+    min-height: 6rem;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    flex-direction: column;
+  
+}
+
 #name_box h1{
 
     font-size: 1.8rem;
-    line-height: 1.8rem;
+    line-height: 2.5rem;
 
     font-family: var(--font_1);
 
     margin: 0;
 
     color: #ffffff;
+
+    font-style: italic;
+
+
 }
 
 /* Den svarta linjen */
