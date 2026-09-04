@@ -14,7 +14,6 @@ const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
 // boolians
 var moms_is_activated = false;
 
-
 async function add_products(filters){
 
     // Hämtar information från json
@@ -36,22 +35,23 @@ async function add_products(filters){
 
         for (i in products) {
 
-            var car_div = get_product_div(i, products)
+            product_price = get_product_price(i, products)
+
+            var car_div = get_product_div(i, products, product_price)
              
             add_products_to_page(i, products, car_div)
 
         }
 
+    // Vilka produkter som skall visas filtreras
+
     } else if( filters.has_filters === true){
 
         for (i in products) {
 
-            var product_price = get_product_price(i, products)
+            var product_price = get_product_price(i, products)            
 
-            console.log(product_price)
-            
-
-            var car_div = get_product_div(i, products)
+            var car_div = get_product_div(i, products, product_price)
             // Släpper bara igeom de produkter som upfyller alla kriterier
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
@@ -67,7 +67,7 @@ async function add_products(filters){
 
                                         if(parseInt(filters.pris_per_dygn_min) <= product_price && product_price <= parseInt(filters.pris_per_dygn_max)){
 
-                                            add_products_to_page(i, products, car_div)
+                                            add_products_to_page(i, products, car_div, product_price)
 
                                         }
                                 }     
@@ -105,6 +105,7 @@ function filter_products(){
 
 }
 
+// Kollar om moms är aktiverad eller inte
 function change_moms(){
 
     if(moms_is_activated){
@@ -113,8 +114,6 @@ function change_moms(){
 
         filter_products()
 
-        console.log(moms_is_activated)
-
 
     } else if(!moms_is_activated){
 
@@ -122,13 +121,10 @@ function change_moms(){
 
         filter_products()
 
-        console.log(moms_is_activated)
-
     }
-
-
 }
 
+// Tar emot en produkts pris och retunerar ett nyt pris med moms
 function get_product_price(i, products){
 
     moms = 1.25
@@ -149,10 +145,11 @@ function get_product_price(i, products){
 
 }
 
-function get_product_div(i, products){
+// Retunerar en budget eller premium div beroende på produktens prisklass
+function get_product_div(i, products, product_price){
 
-    const car_div_premium = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="premium_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
-    const car_div_budget = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="budget_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+    const car_div_premium = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="premium_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </div>`
+    const car_div_budget = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="budget_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </div>`
 
     if(products[i].prisklass == "budget"){
 
