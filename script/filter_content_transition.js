@@ -1,6 +1,6 @@
 const content = document.getElementById('filter_content_container');
 const moving_btn = document.getElementById("filter_btn")
-var is_first_use = true;
+let is_first_use = true;
 
 function move_btn() {
 
