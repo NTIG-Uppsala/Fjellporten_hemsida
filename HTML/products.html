@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -50,7 +50,7 @@
 
                                     <select onchange="filter_products()" name="type" id="type_input">
                                         
-                                        <option selected value="none">Välj biltyp</option>
+                                        <option value="none" selected>Välj biltyp</option>
                                         <option value="Mindre bil">Mindre Bil</option>
                                         <option value="Större bil">Större Bil</option>
                                         <option value="Campervan">Campervan</option>
@@ -64,12 +64,13 @@
 
                                     <select onchange="filter_products()" name="drivmedel" id="drivmedel_input">
 
-                                        <option selected value="none">Välj drivmedel</option>
+                                        <option value="none" selected>Välj drivmedel</option>
                                         <option value="Bensin">Bensin</option>
                                         <option value="Hybrid">Hybrid</option>
                                         <option value="El">El</option>
                                         <option value="Diesel">Diesel</option>
                                         <option value="Mildhybrid diesel">Mildhybrid diesel</option>
+
                                     </select>
 
                                 </div>
@@ -78,7 +79,7 @@
                                     
                                     <select onchange="filter_products()" name="växellåda" id="vaxellada_input">
 
-                                        <option selected value="none">Välj växellåda</option>
+                                        <option value="none" selected>Välj växellåda</option>
                                         <option value="Manuell">Manuell</option>
                                         <option value="Automat">Automat</option>
 
@@ -90,7 +91,7 @@
 
                                     <select onchange="filter_products()" name="drivning" id="drivning_input">
 
-                                        <option selected value="none">Välj drivning</option>
+                                        <option value="none" selected>Välj drivning</option>
                                         <option value="Framhjul">Framhjul</option>
                                         <option value="AWD">AWD</option>
                                         <option value="Permanent AWD">Permanent AWD</option>
@@ -106,7 +107,7 @@
                                     <select onchange="filter_products()" name="saten" id="saten_input">
 
 
-                                        <option selected value="none">Välj antal säten</option>
+                                        <option value="none" selected>Välj antal säten</option>
                                         <option value="4">4</option>
                                         <option value="5">5</option>
                                         <option value="7">7</option>
@@ -133,7 +134,7 @@
 
                                     <select onchange="filter_products()" name="price_day_min" id="price_day_min_input">
 
-                                        <option selected value="0">Välj lägsta pris</option>
+                                        <option value="0" selected>Välj lägsta pris</option>
                                         <option value="495">495 kr/dygn</option>
                                         <option value="800">800 kr/dygn</option>
                                         <option value="1100">1100 kr/dygn</option>
@@ -151,7 +152,7 @@
 
                                     <select onchange="filter_products()" name="price_day_max" id="price_day_max_input">
 
-                                        <option selected value="10000000">Välj högsta pris</option>
+                                        <option value="10000000" selected>Välj högsta pris</option>
                                         <option value="800">800 kr/dygn</option>
                                         <option value="1100">1100 kr/dygn</option>
                                         <option value="1400">1400 kr/dygn</option>
@@ -262,6 +263,6 @@
 
 </html>
 
-<script src="/script/script.js"> </script>
+<script src="/scripts/script.js"> </script>
 
-<script src="/script/filter_content_transition.js"></script>
+<script src="/scripts/filter_content_transition.js"></script>
