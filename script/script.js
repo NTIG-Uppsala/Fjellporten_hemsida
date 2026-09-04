@@ -1,18 +1,17 @@
-
+// Divar
 const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
-
+// Input taggar
 const typ_input = document.getElementById("type_input")
 const drivmedel_input = document.getElementById("drivmedel_input")
 const vaxellada_input = document.getElementById("vaxellada_input")
 const drivning_input = document.getElementById("drivning_input")
 const saten_input = document.getElementById("saten_input")
 const dorrar_input = document.getElementById("dorrar_input")
-
 const pris_per_dygn_min_input = document.getElementById("price_day_min_input")
 const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
-
+// boolians
 var moms_is_activated = false;
 
 
@@ -36,24 +35,10 @@ async function add_products(filters){
     if( filters.has_filters === false){
 
         for (i in products) {
-            // Innehåller rutona med modellnamn och pris sammt hover pop-upsen
-            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
 
-            if( products[i].typ === "Mindre bil" ){
-
-                small_cars_box.innerHTML +=  car_div
-
-            }
-            
-            else if( products[i].typ === "Större bil" ){
-
-                large_cars_box.innerHTML += car_div
-
-            } else {
-
-                camper_cars_box.innerHTML += car_div
-
-            }
+            var car_div = get_product_div(i, products)
+             
+            add_products_to_page(i, products, car_div)
 
         }
 
@@ -66,8 +51,7 @@ async function add_products(filters){
             console.log(product_price)
             
 
-            // Innehåller rutona med modellnamn och pris sammt hover pop-upsen
-            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </div>`
+            var car_div = get_product_div(i, products)
             // Släpper bara igeom de produkter som upfyller alla kriterier
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
@@ -83,33 +67,13 @@ async function add_products(filters){
 
                                         if(parseInt(filters.pris_per_dygn_min) <= product_price && product_price <= parseInt(filters.pris_per_dygn_max)){
 
-                                            if( products[i].typ === "Mindre bil" ){
-
-                                                small_cars_box.innerHTML += car_div
-
-                                            }
-                                        
-                                            else if( products[i].typ === "Större bil" ){
-
-                                                large_cars_box.innerHTML += car_div
-
-                                            } else {
-
-                                                camper_cars_box.innerHTML += car_div
-
-                                            }
-
+                                            add_products_to_page(i, products, car_div)
 
                                         }
-
                                 }     
 
-                    
-                
                             }
 
-                    
-                
                         }
 
                     }
@@ -182,6 +146,45 @@ function get_product_price(i, products){
     }
 
     return product_price
+
+}
+
+function get_product_div(i, products){
+
+    const car_div_premium = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="premium_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+    const car_div_budget = `<div class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="budget_product_title_container" >  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+
+    if(products[i].prisklass == "budget"){
+
+        var car_div = car_div_budget
+
+    }else if(products[i].prisklass == "premium"){
+
+        var car_div = car_div_premium
+
+    }
+
+    return car_div
+
+}
+
+function add_products_to_page(i, products, car_div){
+
+    if( products[i].typ === "Mindre bil" ){
+
+        small_cars_box.innerHTML +=  car_div
+
+    }
+    
+    else if( products[i].typ === "Större bil" ){
+
+        large_cars_box.innerHTML += car_div
+
+    } else {
+
+        camper_cars_box.innerHTML += car_div
+    }
+
 
 }
 

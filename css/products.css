@@ -130,7 +130,7 @@
     
 }
 
-.product_title_container{
+.premium_product_title_container{
 
         display: flex;
 
@@ -145,6 +145,28 @@
         text-align: center;
 
         background-image: var(--gradient_1);
+
+        color: white;
+        
+        font-family: var(--product_title_font);
+
+}
+
+.budget_product_title_container{
+
+        display: flex;
+
+        font-size: 0.9rem;
+        height: 3rem;
+        width: 100%;
+        
+
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        background-image: var(--gradient_2);
 
         color: white;
         
@@ -373,5 +395,6 @@ p{
         font-size: 2rem;
 
 }
+
 
 
