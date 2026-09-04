@@ -13,6 +13,8 @@ const dorrar_input = document.getElementById("dorrar_input")
 const pris_per_dygn_min_input = document.getElementById("price_day_min_input")
 const pris_per_dygn_max_input = document.getElementById("price_day_max_input")
 
+var moms_is_activated = false;
+
 
 async function add_products(filters){
 
@@ -58,8 +60,14 @@ async function add_products(filters){
     } else if( filters.has_filters === true){
 
         for (i in products) {
+
+            var product_price = get_product_price(i, products)
+
+            console.log(product_price)
+            
+
             // Innehåller rutona med modellnamn och pris sammt hover pop-upsen
-            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${products[i].pris_per_dygn} kr/dygn </h4> </div> </div>`
+            const car_div = `<div class="product_info_boxes" class="${products[i].prisklass}" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].växellåda} </p> <p> Drivmedel: ${products[i].drivmedel} </p> <p> Drivning: ${products[i].drivning} </p> <p> Säten: ${products[i].säten}st </p> <p> Dörrar: ${products[i].dörrar}st </p> <p> Markfrigång: ${products[i].markfrigång}mm </p> <p> Bagage: ${products[i].bagage} </p> <p> Förbrukning: ${products[i].förbrukning} </p> <p> Pris/dygn: ${products[i].pris_per_dygn} </p> <p> Pris/vecka: ${products[i].pris_per_vecka} </p> <p> Självrisk: ${products[i].självrisk} </p> </div> <div class="product_title_container">  <h3>${ products[i].modell }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </div>`
             // Släpper bara igeom de produkter som upfyller alla kriterier
             if( products[i].typ === filters.typ || filters.typ=== "none" ){
 
@@ -73,7 +81,7 @@ async function add_products(filters){
 
                                 if( products[i].dörrar === filters.dorrar || filters.dorrar === "none" ){
 
-                                        if(parseInt(filters.pris_per_dygn_min) <= parseInt(products[i].pris_per_dygn) && parseInt(products[i].pris_per_dygn) <= parseInt(filters.pris_per_dygn_max)){
+                                        if(parseInt(filters.pris_per_dygn_min) <= product_price && product_price <= parseInt(filters.pris_per_dygn_max)){
 
                                             if( products[i].typ === "Mindre bil" ){
 
@@ -130,6 +138,50 @@ function filter_products(){
     }
 
     add_products( filters )
+
+}
+
+function change_moms(){
+
+    if(moms_is_activated){
+
+        moms_is_activated = false
+
+        filter_products()
+
+        console.log(moms_is_activated)
+
+
+    } else if(!moms_is_activated){
+
+        moms_is_activated = true
+
+        filter_products()
+
+        console.log(moms_is_activated)
+
+    }
+
+
+}
+
+function get_product_price(i, products){
+
+    moms = 1.25
+
+    var product_price = 10;
+
+    if(moms_is_activated){
+
+        product_price = products[i].pris_per_dygn * moms
+
+    } else{
+
+        product_price = products[i].pris_per_dygn
+
+    }
+
+    return product_price
 
 }
 
