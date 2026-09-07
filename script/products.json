@@ -232,7 +232,7 @@
             "luggage": "Flexibelt lastutrymme, ca 1–2 m³",
             "fuel_consumption": "0.8",
             "price_per_day": "1295",
-            "price_per_week": "1695",
+            "price_per_week": "7 120kr",
             "deductible": "20000"
         },
 
@@ -250,7 +250,7 @@
             "luggage": "Stor bakre garage",
             "fuel_consumption": " 1.0",
             "price_per_day": "1695",
-            "price_per_week": "2195",
+            "price_per_week": "9 350kr",
             "deductible": "20000"
         },
 
@@ -268,7 +268,7 @@
             "luggage": "Bakre last-/förvaringsutrymme, flexibelt",
             "fuel_consumption": "1.0",
             "price_per_day": "2195",
-            "price_per_week": "2895",
+            "price_per_week": "12 070kr",
             "deductible": "25000"
         },
         
@@ -286,7 +286,7 @@
             "luggage": "Stor bakre garage, lastluckor ca 85 × 110–120 cm",
             "fuel_consumption": " 1.1",
             "price_per_day": "2395",
-            "price_per_week": "3095",
+            "price_per_week": "14 820kr",
             "deductible": "25000"
         }
 
