@@ -4,7 +4,7 @@ const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
 // Input taggar
 const type_input = document.getElementById("type_input")
-const fule_input = document.getElementById("fule_input")
+const fuel_input = document.getElementById("fuel_input")
 const gearbox_input = document.getElementById("gearbox_input")
 const drive_input = document.getElementById("drive_input")
 const seats_input = document.getElementById("seats_input")
@@ -92,7 +92,7 @@ function filter_products(){
 
             "has_filters": true,
             "type": type_input.value,
-            "fuel": fule_input.value,
+            "fuel": fuel_input.value,
             "gearbox": gearbox_input.value,
             "drive": drive_input.value,
             "seats": seats_input.value,
