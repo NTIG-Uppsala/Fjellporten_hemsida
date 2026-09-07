@@ -77,7 +77,7 @@
 
                                 <div id="select_tags_containers">
                                     
-                                    <select onchange="filter_products()" name="växellåda" id="vaxellada_input">
+                                    <select onchange="filter_products()" name="växellåda" id="vaxellada_input" autocomplete="off">
 
                                         <option value="none" selected>Välj växellåda</option>
                                         <option value="Manuell">Manuell</option>
@@ -89,7 +89,7 @@
 
                                 <div id="select_tags_containers">
 
-                                    <select onchange="filter_products()" name="drivning" id="drivning_input">
+                                    <select onchange="filter_products()" name="drivning" id="drivning_input" autocomplete="off">
 
                                         <option value="none" selected>Välj drivning</option>
                                         <option value="Framhjul">Framhjul</option>
@@ -104,7 +104,7 @@
 
                                 <div id="select_tags_containers">
 
-                                    <select onchange="filter_products()" name="saten" id="saten_input">
+                                    <select onchange="filter_products()" name="saten" id="saten_input" autocomplete="off">
 
                                         <option selected value="none">Välj antal säten</option>
                                         <option value="4">4</option>
@@ -117,7 +117,7 @@
 
                                 <div id="select_tags_containers">
 
-                                    <select onchange="filter_products()" name="dorrar" id="dorrar_input">
+                                    <select onchange="filter_products()" name="dorrar" id="dorrar_input" autocomplete="off">
 
                                         <option selected value="none">Välj antal dörrar</option>
                                         <option value="3">3</option>
@@ -170,12 +170,23 @@
 
                             </div>
 
-                            <div id="filter_and_moms_btn_container">
+                            <div id="filter_and_moms_btn_container" onchange="change_moms()">
 
-                                <button id="moms_btn" onclick="change_moms()">Moms</button>
+                                <!-- <button id="moms_btn" onclick="change_moms()">Moms</button> -->
+
+                                <label class="switch">
+
+                                    <input type="checkbox" onclick="change_moms()">
+                                    <span class="slider" onclick="change_moms()"></span>
+
+                                </label>
+
+                                
                                 <button id="filter_btn" onclick="move_btn()">Filter</button>
 
                             </div>
+
+                            
 
                         </div>
 
