@@ -13,8 +13,9 @@ const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
 // boolians
 let moms_is_activated = false;
+let follows_filters = true;
 
-async function add_products(filters){
+async function add_products(filters, price_filters){
 
     // Hämtar information från json
 
@@ -52,35 +53,37 @@ async function add_products(filters){
             let product_price = get_product_price(i, products)            
 
             let car_div = get_product_div(i, products, product_price)
-            // Släpper bara igeom de produkter som upfyller alla kriterier
-            if( products[i].type === filters.type || filters.type=== "none" ){
 
-                if( products[i].fuel === filters.fuel || filters.fuel === "none" ){
+            follows_filters = true;
 
-                    if( products[i].gearbox === filters.gearbox || filters.gearbox === "none" ){
+            for (const [product_param, product_value] of Object.entries(products[i])){
 
-                        if( products[i].drive === filters.drive || filters.drive === "none" ){
+                for (const [filter_param, filter_value] of Object.entries(filters)) {
 
-                            if( products[i].seats === filters.seats || filters.seats === "none" ){
+                    if(product_param === filter_param){
 
-                                if( products[i].doors === filters.doors || filters.doors === "none" ){
+                        if( product_value != filter_value && filter_value != "none"){
 
-                                        if(parseInt(filters.price_per_day_min) <= product_price && product_price <= parseInt(filters.price_per_day_max)){
-
-                                            add_products_to_page(i, products, car_div, product_price)
-
-                                        }
-                                }     
-
-                            }
+                            follows_filters = false
 
                         }
+                    }
+                }
+            }
+
+            if(follows_filters === true){
+
+                if(Number(products[i].price_per_day) > Number(price_filters.price_per_day_min)){
+
+                    if(Number(products[i].price_per_day) < Number(price_filters.price_per_day_max)){
+
+                        add_products_to_page(i, products, car_div, product_price)
 
                     }
-                
+
                 }
-                
             }
+
         }
     }
 }
@@ -96,12 +99,18 @@ function filter_products(){
             "gearbox": gearbox_input.value,
             "drive": drive_input.value,
             "seats": seats_input.value,
-            "doors": doors_input.value,
-            "price_per_day_max": price_per_day_max_input.value, 
-            "price_per_day_min": price_per_day_min_input.value
+            "doors": doors_input.value
+
     }
 
-    add_products( filters )
+    let price_filters = {
+
+            "price_per_day_max": price_per_day_max_input.value, 
+            "price_per_day_min": price_per_day_min_input.value
+
+    }
+
+    add_products( filters , price_filters)
 
 }
 
@@ -188,5 +197,6 @@ function add_products_to_page(i, products, car_div){
 
 }
 
-add_products( { "has_filters": false } )
+add_products( { "has_filters": false }, {} )
                                 
+
