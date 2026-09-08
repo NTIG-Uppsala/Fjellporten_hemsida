@@ -13,7 +13,7 @@
         display: flex;
 
         min-width: 17rem;
-        min-height: 18rem;
+        min-height: 11rem;
         height: fit-content;
         width: 95%;
 
@@ -183,6 +183,7 @@
         font-family: var(--product_title_font);
 
 }
+
 
 /* Ruta som produkter ligger i */
 .cars_container{
