@@ -80,9 +80,12 @@
 .pop_up p{
 
         font-size: 0.9rem;
-        line-height: 1rem;
+        line-height: 1.2rem;
 
         font-family: var(--font_1);
+
+        margin-left: 10%;
+        margin-right: 10%;
 
 }
 
