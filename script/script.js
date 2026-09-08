@@ -86,6 +86,8 @@ async function add_products(filters, price_filters){
 
         }
     }
+
+    hide_unused_boxes()
 }
 
 function filter_products(){
@@ -194,6 +196,41 @@ function add_products_to_page(i, products, car_div){
         camper_cars_box.innerHTML += car_div
     }
 
+    
+}
+
+function hide_unused_boxes(){
+
+
+    if( small_cars_box.innerHTML === `` ){
+
+        small_cars_box.parentElement.style.display = "none"
+
+    } else{
+
+        small_cars_box.parentElement.style.display = "flex"
+
+    }
+
+    if( large_cars_box.innerHTML === `` ){
+
+        large_cars_box.parentElement.style.display = "none"
+
+    } else{
+
+        large_cars_box.parentElement.style.display = "flex"
+
+    }
+
+    if( camper_cars_box.innerHTML === `` ){
+
+        camper_cars_box.parentElement.style.display = "none"
+
+    } else{
+
+        camper_cars_box.parentElement.style.display = "flex"
+
+    }
 
 }
 
