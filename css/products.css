@@ -200,6 +200,35 @@
 
 }
 
+#error_message_container{
+
+        
+
+        min-width: 17rem;
+        min-height: 11rem;
+        height: fit-content;
+        width: 95%;
+
+        justify-content: center;
+        align-items: center;
+
+        margin-top: 1.5rem;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+        border-radius: 5px;
+
+        display: none;
+
+}
+
+#error_message_container p{
+
+        font-size: 1.2rem;
+        font-family: var(--font_1);
+
+}
+
 @font-face {
     font-family: Amiko;
     src: url(/media/Amiko-Regular.ttf);
@@ -210,7 +239,6 @@
     src: url(/media/Amiko-Bold.ttf);
     font-weight: bold;
 }
-
 
 
 /* Ruta som filter och momsknapparna och filterinnehållet ligger i */

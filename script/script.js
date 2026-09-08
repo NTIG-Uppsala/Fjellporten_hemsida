@@ -2,6 +2,7 @@
 const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
+const error_message_box = document.getElementById("error_message_container")
 // Input taggar
 const type_input = document.getElementById("type_input")
 const fuel_input = document.getElementById("fuel_input")
@@ -216,6 +217,16 @@ function hide_unused_boxes(){
     } else{
 
         camper_cars_box.parentElement.style.display = "flex"
+
+    }
+
+    if(small_cars_box.innerHTML === `` && large_cars_box.innerHTML === `` && camper_cars_box.innerHTML === ``){
+
+        error_message_box.style.display = "flex"
+
+    } else{
+
+        error_message_box.style.display = "none"
 
     }
 
