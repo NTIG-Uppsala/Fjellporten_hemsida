@@ -2,6 +2,7 @@
 const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
+const error_message_box = document.getElementById("error_message_container")
 // Input taggar
 const type_input = document.getElementById("type_input")
 const fuel_input = document.getElementById("fuel_input")
@@ -13,7 +14,7 @@ const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
 // boolians
 let moms_is_activated = false;
-let follows_filters = true;
+let follows_filters = true; 
 
 async function add_products(filters, price_filters){
 
@@ -159,20 +160,8 @@ function get_product_price(i, products){
 // Retunerar en budget eller premium div beroende på produktens pricerange
 function get_product_div(i, products, product_price){
 
-    const car_div_premium = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${products[i].price_per_day} kr </p> <p> Pris/vecka: ${products[i].price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="premium_product_title_container" >  <h3>${ products[i].model }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
-    const car_div_budget = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p> Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil</p> <p> Pris/dygn: ${products[i].price_per_day} kr </p> <p> Pris/vecka: ${products[i].price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="budget_product_title_container" >  <h3>${ products[i].model }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
-
-    let car_div = ``
-
-    if(products[i].pricerange == "budget"){
-
-        car_div = car_div_budget
-
-    }else if(products[i].pricerange == "premium"){
-
-        car_div = car_div_premium
-
-    }
+    const car_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${products[i].price_per_day} kr </p> <p> Pris/vecka: ${products[i].price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container" >  <h3>${ products[i].model }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
+    
 
     return car_div
 
@@ -201,7 +190,6 @@ function add_products_to_page(i, products, car_div){
 
 function hide_unused_boxes(){
 
-
     if( small_cars_box.innerHTML === `` ){
 
         small_cars_box.parentElement.style.display = "none"
@@ -229,6 +217,16 @@ function hide_unused_boxes(){
     } else{
 
         camper_cars_box.parentElement.style.display = "flex"
+
+    }
+
+    if(small_cars_box.innerHTML === `` && large_cars_box.innerHTML === `` && camper_cars_box.innerHTML === ``){
+
+        error_message_box.style.display = "flex"
+
+    } else{
+
+        error_message_box.style.display = "none"
 
     }
 

@@ -87,6 +87,24 @@ header{
 
 }
 
+nav{
+
+    display: flex;
+
+    width: 100%;
+    height: 3rem;
+
+    justify-content: space-around;
+    align-items: center;
+
+    box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
+
+    background-color: #ffffff;   
+    
+    z-index: 2;
+
+}
+
 main{ 
 
     display: flex;
@@ -99,7 +117,7 @@ main{
     width: 100%;
     height: fit-content;
 
-    min-height: 20rem;
+    min-height: 13rem;
 }
 
 /* Innehåller telefon, adress och öppetids rutorna */
@@ -203,6 +221,42 @@ footer{
     color: #ffffff;
 
 }
+
+
+.nav_links{
+
+    display: flex;
+
+    width: 23%;
+    min-width: 6rem;
+
+    height: 75%;
+
+    box-shadow: 1px 1px 5px 1px rgb(0, 0, 0, 0.2);
+
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 1rem;
+
+    font-family: var(--font_2);
+
+    text-decoration: none;
+
+    color: black;
+
+    font-weight: bold;
+
+}
+
+.nav_links:hover{
+
+    box-shadow: 2px 2px 5px 2px rgb(0, 0, 0, 0.2);
+
+    transition: 0.4s ;
+
+}
+
 
 
 /* Telefon, adress och öppetid lådorna */
