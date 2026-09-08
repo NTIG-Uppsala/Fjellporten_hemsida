@@ -231,8 +231,10 @@
             "ground_clearance": "15",
             "luggage": "Flexibelt lastutrymme, ca 1-2 m³",
             "fuel_consumption": "0.8",
-            "price_per_day": "1295",
-            "price_per_week": "7120kr",
+            "price_per_day": "1695",
+            "price_per_day_lowseason": "1295",
+            "price_per_week_lowseason": "7120",
+            "price_per_week": "9350kr",
             "deductible": "20000"
         },
 
@@ -249,8 +251,10 @@
             "ground_clearance": "17-19",
             "luggage": "Stor bakre garage",
             "fuel_consumption": " 1.0",
-            "price_per_day": "1695",
-            "price_per_week": "9 350kr",
+            "price_per_day": "2195",
+            "price_per_day_lowseason": "2195",
+            "price_per_week_lowseason": "12050",
+            "price_per_week": "9350kr",
             "deductible": "20000"
         },
 
@@ -267,8 +271,10 @@
             "ground_clearance": "20+",
             "luggage": "Bakre last-/förvaringsutrymme, flexibelt",
             "fuel_consumption": "1.0",
-            "price_per_day": "2195",
-            "price_per_week": "12 070kr",
+            "price_per_day": "2895",
+            "price_per_day_lowseason": "2195",
+            "price_per_week_lowseason": "12070",
+            "price_per_week": "15920kr",
             "deductible": "25000"
         },
         
@@ -285,8 +291,10 @@
             "ground_clearance": "17-19",
             "luggage": "Stor bakre garage, lastluckor ca 85 × 110–120 cm",
             "fuel_consumption": " 1.1",
-            "price_per_day": "2395",
-            "price_per_week": "14 820kr",
+            "price_per_day": "3095",
+            "price_per_day_lowseason": "2395",
+            "price_per_week_lowseason": "14820",
+            "price_per_week": "17020kr",
             "deductible": "25000"
         }
 
