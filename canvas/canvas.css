@@ -1,0 +1,65 @@
+:root{
+
+    --font11: Amiko;
+    
+}
+
+@font-face {
+    font-family:Amiko_Bold;
+    src:url(Amiko-Bold.ttf);
+}
+
+
+.category_title_containers_A{
+border:1px solid #d3d3d3; 
+image-rendering: pixelated;
+
+width:100%;
+height:3.5rem;
+
+justify-content: center;
+align-items: center;
+
+border-top-left-radius: 3px;
+border-top-right-radius: 3px;
+
+box-shadow: 1px 0px 10px 1px rgb(0, 0, 0, 0.2);
+
+font-family: var(--font11);
+}
+
+.category_title_containers_B{
+border:1px solid #d3d3d3; 
+image-rendering: pixelated;
+
+width:100%;
+height:3.5rem;
+
+justify-content: center;
+align-items: center;
+
+border-top-left-radius: 3px;
+border-top-right-radius: 3px;
+
+box-shadow: 1px 0px 10px 1px rgb(0, 0, 0, 0.2);
+
+font-family: var(--font11);
+}
+
+.category_title_containers_C{
+border:1px solid #d3d3d3; 
+image-rendering: pixelated;
+
+width:100%;
+height:3.5rem;
+
+justify-content: center;
+align-items: center;
+
+border-top-left-radius: 3px;
+border-top-right-radius: 3px;
+
+box-shadow: 1px 0px 10px 1px rgb(0, 0, 0, 0.2);
+
+font-family: var(--font11);
+}
