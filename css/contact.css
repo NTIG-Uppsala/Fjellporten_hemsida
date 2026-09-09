@@ -52,10 +52,11 @@
 
     display: flex;
 
-    width: 50%;
+    width: 45%;
     height: fit-content;
 
     min-height: 25rem;
+    min-width: 15rem;
 
     justify-content: space-evenly;
     align-items: center;
