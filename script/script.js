@@ -233,5 +233,3 @@ function hide_unused_boxes(){
 }
 
 add_products( { "has_filters": false }, {} )
-                                
-
