@@ -500,14 +500,9 @@ input:checked + .slider::before{
         -webkit-transform: translateX(99px);
         -ms-transform: translateX(99px);
         transform: translateX(99px);
+        
 }
 
-.switch .slider .moms_btn_on{
-
-        display: flex;
-        flex-direction: row;
-
-}
 
 .switch .slider .moms_btn_on, .switch .slider .moms_btn_off{
 
