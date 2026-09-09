@@ -124,6 +124,7 @@ main{
     height: fit-content;
 
     min-height: 13rem;
+
 }
 
 /* Innehåller telefon, adress och öppetids rutorna */
@@ -185,7 +186,6 @@ footer{
     color: #ffffff;
 
     font-style: italic;
-
 
 }
 
@@ -299,17 +299,38 @@ footer{
 
 }
 
-.copyright_text_container .cr_text{
+/* .copyright_text_container .cr_text{
 
     position: absolute;
     font-size: 1.2rem;
-    top: 79.2rem;
+    top: 51rem;
     right: 0rem;
-    /* height: fit-content; */
+    height: fit-content;
     width: 100%;
     color: white;
 
+} */
+
+.copyright_text_bottom_container{
+
+    position: relative;
+    bottom: 1rem;
+    width: 100%;
+    background-color: blue;
+    
 }
+
+.copyright_text_bottom_container .copyright_text_container .cr_text{
+
+    position: absolute;
+    right: 0rem;
+    width: 100%;
+    color: darkred;
+    font-size: 1rem;
+
+}
+
+
 
 @font-face {
     font-family: Amiko;

@@ -164,7 +164,7 @@
 
 }
 
-.copyright_text_container .cr_text{
+/* .copyright_text_container .cr_text{
 
     position: absolute;
     top: 39rem;
@@ -173,7 +173,7 @@
     width: 100%;
     color: white;
 
-}
+} */
 
 
 @font-face {
