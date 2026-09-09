@@ -431,16 +431,17 @@ p{
 
         position: relative;
         display: inline-block;
-        width: 60px;
+        width: 90px;
         height: 34px;
 
 }
 
 .switch input{
 
-        opacity: 0;
+        display: none;
+        /* opacity: 0;
         width: 0;
-        height: 0;
+        height: 0; */
 
 }
 
@@ -453,7 +454,7 @@ p{
         right: 0;
         margin-left: 0.8rem;
         bottom: 0;
-        width: 2.7rem;
+        width: 8rem;
         height: 1.5rem;
         background-color: lightgrey;
         -webkit-transition: .4s;
@@ -490,7 +491,48 @@ input:focus + .slider{
 
 input:checked + .slider::before{
 
-        -webkit-transform: translateX(17px);
-        -ms-transform: translateX(17px);
-        transform: translateX(17px);
+        -webkit-transform: translateX(99px);
+        -ms-transform: translateX(99px);
+        transform: translateX(99px);
+}
+
+.switch .slider .moms_btn_on{
+
+        display: flex;
+        flex-direction: row;
+
+}
+
+.switch .slider .moms_btn_on, .switch .slider .moms_btn_off{
+
+        color: white;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        font-size: 10px;
+        font-family: Verdana, sans-serif;
+
+}
+
+input:checked + .slider .moms_btn_on{
+
+        display: block;
+}
+
+input:checked + .slider .moms_btn_off{
+
+        display: none;
+        
+}
+
+.slider.round{
+
+        border-radius: 34px;
+
+}
+
+.slider.round::before{
+
+        border-radius: 50%;
 }
