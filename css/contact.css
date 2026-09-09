@@ -1,0 +1,38 @@
+
+#information_boxes_container{
+
+    display: flex;
+
+    width: 95%;
+    height: fit-content;
+    min-height: 20rem;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+    border-radius: 5px;
+
+    margin-top: 1rem;
+
+}
+
+.information_boxes{
+
+    display: flex;
+
+    width: 35%;
+    height: 6rem;
+
+    min-width: fit-content;
+
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+    border-radius: 5px;
+}
