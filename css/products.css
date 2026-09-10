@@ -137,7 +137,7 @@
 
         display: flex;
 
-        font-size: 0.9rem;
+        font-size: 0.8rem;
         height: 3rem;
         width: 100%;
         
@@ -277,20 +277,16 @@
         border: none;
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
         border-radius: 2px;
+        transition: height 1s;
 
 }
 #filter_btn:hover{
 
         transition: 0.7s;
-
-}
-
-#filter_and_moms_btn_container #moms_btn:hover{
-
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.5);
-        transition: 0.7s;
 
 }
+
 
 /* Styling för filterinnehållet */
 #filter_content_container{
@@ -581,5 +577,3 @@ input:checked + .slider .moms_btn_off{
 
         }   
 }
-
-
