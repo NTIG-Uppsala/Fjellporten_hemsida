@@ -181,12 +181,16 @@
 
 
 @font-face {
+
     font-family: Amiko;
     src: url(/media/Amiko-Regular.ttf);
+    
 }
 
 @font-face {
+
     font-family: Amiko;
     src: url(/media/Amiko-Bold.ttf);
     font-weight: bold;
+
 }
