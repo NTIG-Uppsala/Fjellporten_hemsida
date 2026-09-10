@@ -1,7 +1,7 @@
 :root{
 
-        --gradient_1: linear-gradient(40deg,white, white 80%, rgb(204,0,255) 80.3%, rgb(255,0,237)100%);
-        --gradient_2: linear-gradient(40deg,white, white 80%, rgb(0,191,99) 80.3%, rgb(82,255,193)100%);
+        --gradient_1: linear-gradient(40deg,white, white 85%, rgb(204,0,255) 85.3%, rgb(255,0,237)100%);
+        --gradient_2: linear-gradient(40deg,white, white 85%, rgb(0,191,99) 85.3%, rgb(82,255,193)100%);
         --product_title_font: Amiko;
         --font_1: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 
@@ -59,7 +59,7 @@
         height: fit-content;
         top: 110%;
 
-        z-index: 1;
+        z-index: 2;
 
         text-align: center;
 
@@ -139,8 +139,7 @@
     
 }
 
-/* Box som rubrik för kategoriboxar ligger i */
-.premium_product_title_container{
+.product_title_container{
 
         display: flex;
 
@@ -154,28 +153,23 @@
         align-items: center;
         text-align: center;
 
-        background-image: var(--gradient_1);
-        
         font-family: var(--product_title_font); 
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
+
+        z-index: 1;
+
 }
 
-.budget_product_title_container{
+/* Box som rubrik för kategoriboxar ligger i */
+.premium_product_title_container_gradient{
 
-        display: flex;
+        background-image: var(--gradient_1);   
+}
 
-        font-size: 0.9rem;
-        height: 3rem;
-        width: 100%;
-        
-
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
+.budget_product_title_container_gradient{
 
         background-image: var(--gradient_2);
-        
-        font-family: var(--product_title_font);
 }
 
 
