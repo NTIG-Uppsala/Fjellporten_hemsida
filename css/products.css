@@ -174,7 +174,7 @@
 
 
 /* Ruta som produkter ligger i */
-.cars_container{
+.cars_containers{
 
         display: flex;
 
@@ -234,7 +234,7 @@
 
 
 /* Ruta som filter och momsknapparna och filterinnehållet ligger i */
-.filter_content_and_button_container{
+.filter_content_and_button_containers{
 
 
         display: flex;
@@ -342,7 +342,7 @@
 }
 
 /* Styling för alternativen inuti filterrutan */
-#select_tags_containers select{
+.select_tags_containers select{
 
         display: flex;
 
@@ -405,7 +405,7 @@
 }
 
 /* Styling för alternativknappar i filterinnehållet */
-#select_tags_containers{
+.select_tags_containers{
 
         display: flex;
 
