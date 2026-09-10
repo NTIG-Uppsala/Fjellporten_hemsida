@@ -297,7 +297,7 @@
 
         display: flex;
 
-        height: fit-content;
+        height: 0rem;
         width: 100%;
 
         flex-direction: column;
