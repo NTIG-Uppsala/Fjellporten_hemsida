@@ -545,4 +545,5 @@ input:checked + .slider .moms_btn_off{
         font-weight: bold;
 
         font-family: var(--font_1);
+        
 }
