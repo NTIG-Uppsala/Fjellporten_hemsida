@@ -26,12 +26,15 @@
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
         border-radius: 5px;
+
 }
 
 /* Boxar för bilinformnation (t.ex. Suzuki Ignis Allgrip) */
 .product_info_boxes{
 
         display: flex;
+
+        position: relative;
 
         min-width: 10rem;
 
@@ -42,24 +45,19 @@
         height: fit-content;
         width: 30%;
 
-        position: relative;
-
-        /* background-color: purple; */
-
-
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
 }
 
 /* Visar information om en specifik bil när man hovrar */
 .pop_up{
-        
 
         width: 100%;
         height: fit-content;
         top: 110%;
 
         z-index: 2;
+        position: absolute;
 
         text-align: center;
 
@@ -72,20 +70,18 @@
 
         visibility: hidden;
 
-        position: absolute;
-
 }
 
 /* text inuti popup */
 .pop_up p{
 
         font-size: 0.9rem;
+
         line-height: 1.2rem;
-
-        font-family: var(--font_1);
-
         margin-left: 10%;
         margin-right: 10%;
+
+        font-family: var(--font_1);
 
 }
 
@@ -106,12 +102,12 @@
     justify-content: center;
     align-items: center;
 
+    background-color: white;
+
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
     
     font-family: Amiko;
-
-    background-color: white;
 
 }
 
@@ -164,12 +160,14 @@
 /* Box som rubrik för kategoriboxar ligger i */
 .premium_product_title_container_gradient{
 
-        background-image: var(--gradient_1);   
+        background-image: var(--gradient_1);
+
 }
 
 .budget_product_title_container_gradient{
 
         background-image: var(--gradient_2);
+
 }
 
 
@@ -190,7 +188,7 @@
 
 #error_message_container{
 
-        
+        display: none;
 
         min-width: 17rem;
         min-height: 11rem;
@@ -206,7 +204,7 @@
 
         border-radius: 5px;
 
-        display: none;
+        
 
 }
 
@@ -236,7 +234,6 @@
 /* Ruta som filter och momsknapparna och filterinnehållet ligger i */
 .filter_content_and_button_containers{
 
-
         display: flex;
         
         height: fit-content;
@@ -244,7 +241,6 @@
         top: 0;
         flex-direction: column;
         justify-content: end;
-
         position: sticky;
         z-index: 1;
 
@@ -274,14 +270,14 @@
         height: 1.5rem;
         width: fit-content;
         margin-right: 1.2rem;
-        border-radius: 2px;
 
         background-color: white;
-        font-weight: bold;
         
+        font-weight: bold;
         font-family: var(--font_1);
         border: none;
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+        border-radius: 2px;
 
 }
 
@@ -294,8 +290,8 @@
 
 #filter_and_moms_btn_container #moms_btn:hover{
 
-        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.5);
         transition: 0.7s;
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.5);
         
 }
 
@@ -312,7 +308,9 @@
         flex-wrap: wrap;
 
         justify-content: center;
+
         background-color: white;
+
         overflow-y: hidden;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
@@ -326,16 +324,15 @@
 #filter_and_moms_btn_container #moms_btn{
 
         height: 1.5rem;
+        width: fit-content;
         margin-left: 0.5rem;
-
+        
         background-color: white;
         font-weight: bold;
         
         font-family: var(--font_1);
         border: none;
         border-radius: 2px;
-        
-        width: fit-content;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
@@ -362,8 +359,7 @@
         
         border: solid;
         
-        border-color: lightgray;
-        
+        border-color: lightgray;     
         
 }
 
@@ -387,7 +383,6 @@
 
         width: 40%;
         min-width: 8rem;
-
         height: 2rem;
 
         margin-top: 2rem;
@@ -396,12 +391,13 @@
         justify-content: center;
         text-align: center;
 
-        overflow-x: none;
+        
         
         background-color: white;     
         border-color: lightgray;
-        
 
+        overflow-x: none;
+        
 }
 
 /* Styling för alternativknappar i filterinnehållet */
@@ -424,7 +420,9 @@ p{
 .switch{
 
         position: relative;
+
         display: inline-block;
+
         width: 90px;
         height: 34px;
 
@@ -433,39 +431,44 @@ p{
 .switch input{
 
         display: none;
-        /* opacity: 0;
-        width: 0;
-        height: 0; */
 
 }
 
 .slider{
 
         position: absolute;
-        cursor: pointer;
+
+        height: 1.5rem;
+        width: 3rem;
+
         top: 0.3rem;
         left: 0.5rem;
         right: 0;
         margin-left: 0.8rem;
         bottom: 0;
-        width: 3rem;
-        height: 1.5rem;
+        
         background-color: lightgrey;
+        
         -webkit-transition: .4s;
         transition: .4s;
         box-shadow: inset 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+        cursor: pointer;
 
 }
 
 .slider:before{
 
         position: absolute;
-        content: "";
+
+        
         height: 19px;
         width: 19px;
+
         left: 0.2rem;
         top: 0.15rem;
+
         background-color: white;
+        content: "";
         -webkit-transition: .4s;
         transition: .4s;
 
@@ -493,14 +496,17 @@ input:checked + .slider::before{
 
 
 .switch .slider .moms_btn_on, .switch .slider .moms_btn_off{
-
-        color: white;
+        
         position: absolute;
-        transform: translate(-50%, -50%);
+
+        font-size: 10px;
+
         top: 50%;
         left: 50%;
-        font-size: 10px;
+        
+        color: white;
         font-family: Verdana, sans-serif;
+        transform: translate(-50%, -50%);
 
 }
 
@@ -530,11 +536,11 @@ input:checked + .slider .moms_btn_off{
 
         display: flex;
 
+        font-size: 0.9rem;
+
         justify-content: center;
         margin-right: 38rem;
         margin-top: 1.1rem;
-
-        font-size: 0.9rem;
 
         font-weight: bold;
 
