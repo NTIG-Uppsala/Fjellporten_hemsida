@@ -10,7 +10,7 @@
 </head>
 <body>
 
-    <!-- /* Ruta runt hela skärmen för att centrera innehåll*/ -->
+    <!-- Ruta runt hela skärmen för att centrera innehåll -->
     <div class="window">
 
         <div id="main_container">
@@ -19,7 +19,7 @@
 
                 <header>
 
-                    <!-- /* Rubriker */ -->
+                    <!-- Rubriker -->
                     <div id="name_box">
 
                         <h1> <i> FJELLPORTENS </i> </h1> 
@@ -28,11 +28,11 @@
                     
                     </div>
 
-                        <div id="middle_line"></div>
+                        <div id="middle_line" ></div>
 
                         <div id="header_info_box">
 
-                            <h2> BILUTHYRNING FÖR KÖRNING GENOM NORRLAND OCH NORRA NORGE</h2>
+                            <h2> BILUTHYRNING FÖR KÖRNING GENOM NORRLAND OCH NORRA NORGE </h2>
 
                         </div>
 
@@ -49,13 +49,13 @@
 
                 <main>
 
-                        <!-- /* Ruta som filter och momsknapparna och filterinnehållet ligger i -->
-                        <div class="filter_content_and_button_container">
+                        <!-- Ruta som filter och momsknapparna och filterinnehållet ligger i -->
+                        <div class="filter_content_and_button_containers">
 
                             <div id="filter_content_container">
                                 
-                                <!-- /* filter alternativ */ -->
-                                <div id="select_tags_containers">
+                                <!-- filter alternativ -->
+                                <div class="select_tags_containers">
 
                                     <select onchange="filter_products()" name="type" id="type_input" autocomplete="off">
                                         
@@ -69,7 +69,7 @@
 
                                 </div>
 
-                                <div id="select_tags_containers">
+                                <div class="select_tags_containers">
 
                                     <select onchange="filter_products()" name="drivmedel" id="fuel_input" autocomplete="off">
 
@@ -84,7 +84,7 @@
 
                                 </div>
 
-                                <div id="select_tags_containers">
+                                <div class="select_tags_containers">
                                     
                                     <select onchange="filter_products()" name="växellåda" id="gearbox_input" autocomplete="off">
 
@@ -96,7 +96,7 @@
 
                                 </div>
 
-                                <div id="select_tags_containers">
+                                <div class="select_tags_containers">
 
                                     <select onchange="filter_products()" name="drivning" id="drive_input">
 
@@ -111,7 +111,7 @@
                                     
                                 </div>
 
-                                <div id="select_tags_containers">
+                                <div class="select_tags_containers">
 
                                     <select onchange="filter_products()" name="saten" id="seats_input">
 
@@ -124,7 +124,7 @@
 
                                 </div>
 
-                                <div id="select_tags_containers">
+                                <div class="select_tags_containers">
 
                                     <select onchange="filter_products()" name="dorrar" id="doors_input">
 
@@ -137,7 +137,7 @@
 
                                 </div>
 
-                                <!-- /* Filteralternativ med intervall */ -->
+                                <!-- Filteralternativ med intervall -->
                                 <div class="interval_select_tags_containers">
 
                                     <select onchange="filter_products()" name="price_day_min" id="price_day_min_input" autocomplete="off">
@@ -155,7 +155,7 @@
 
                                     </select>
 
-                                    <!-- /* streck mellan intervallknappar */ -->
+                                    <!-- streck mellan intervallknappar -->
                                     <p>-</p>
 
                                     <select selected onchange="filter_products()" name="price_day_max" id="price_day_max_input" autocomplete="off">
@@ -178,8 +178,6 @@
                             </div>
 
                             <div id="filter_and_moms_btn_container" onchange="change_moms()">
-
-                                <!-- <button id="moms_btn" onclick="change_moms()">Moms</button> -->
 
                                 <label class="switch">
 
@@ -209,10 +207,7 @@
 
                             </div>
 
-                        <div class="cars_container" id="small_cars_container">
-                        
-
-                        </div>
+                        <div class="cars_containers" id="small_cars_container"></div>
 
                     </section>
 
@@ -222,9 +217,9 @@
 
                             <h2>Större personbilar</h2>
 
-                            </div>
+                        </div>
 
-                            <div class="cars_container" id="large_cars_container"></div>
+                        <div class="cars_containers" id="large_cars_container"></div>
 
                         </section>
 
@@ -236,7 +231,7 @@
 
                             </div>
 
-                        <div class="cars_container" id="camper_cars_container">
+                        <div class="cars_containers" id="camper_cars_container">
 
                     </section>
 
