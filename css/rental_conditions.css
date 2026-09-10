@@ -111,6 +111,14 @@
     margin-left: 3%;
     margin-right: 3%;
 
+    background-color: white;
+
+    border-radius: 3px;
+
+    border: none;
+
+    box-shadow: 1px 1px 3px 1px rgb(0, 0, 0, 0.3);
+
 }
 
 

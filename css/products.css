@@ -292,7 +292,7 @@
 
         display: flex;
 
-        height: fit-content;
+        height: 0rem;
         width: 100%;
 
         flex-direction: column;
@@ -306,6 +306,8 @@
 
         -webkit-transition: 1s;
         transition: height 1s;
+
+        background-color: white;
 
 }
 
@@ -389,7 +391,6 @@
 
         width: 90px;
         height: 34px;
-
 
 }
 
