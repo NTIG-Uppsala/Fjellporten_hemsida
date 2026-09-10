@@ -312,6 +312,8 @@
         -webkit-transition: 1s;
         transition: height 1s;
 
+        background-color: white;
+
 }
 
 /* Styling för alternativen inuti filterrutan */
@@ -394,7 +396,6 @@
 
         width: 90px;
         height: 34px;
-
 
 }
 
