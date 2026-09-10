@@ -41,8 +41,8 @@
                 <nav>
 
                     <a class="nav_links" href="/index.html"> Home </a>
-                    <a class="nav_links" href="/HTML/contact.html"> Kontakt </a> 
                     <a class="nav_links" href="/HTML/products.html"> Produkter </a> 
+                    <a class="nav_links" href="/HTML/contact.html"> Kontakt </a> 
                     <a class="nav_links" href="/HTML/rental_conditions.html"> Hyresvillkor </a>
 
                 </nav>
@@ -53,88 +53,91 @@
                         <div class="filter_content_and_button_container">
 
                             <div id="filter_content_container">
-                                
+
+                                <div id="none_interval_select_tags_containers">
                                 <!-- /* filter alternativ */ -->
-                                <div id="select_tags_containers">
+                                    <div id="select_tags_containers">
 
-                                    <select onchange="filter_products()" name="type" id="type_input" autocomplete="off">
+                                        <select onchange="filter_products()" name="type" id="type_input" autocomplete="off">
+                                            
+                                            <option value="none" selected>Välj biltyp</option>
+                                            <option value="Mindre bil">Mindre Bil</option>
+                                            <option value="Större bil">Större Bil</option>
+                                            <option value="Campervan">Campervan</option>
+                                            <option value="Helintegrerad">Helintegrerad</option>
+
+                                        </select>
+
+                                    </div>
+
+                                    <div id="select_tags_containers">
+
+                                        <select onchange="filter_products()" name="drivmedel" id="fuel_input" autocomplete="off">
+
+                                            <option value="none" selected>Välj drivmedel</option>
+                                            <option value="Bensin">Bensin</option>
+                                            <option value="Hybrid">Hybrid</option>
+                                            <option value="El">El</option>
+                                            <option value="Diesel">Diesel</option>
+                                            <option value="Mildhybrid diesel">Mildhybrid diesel</option>
+
+                                        </select>
+
+                                    </div>
+
+                                    <div id="select_tags_containers">
                                         
-                                        <option value="none" selected>Välj biltyp</option>
-                                        <option value="Mindre bil">Mindre Bil</option>
-                                        <option value="Större bil">Större Bil</option>
-                                        <option value="Campervan">Campervan</option>
-                                        <option value="Helintegrerad">Helintegrerad</option>
+                                        <select onchange="filter_products()" name="växellåda" id="gearbox_input" autocomplete="off">
 
-                                    </select>
+                                            <option value="none" selected>Välj växellåda</option>
+                                            <option value="Manuell">Manuell</option>
+                                            <option value="Automat">Automat</option>
 
-                                </div>
+                                        </select>
 
-                                <div id="select_tags_containers">
+                                    </div>
 
-                                    <select onchange="filter_products()" name="drivmedel" id="fuel_input" autocomplete="off">
+                                    <div id="select_tags_containers">
 
-                                        <option value="none" selected>Välj drivmedel</option>
-                                        <option value="Bensin">Bensin</option>
-                                        <option value="Hybrid">Hybrid</option>
-                                        <option value="El">El</option>
-                                        <option value="Diesel">Diesel</option>
-                                        <option value="Mildhybrid diesel">Mildhybrid diesel</option>
+                                        <select onchange="filter_products()" name="drivning" id="drive_input">
 
-                                    </select>
+                                            <option value="none" selected>Välj drivning</option>
+                                            <option value="Framhjul">Framhjul</option>
+                                            <option value="AWD">AWD</option>
+                                            <option value="Permanent AWD">Permanent AWD</option>
+                                            <option value="4WD">4WD</option>
+                                            <option value="4WD låsbar">4WD låsbar</option>
 
-                                </div>
+                                        </select>
+                                        
+                                    </div>
 
-                                <div id="select_tags_containers">
-                                    
-                                    <select onchange="filter_products()" name="växellåda" id="gearbox_input" autocomplete="off">
+                                    <div id="select_tags_containers">
 
-                                        <option value="none" selected>Välj växellåda</option>
-                                        <option value="Manuell">Manuell</option>
-                                        <option value="Automat">Automat</option>
+                                        <select onchange="filter_products()" name="saten" id="seats_input">
 
-                                    </select>
+                                            <option selected value="none">Välj antal säten</option>
+                                            <option value="4">4</option>
+                                            <option value="5">5</option>
+                                            <option value="7">7</option>
 
-                                </div>
+                                        </select>
 
-                                <div id="select_tags_containers">
+                                    </div>
 
-                                    <select onchange="filter_products()" name="drivning" id="drive_input">
+                                    <div id="select_tags_containers">
 
-                                        <option value="none" selected>Välj drivning</option>
-                                        <option value="Framhjul">Framhjul</option>
-                                        <option value="AWD">AWD</option>
-                                        <option value="Permanent AWD">Permanent AWD</option>
-                                        <option value="4WD">4WD</option>
-                                        <option value="4WD låsbar">4WD låsbar</option>
+                                        <select onchange="filter_products()" name="dorrar" id="doors_input">
 
-                                    </select>
-                                    
-                                </div>
+                                            <option selected value="none">Välj antal dörrar</option>
+                                            <option value="3">3</option>
+                                            <option value="4">4</option>
+                                            <option value="5">5</option>
 
-                                <div id="select_tags_containers">
+                                        </select>
 
-                                    <select onchange="filter_products()" name="saten" id="seats_input">
-
-                                        <option selected value="none">Välj antal säten</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="7">7</option>
-
-                                    </select>
-
-                                </div>
-
-                                <div id="select_tags_containers">
-
-                                    <select onchange="filter_products()" name="dorrar" id="doors_input">
-
-                                        <option selected value="none">Välj antal dörrar</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-
-                                    </select>
-
+                                    </div>
+                                
                                 </div>
 
                                 <!-- /* Filteralternativ med intervall */ -->
@@ -156,8 +159,7 @@
                                     </select>
 
                                     <!-- /* streck mellan intervallknappar */ -->
-                                    <p>-</p>
-
+                                
                                     <select selected onchange="filter_products()" name="price_day_max" id="price_day_max_input" autocomplete="off">
 
                                         <option value="10000000">Välj högsta pris</option>
@@ -181,17 +183,21 @@
 
                                 <!-- <button id="moms_btn" onclick="change_moms()">Moms</button> -->
 
-                                <label class="switch">
+                                <div id="slider_and_text_container">
 
-                                    <input type="checkbox" onclick="change_moms()" autocomplete="off">
-                                    <div class="slider" onclick="change_moms()"></div>
+                                    <label class="switch">
 
-                                </label>
+                                        <input type="checkbox" onclick="change_moms()" autocomplete="off">
+                                        <div class="slider" onclick="change_moms()"></div>
 
-                                <div id="moms_text">
+                                    </label>
 
-                                    <p >Moms</p>
+                                    <div id="moms_text">
 
+                                        <p >Moms</p>
+
+                                    </div>
+                                    
                                 </div>
 
                                 
