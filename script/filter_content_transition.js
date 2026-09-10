@@ -9,17 +9,13 @@ function move_btn() {
           filter_container.style.height = "fit-content";
           is_first_press = false;
 
-        }
-
-        if (filter_container.style.height === "0rem") {
+        } else if (filter_container.style.height === "0rem") {
             
             filter_container.style.height = "fit-content";
 
-        } 
-        
-        else {
+        } else {
 
             filter_container.style.height = "0rem";
-            
+ 
         }
 };
