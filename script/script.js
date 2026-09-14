@@ -3,7 +3,7 @@ const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
 const error_message_box = document.getElementById("error_message_container")
-// Input taggar
+// Inputtaggar
 const type_input = document.getElementById("type_input")
 const fuel_input = document.getElementById("fuel_input")
 const gearbox_input = document.getElementById("gearbox_input")
@@ -12,7 +12,7 @@ const seats_input = document.getElementById("seats_input")
 const doors_input = document.getElementById("doors_input")
 const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
-// boolians
+// booleans
 let moms_is_activated = false;
 let follows_filters = true; 
 
@@ -33,7 +33,7 @@ async function add_products(filters, price_filters){
 
     // när funtionen kallas första gången är filters false, och filters är ej igång.
 
-    if( filters.has_filters === false){
+    if( filters.has_filters === false ){
 
         for (i in products) {
 
@@ -93,7 +93,7 @@ async function add_products(filters, price_filters){
 
 function filter_products(){
     
-    // Alla parametrar som krävs för hemsidas filtrering
+    // Alla parametrar som krävs för hemsidans filtrering
     let filters = {
 
             "has_filters": true,
@@ -157,7 +157,7 @@ function get_product_price(i, products){
 
 }
 
-// Retunerar en budget eller premium div beroende på produktens pricerange
+// Returnerar en budget eller premium div beroende på produktens pricerange
 function get_product_div(i, products, product_price){
 
     const car_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${products[i].price_per_day} kr </p> <p> Pris/vecka: ${products[i].price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${ products[i].model }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
