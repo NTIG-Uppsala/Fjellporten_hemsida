@@ -7,7 +7,7 @@
 
 }
 
-/* Den vita rutan med box shadow runt kategoriboxarna (t.ex Mindre personbilar)*/
+/* Den vita rutan med box-shadow runt kategoriboxarna (t.ex Mindre personbilar) */
 .categories_containers{
 
         display: flex;
@@ -228,7 +228,7 @@
 }
 
 
-/* Ruta som filter och momsknapparna och filterinnehållet ligger i */
+/* Ruta som filter, momsknapparna och filterinnehållet ligger i */
 .filter_content_and_button_containers{
 
         display: flex;
@@ -355,7 +355,7 @@
 
 }
 
-/* Positionering fav intervallknappar */
+/* Positionering av intervallknappar */
 .interval_select_tags_containers{
         
         display: flex;
