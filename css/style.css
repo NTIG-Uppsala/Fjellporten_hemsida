@@ -122,7 +122,7 @@ main{
 
 }
 
-/* Innehåller telefon, adress och öppetids rutorna */
+/* Innehåller rutorna för telefon, address och öppettider */
 footer{  
 
     display: flex;
@@ -258,7 +258,7 @@ footer{
 }
 
 
-/* Telefon, adress och öppetid lådorna */
+/* Lådorna för telefon, address och öppettider */
 .footer_information_boxes{ 
 
     display: flex;
