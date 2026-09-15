@@ -7,7 +7,7 @@
 
 }
 
-#title_and_categorys_container{
+#title_and_categories_container{
 
     display: flex;
 
@@ -68,7 +68,7 @@
 
 }
 
-#categorys_container{
+#categories_container{
 
     display: flex;
 
@@ -161,7 +161,7 @@
 
 }
 
-.category_prie_containers{
+.category_price_containers{
 
     display: flex;
 
@@ -173,7 +173,7 @@
 
 }
 
-.category_prie_containers h3{
+.category_price_containers h3{
 
     font-family: var(--font_2);
 
