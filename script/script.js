@@ -13,7 +13,7 @@ const doors_input = document.getElementById("doors_input")
 const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
 // booleans
-let moms_is_activated = false;
+let moms_is_activated = true;
 let follows_filters = true; 
 
 async function add_products(filters, price_filters){
@@ -145,11 +145,11 @@ function get_product_price(i, products){
 
     if(moms_is_activated){
 
-        product_price = products[i].price_per_day
+        product_price = Math.round(products[i].price_per_day * moms)
 
     } else{
 
-        product_price = Math.round(products[i].price_per_day * moms)
+        product_price = products[i].price_per_day
 
     }
 
