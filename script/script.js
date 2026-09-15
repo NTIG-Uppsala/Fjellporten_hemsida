@@ -74,9 +74,9 @@ async function add_products(filters, price_filters){
 
             if(follows_filters === true){
 
-                if(Number(products[i].price_per_day) > Number(price_filters.price_per_day_min)){
+                if(Number(products[i].price_per_day) >= Number(price_filters.price_per_day_min)){
 
-                    if(Number(products[i].price_per_day) < Number(price_filters.price_per_day_max)){
+                    if(Number(products[i].price_per_day) <= Number(price_filters.price_per_day_max)){
 
                         add_products_to_page(i, products, car_div, product_price)
 
