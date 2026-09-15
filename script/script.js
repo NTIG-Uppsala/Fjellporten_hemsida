@@ -145,11 +145,11 @@ function get_product_price(i, products){
 
     if(moms_is_activated){
 
-        product_price = products[i].price_per_day * moms
+        product_price = products[i].price_per_day
 
     } else{
 
-        product_price = products[i].price_per_day
+        product_price = Math.round(products[i].price_per_day * moms)
 
     }
 
