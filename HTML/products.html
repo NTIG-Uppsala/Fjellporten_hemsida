@@ -180,29 +180,30 @@
 
                             </div>
 
-                            <div id="filter_and_moms_btn_container" onchange="change_moms()">
+                            <a onchange="change_moms()">
+                                <div id="filter_and_moms_btn_container" >
 
-                                <div id="slider_and_text_container">
+                                    <div id="slider_and_text_container">
 
-                                    <label class="switch">
+                                        <label class="switch">
 
-                                        <input type="checkbox" onclick="change_moms()" autocomplete="off">
-                                        <div class="slider" onclick="change_moms()"></div>
+                                            <input type="checkbox" autocomplete="off">
+                                            <div class="slider"></div>
 
-                                    </label>
+                                        </label>
 
-                                    <div id="moms_text">
+                                        <div id="moms_text">
 
-                                        <p> Moms </p>
+                                            <p> Moms </p>
 
+                                        </div>
+                                        
                                     </div>
                                     
+                                    <button id="filter_btn" onclick="move_btn()">Filter</button>
+
                                 </div>
-
-                                
-                                <button id="filter_btn" onclick="move_btn()">Filter</button>
-
-                            </div>
+                            </a>
                         </div>
 
                     <section class="categories_containers">
