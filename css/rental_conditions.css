@@ -121,6 +121,21 @@
 
 }
 
+.rental_details{
+
+    margin-left: 2rem;
+    margin-right: 2rem;
+    line-height: 1.5rem;
+    margin-top: 0rem;
+
+}
+
+#rental_conditions_title{
+
+    font-size: 3rem;
+    
+}
+
 
 @font-face {
 
