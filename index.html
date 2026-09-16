@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fjellportens Biluthyrning</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/main_page.css">
-    
+
 </head>
+
 <body>
 
     <!-- Ruta som innehåller sidan och är vad som låter den centreras i webbfönstret. -->
@@ -18,90 +20,110 @@
 
             <div id="flag_box"></div>
 
-                <!-- Rubrikrutan. -->
-                <header>
+            <!-- Rubrikrutan. -->
+            <header>
 
-                    <!-- Företagsnamnet. -->
-                    <div id="name_box"> 
+                <!-- Företagsnamnet. -->
+                <div id="name_box">
 
-                        <h1> FJELLPORTENS BILUTHYRNING </h1>
-                    
+                    <h1> FJELLPORTENS BILUTHYRNING </h1>
+
+                </div>
+
+                <div id="middle_line"></div>
+
+                <!-- Mindre beskrivning av företaget. -->
+                <div id="header_info_box">
+
+                    <h2> BILUTHYRNING FÖR KÖRNING GENOM NORRLAND OCH NORRA NORGE</h2>
+
+                </div>
+
+            </header>
+
+            <!-- Fält som inkluderar länkar till andra delar av webbplatsen. -->
+            <nav>
+
+                <a class="nav_links" href="/index.html"> Hem </a>
+                <a class="nav_links" href="/HTML/products.html"> Produkter </a>
+                <a class="nav_links" href="/HTML/contact.html"> Kontakt </a>
+                <a class="nav_links" href="/HTML/rental_conditions.html"> Hyresvillkor </a>
+
+            </nav>
+
+            <!-- Kategorifält med de olika produktstyperna. -->
+            <main>
+
+                <!--  Rubrik för kategorier. -->
+                <section id="title_and_categories_container">
+
+                    <a href="HTML/products.html" id="title_container">
+
+                        <div>
+                            <h2> Se våra produkter </h2>
+                        </div>
+
+                    </a>
+
+                    <div id="categories_container">
+
+                        <!-- Rutan för Mindre personbilar med en länk som leder till produktsidan. -->
+                        <article class="category_containers">
+
+                            <a href="HTML/products.html">
+                                <div class="category_title_containers" id="title_gradient_1">
+                                    <h2> Mindre personbilar </h2>
+                                </div>
+                            </a>
+
+                            <div class="category_price_containers">
+                                <h3> Från 495 kr/dygn </h3>
+                            </div>
+
+                        </article>
+
+                        <!-- Rutan för Större personbilar med en länk som leder till produktsidan. -->
+                        <article class="category_containers">
+
+                            <a href="HTML/products.html">
+                                <div class="category_title_containers" id="title_gradient_2">
+                                    <h2> Stora personbilar </h2>
+                                </div>
+                            </a>
+
+                            <div class="category_price_containers">
+                                <h3> Från 795 kr/dygn </h3>
+                            </div>
+
+                        </article>
+
+                        <!-- Rutan för Husbilar som leder med en länk till produktsidan. -->
+                        <article class="category_containers">
+
+                            <a href="HTML/products.html">
+                                <div class="category_title_containers" id="title_gradient_3">
+                                    <h2> Husbilar </h2>
+                                </div>
+                            </a>
+
+                            <div class="category_price_containers">
+                                <h3> Från 1 295 kr/dygn </h3>
+                            </div>
+
+                        </article>
+
                     </div>
 
-                        <div id="middle_line"></div>
-                        
-                        <!-- Mindre beskrivning av företaget. -->
-                        <div id="header_info_box">
+                </section>
 
-                            <h2> BILUTHYRNING FÖR KÖRNING GENOM NORRLAND OCH NORRA NORGE</h2>
-
-                        </div>
-
-                </header>
-
-                <!-- Fält som inkluderar länkar till andra delar av webbplatsen. -->
-                <nav>
-
-                    <a class="nav_links" href="/index.html"> Hem </a>
-                    <a class="nav_links" href="/HTML/products.html"> Produkter </a> 
-                    <a class="nav_links" href="/HTML/contact.html"> Kontakt </a> 
-                    <a class="nav_links" href="/HTML/rental_conditions.html"> Hyresvillkor </a>
-
-                </nav>
-
-                <!-- Kategorifält med de olika produktstyperna. -->
-                <main>
-
-                    <!--  Rubrik för kategorier. -->
-                    <section id="title_and_categories_container">
-
-                        <a href="HTML/products.html" id="title_container">
-
-                            <div> <h2> Se våra produkter </h2> </div>
-                            
-                        </a>
-
-                        <div id="categories_container">
-
-                            <!-- Rutan för Mindre personbilar med en länk som leder till produktsidan. -->
-                            <article class="category_containers">
-
-                                <a href="HTML/products.html"> <div class="category_title_containers" id="title_gradient_1" > <h2> Mindre personbilar </h2> </div></a>
-
-                                <div class="category_price_containers"> <h3> Från 495 kr/dygn </h3> </div>
-
-                            </article>
-                            
-                            <!-- Rutan för Större personbilar med en länk som leder till produktsidan. -->
-                            <article class="category_containers">
-
-                                <a href="HTML/products.html" > <div  class="category_title_containers" id="title_gradient_2"> <h2> Stora personbilar </h2> </div></a>
-
-                                <div class="category_price_containers"> <h3> Från 795 kr/dygn </h3> </div>
-
-                            </article>
-                            
-                            <!-- Rutan för Husbilar som leder med en länk till produktsidan. -->
-                            <article class="category_containers">
-
-                                <a href="HTML/products.html"> <div class="category_title_containers" id="title_gradient_3"> <h2> Husbilar </h2> </div></a>
-
-                                <div class="category_price_containers"> <h3> Från 1 295 kr/dygn </h3> </div>
-
-                            </article>
-
-                        </div>
-
-                    </section>
-
-                </main>
+            </main>
             <!-- Text som ger information om bakgrunden och dess bildtagare. -->
             <footer>
-                
+
                 <div class="footer_information_boxes">
 
                     <p> notreal@fjellporten.se </p>
-                    
+
                 </div>
 
                 <div class="footer_information_boxes">
@@ -124,7 +146,7 @@
                     <p> 10-16 helger </p>
 
                 </div>
- 
+
             </footer>
 
             <div class="copyright_text_bottom_container">
@@ -133,7 +155,7 @@
 
                     <a href="https://creativecommons.org/licenses/by-sa/4.0/">
 
-                    <p class="cr_text"> Image: Wikipedia / Tobias Klenze / CC-BY-SA 4.0 </p>
+                        <p class="cr_text"> Image: Wikipedia / Tobias Klenze / CC-BY-SA 4.0 </p>
 
                     </a>
 
@@ -148,4 +170,3 @@
 </body>
 
 </html>
-

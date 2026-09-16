@@ -1,14 +1,14 @@
-:root{
+:root {
 
-        --gradient_1: linear-gradient(40deg,white, white 80%, rgb(204,0,255) 80.3%, rgb(255,0,237)100%);
-        --gradient_2: linear-gradient(40deg,white, white 80%, rgb(0,191,99) 80.3%, rgb(82,255,193)100%);
+        --gradient_1: linear-gradient(40deg, white, white 80%, rgb(204, 0, 255) 80.3%, rgb(255, 0, 237)100%);
+        --gradient_2: linear-gradient(40deg, white, white 80%, rgb(0, 191, 99) 80.3%, rgb(82, 255, 193)100%);
         --product_title_font: Amiko;
         --font_1: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 
 }
 
 /* Den vita rutan med box-shadow runt kategoriboxarna (t.ex Mindre personbilar) */
-.categories_containers{
+.categories_containers {
 
         display: flex;
 
@@ -30,7 +30,7 @@
 }
 
 /* Boxar för bilinformnation (t.ex. Suzuki Ignis Allgrip) */
-.product_info_boxes{
+.product_info_boxes {
 
         display: flex;
 
@@ -50,7 +50,7 @@
 }
 
 /* Visar information om en specifik bil när man hovrar */
-.pop_up{
+.pop_up {
 
         width: 100%;
         height: fit-content;
@@ -73,7 +73,7 @@
 }
 
 /* text inuti popup */
-.pop_up p{
+.pop_up p {
 
         font-size: 0.9rem;
 
@@ -85,39 +85,39 @@
 
 }
 
-.product_info_boxes:hover .pop_up{
+.product_info_boxes:hover .pop_up {
 
         visibility: visible;
 
 }
 
 /* Rubrik för varje kategoribox */
-.category_title_container{
+.category_title_container {
 
-    display: flex;
+        display: flex;
 
-    height: 3rem;
-    width: 100%;
+        height: 3rem;
+        width: 100%;
 
-    justify-content: center;
-    align-items: center;
+        justify-content: center;
+        align-items: center;
 
-    background-color: white;
+        background-color: white;
 
-    border-top-left-radius: 5px;
-    border-top-right-radius: 5px;
-    
-    font-family: Amiko;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+
+        font-family: Amiko;
 
 }
 
-.product_type_boxes p{
+.product_type_boxes p {
 
         display: flex;
 
 }
 
-.product_info_boxes_price{
+.product_info_boxes_price {
 
         display: flex;
 
@@ -130,17 +130,17 @@
         font-family: var(--font_1);
 
         background-color: white;
-    
+
 }
 
-.product_title_container{
+.product_title_container {
 
         display: flex;
 
         font-size: 0.8rem;
         height: 3rem;
         width: 100%;
-        
+
         flex-direction: row;
         justify-content: center;
         align-items: center;
@@ -155,13 +155,13 @@
 }
 
 /* Box som rubrik för kategoriboxar ligger i */
-.premium_product_title_container_gradient{
+.premium_product_title_container_gradient {
 
         background-image: var(--gradient_1);
 
 }
 
-.budget_product_title_container_gradient{
+.budget_product_title_container_gradient {
 
         background-image: var(--gradient_2);
 
@@ -169,7 +169,7 @@
 
 
 /* Ruta som produkter ligger i */
-.cars_containers{
+.cars_containers {
 
         display: flex;
 
@@ -183,7 +183,7 @@
 
 }
 
-#error_message_container{
+#error_message_container {
 
         display: none;
 
@@ -201,11 +201,11 @@
 
         border-radius: 5px;
 
-        
+
 
 }
 
-#error_message_container p{
+#error_message_container p {
 
         font-size: 1.2rem;
         font-family: var(--font_1);
@@ -217,22 +217,22 @@
 }
 
 @font-face {
-    font-family: Amiko;
-    src: url(/media/Amiko-Regular.ttf);
+        font-family: Amiko;
+        src: url(/media/Amiko-Regular.ttf);
 }
 
 @font-face {
-    font-family: Amiko;
-    src: url(/media/Amiko-Bold.ttf);
-    font-weight: bold;
+        font-family: Amiko;
+        src: url(/media/Amiko-Bold.ttf);
+        font-weight: bold;
 }
 
 
 /* Ruta som filter, momsknapparna och filterinnehållet ligger i */
-.filter_content_and_button_containers{
+.filter_content_and_button_containers {
 
         display: flex;
-        
+
         height: fit-content;
         width: 100%;
         top: 0;
@@ -244,7 +244,7 @@
 }
 
 /* Ruta som filter och momsknapparna ligger i */
-#filter_and_moms_btn_container{
+#filter_and_moms_btn_container {
 
         display: flex;
 
@@ -256,21 +256,21 @@
         align-items: center;
 
         background-color: white;
-        
+
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
 
 
 }
 
 /* Styling för filterknapp */
-#filter_btn{
+#filter_btn {
 
         height: 1.5rem;
         width: fit-content;
         margin-right: 1.2rem;
 
         background-color: white;
-        
+
         font-weight: bold;
         font-family: var(--font_1);
         border: none;
@@ -278,14 +278,15 @@
         border-radius: 2px;
 
 }
-#filter_btn:hover{
+
+#filter_btn:hover {
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.5);
 
 }
 
 /* Styling för filterinnehållet */
-#filter_content_container{
+#filter_content_container {
 
         display: flex;
 
@@ -310,14 +311,14 @@
 }
 
 /* Styling för alternativen inuti filterrutan */
-#filter_content_container select{
+#filter_content_container select {
 
         display: flex;
 
         width: 10rem;
         height: 2rem;
         border-width: 0.01rem;
-        
+
         flex-wrap: wrap;
         flex-direction: row;
         align-items: center;
@@ -332,11 +333,11 @@
 
         margin-bottom: 0.5rem;
 
-        margin-left:0.5rem;
-        margin-right:0.5rem;
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
 }
 
-#none_interval_select_tags_containers{
+#none_interval_select_tags_containers {
 
         display: flex;
 
@@ -353,8 +354,8 @@
 }
 
 /* Positionering av intervallknappar */
-.interval_select_tags_containers{
-        
+.interval_select_tags_containers {
+
         display: flex;
 
         width: 70%;
@@ -371,7 +372,7 @@
 
 
 /* Styling för alternativknappar i filterinnehållet */
-.select_tags_containers{
+.select_tags_containers {
 
         display: flex;
 
@@ -380,7 +381,7 @@
 
 }
 
-.switch{
+.switch {
 
         position: relative;
 
@@ -391,13 +392,13 @@
 
 }
 
-.switch input{
+.switch input {
 
         display: none;
 
 }
 
-.slider{
+.slider {
 
         display: flex;
 
@@ -411,9 +412,9 @@
         right: 0;
         margin-left: 0.8rem;
         bottom: 0;
-        
+
         background-color: green;
-        
+
         -webkit-transition: .4s;
         transition: .4s;
         box-shadow: inset 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
@@ -425,7 +426,7 @@
 
 }
 
-.slider:before{
+.slider:before {
 
         position: absolute;
         content: "";
@@ -443,31 +444,32 @@
 
 }
 
-input:checked + .slider{
+input:checked+.slider {
 
         background-color: grey;
 
 }
 
-input:focus + .slider{
+input:focus+.slider {
 
         box-shadow: 0 0 1px #2196F3;
 
 }
 
-input:checked + .slider::before{
+input:checked+.slider::before {
 
         -webkit-transform: translateX(1.4rem);
         -ms-transform: translateX(-1.4rem);
         transform: translateX(-1.4rem);
-        
+
 }
 
 
-.slider .moms_btn_on, .moms_btn_off{
+.slider .moms_btn_on,
+.moms_btn_off {
 
         color: white;
-        
+
         transform: translate(-50%, -50%);
         font-size: 10px;
         font-family: Verdana, sans-serif;
@@ -475,29 +477,29 @@ input:checked + .slider::before{
 
 }
 
-input:checked + .slider .moms_btn_on{
+input:checked+.slider .moms_btn_on {
 
         display: block;
 }
 
-input:checked + .slider .moms_btn_off{
+input:checked+.slider .moms_btn_off {
 
         display: none;
-        
+
 }
 
-.slider.round{
+.slider.round {
 
         border-radius: 34px;
 
 }
 
-.slider.round::before{
+.slider.round::before {
 
         border-radius: 50%;
 }
 
-#slider_and_text_container{
+#slider_and_text_container {
 
         display: flex;
 
@@ -507,7 +509,7 @@ input:checked + .slider .moms_btn_off{
 
 }
 
-#moms_text{
+#moms_text {
         display: flex;
 
         font-size: 0.9rem;
@@ -516,7 +518,7 @@ input:checked + .slider .moms_btn_off{
         align-items: center;
 }
 
-#moms_text p{
+#moms_text p {
 
 
         font-size: 0.9rem;
@@ -530,23 +532,23 @@ input:checked + .slider .moms_btn_off{
 }
 
 
-@media screen and (max-width: 915px){
+@media screen and (max-width: 915px) {
 
-        #none_interval_select_tags_containers{
+        #none_interval_select_tags_containers {
 
                 width: 90%;
         }
 
 }
 
-@media screen and (max-width: 750px){
+@media screen and (max-width: 750px) {
 
-        #none_interval_select_tags_containers{
+        #none_interval_select_tags_containers {
 
                 width: 80%;
         }
 
-        .interval_select_tags_containers{
+        .interval_select_tags_containers {
 
                 width: 80%;
 
@@ -554,22 +556,22 @@ input:checked + .slider .moms_btn_off{
 
 }
 
-@media screen and (max-width: 550px){
+@media screen and (max-width: 550px) {
 
-        #none_interval_select_tags_containers{
+        #none_interval_select_tags_containers {
 
                 width: 100%;
         }
 
-        .interval_select_tags_containers{
+        .interval_select_tags_containers {
 
                 width: 100%;
 
         }
 
-        #filter_content_container select{
+        #filter_content_container select {
 
                 width: 8rem;
 
-        }   
+        }
 }

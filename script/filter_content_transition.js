@@ -4,18 +4,18 @@ let is_first_press = true;
 
 function move_btn() {
 
-        if( is_first_press ){
+    if (is_first_press) {
 
-          filter_container.style.height = "fit-content";
-          is_first_press = false;
+        filter_container.style.height = "fit-content";
+        is_first_press = false;
 
-        } else if ( filter_container.style.height === "0rem" ) {
-            
-            filter_container.style.height = "fit-content";
+    } else if (filter_container.style.height === "0rem") {
 
-        } else {
+        filter_container.style.height = "fit-content";
 
-            filter_container.style.height = "0rem";
- 
-        }
+    } else {
+
+        filter_container.style.height = "0rem";
+
+    }
 };

@@ -1,7 +1,5 @@
-
 {
     "products": [
-
         {
             "id": "1",
             "type": "Mindre bil",
@@ -19,7 +17,6 @@
             "price_per_week": "2995",
             "deductible": "12000"
         },
-
         {
             "id": "2",
             "type": "Mindre bil",
@@ -37,7 +34,6 @@
             "price_per_week": "2695",
             "deductible": "12000"
         },
-
         {
             "id": "3",
             "type": "Mindre bil",
@@ -55,7 +51,6 @@
             "price_per_week": "3295",
             "deductible": "12000"
         },
-
         {
             "id": "4",
             "type": "Mindre bil",
@@ -73,7 +68,6 @@
             "price_per_week": "4695",
             "deductible": "15000"
         },
-
         {
             "id": "5",
             "type": "Mindre bil",
@@ -91,14 +85,13 @@
             "price_per_week": "5495",
             "deductible": "15000"
         },
-
         {
             "id": "6",
             "type": "Mindre bil",
             "pricerange": "premium",
             "model": "Volvo EX30 Twin Motor",
             "gearbox": "Automat",
-            "fuel": "El",  
+            "fuel": "El",
             "drive": "AWD",
             "seats": "5",
             "doors": "5",
@@ -109,7 +102,6 @@
             "price_per_week": "4995",
             "deductible": "15000"
         },
-
         {
             "id": "7",
             "type": "Större bil",
@@ -127,7 +119,6 @@
             "price_per_week": "4395",
             "deductible": "12000"
         },
-
         {
             "id": "8",
             "type": "Större bil",
@@ -145,7 +136,6 @@
             "price_per_week": "4995",
             "deductible": "12000"
         },
-
         {
             "id": "9",
             "type": "Större bil",
@@ -163,14 +153,13 @@
             "price_per_week": "4695",
             "deductible": "12000"
         },
-
         {
             "id": "10",
             "type": "Större bil",
             "pricerange": "premium",
             "model": "Volvo V90 Cross Country",
             "gearbox": "Automat",
-           "fuel": "Mildhybrid diesel",
+            "fuel": "Mildhybrid diesel",
             "drive": "AWD",
             "seats": "5",
             "doors": "5",
@@ -181,7 +170,6 @@
             "price_per_week": "8295",
             "deductible": "15000"
         },
-
         {
             "id": "11",
             "type": "Större bil",
@@ -199,7 +187,6 @@
             "price_per_week": "9995",
             "deductible": "18000"
         },
-
         {
             "id": "12",
             "type": "Större bil",
@@ -217,7 +204,6 @@
             "price_per_week": "11495",
             "deductible": "20000"
         },
-
         {
             "id": "13",
             "type": "Campervan",
@@ -237,7 +223,6 @@
             "price_per_week": "9350kr",
             "deductible": "20000"
         },
-
         {
             "id": "14",
             "type": "Halvintegrerad",
@@ -257,7 +242,6 @@
             "price_per_week": "9350kr",
             "deductible": "20000"
         },
-
         {
             "id": "15",
             "type": "Campervan",
@@ -277,7 +261,6 @@
             "price_per_week": "15920kr",
             "deductible": "25000"
         },
-        
         {
             "id": "16",
             "type": "Helintegrerad",
@@ -297,6 +280,5 @@
             "price_per_week": "17020kr",
             "deductible": "25000"
         }
-
     ]
 }

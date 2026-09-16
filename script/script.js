@@ -161,6 +161,7 @@ function get_product_price(i, products) {
 
 }
 
+// gör samma sak som den över men för price per week i popup
 function get_product_price_for_week(i, products) {
 
     moms = 1.25

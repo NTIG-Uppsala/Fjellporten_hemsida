@@ -1,11 +1,11 @@
-:root{
+:root {
 
     --font_1: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     --font_2: Amiko;
 
 }
 
-#title_and_text_container{
+#title_and_text_container {
 
     display: flex;
 
@@ -13,7 +13,7 @@
     height: fit-content;
     min-height: 20rem;
 
-    flex-direction: column ;
+    flex-direction: column;
     align-items: center;
     margin-top: 1.5rem;
 
@@ -25,7 +25,7 @@
 
 }
 
-#title_container{
+#title_container {
 
     display: flex;
 
@@ -37,7 +37,7 @@
 
 }
 
-#title_container h2{
+#title_container h2 {
 
     font-size: 1.5rem;
     line-height: 1rem;
@@ -46,7 +46,7 @@
 
 }
 
-#text_container{
+#text_container {
 
     display: flex;
 
@@ -58,10 +58,10 @@
 
 }
 
-#text_container ul{
+#text_container ul {
 
-    font-size: 1.3rem ;
-    line-height: 1.7rem ;
+    font-size: 1.3rem;
+    line-height: 1.7rem;
     padding: 0;
 
     margin-left: 3rem;
@@ -75,13 +75,13 @@
 
 }
 
-#text_container li{
+#text_container li {
 
     margin-bottom: 1.5rem;
 
 }
 
-#text_container br{
+#text_container br {
 
     display: block;
 
@@ -89,7 +89,7 @@
 
 }
 
-#button_container{
+#button_container {
 
     display: flex;
 
@@ -103,7 +103,7 @@
 
 }
 
-#button_container button{
+#button_container button {
 
     width: 8%;
     height: 1.5rem;
@@ -134,5 +134,5 @@
     font-family: Amiko;
     src: url(/media/Amiko-Bold.ttf);
     font-weight: bold;
-    
+
 }
