@@ -276,16 +276,13 @@
         border: none;
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
         border-radius: 2px;
-        transition: height 1s;
 
 }
 #filter_btn:hover{
 
-        transition: 0.7s;
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.5);
 
 }
-
 
 /* Styling för filterinnehållet */
 #filter_content_container{
@@ -304,8 +301,9 @@
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
-        -webkit-transition: 1s;
-        transition: height 1s;
+        transition: height .6s ease;
+
+        interpolate-size: allow-keywords;
 
         background-color: white;
 
@@ -325,7 +323,6 @@
         align-items: center;
         text-align: center;
         overflow-x: none;
-
 
         background-color: white;
 
