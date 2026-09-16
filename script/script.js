@@ -14,9 +14,9 @@ const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
 // booleans
 let moms_is_activated = true;
-let follows_filters = true; 
+let follows_filters = true;
 
-async function add_products(filters, price_filters){
+async function add_products(filters, price_filters) {
 
     // Hämtar information från json
 
@@ -33,37 +33,41 @@ async function add_products(filters, price_filters){
 
     // när funtionen kallas första gången är filters false, och filters är ej igång.
 
-    if( filters.has_filters === false ){
+    if (filters.has_filters === false) {
 
         for (i in products) {
 
             let product_price = get_product_price(i, products)
 
-            let car_div = get_product_div(i, products, product_price)
-             
+            let product_price_per_week = get_product_price_for_week(i, products)
+
+            let car_div = get_product_div(i, products, product_price, product_price_per_week)
+
             add_products_to_page(i, products, car_div)
 
         }
 
-    // Vilka produkter som skall visas filtreras
+        // Vilka produkter som skall visas filtreras
 
-    } else if( filters.has_filters === true){
+    } else if (filters.has_filters === true) {
 
         for (i in products) {
 
-            let product_price = get_product_price(i, products)            
+            let product_price = get_product_price(i, products)
 
-            let car_div = get_product_div(i, products, product_price)
+            let product_price_per_week = get_product_price_for_week(i, products)
+
+            let car_div = get_product_div(i, products, product_price, product_price_per_week)
 
             follows_filters = true;
 
-            for (const [product_param, product_value] of Object.entries(products[i])){
+            for (const [product_param, product_value] of Object.entries(products[i])) {
 
                 for (const [filter_param, filter_value] of Object.entries(filters)) {
 
-                    if(product_param === filter_param){
+                    if (product_param === filter_param) {
 
-                        if( product_value != filter_value && filter_value != "none"){
+                        if (product_value != filter_value && filter_value != "none") {
 
                             follows_filters = false
 
@@ -72,13 +76,13 @@ async function add_products(filters, price_filters){
                 }
             }
 
-            if(follows_filters === true){
+            if (follows_filters === true) {
 
-                if(Number(products[i].price_per_day) >= Number(price_filters.price_per_day_min)){
+                if (Number(products[i].price_per_day) >= Number(price_filters.price_per_day_min)) {
 
-                    if(Number(products[i].price_per_day) <= Number(price_filters.price_per_day_max)){
+                    if (Number(products[i].price_per_day) <= Number(price_filters.price_per_day_max)) {
 
-                        add_products_to_page(i, products, car_div, product_price)
+                        add_products_to_page(i, products, car_div, product_price, product_price_per_week)
 
                     }
 
@@ -91,43 +95,43 @@ async function add_products(filters, price_filters){
     hide_unused_boxes()
 }
 
-function filter_products(){
-    
+function filter_products() {
+
     // Alla parametrar som krävs för hemsidans filtrering
     let filters = {
 
-            "has_filters": true,
-            "type": type_input.value,
-            "fuel": fuel_input.value,
-            "gearbox": gearbox_input.value,
-            "drive": drive_input.value,
-            "seats": seats_input.value,
-            "doors": doors_input.value
+        "has_filters": true,
+        "type": type_input.value,
+        "fuel": fuel_input.value,
+        "gearbox": gearbox_input.value,
+        "drive": drive_input.value,
+        "seats": seats_input.value,
+        "doors": doors_input.value
 
     }
 
     let price_filters = {
 
-            "price_per_day_max": price_per_day_max_input.value, 
-            "price_per_day_min": price_per_day_min_input.value
+        "price_per_day_max": price_per_day_max_input.value,
+        "price_per_day_min": price_per_day_min_input.value
 
     }
 
-    add_products( filters , price_filters)
+    add_products(filters, price_filters)
 
 }
 
 // Kollar om moms är aktiverad eller inte
-function change_moms(){
+function change_moms() {
 
-    if(moms_is_activated){
+    if (moms_is_activated) {
 
         moms_is_activated = false
 
         filter_products()
 
 
-    } else if(!moms_is_activated){
+    } else if (!moms_is_activated) {
 
         moms_is_activated = true
 
@@ -137,17 +141,17 @@ function change_moms(){
 }
 
 // Tar emot en produkts pris och retunerar ett nyt pris med moms
-function get_product_price(i, products){
+function get_product_price(i, products) {
 
     moms = 1.25
 
     let product_price = -1;
 
-    if(moms_is_activated){
+    if (moms_is_activated) {
 
         product_price = Math.round(products[i].price_per_day * moms)
 
-    } else{
+    } else {
 
         product_price = products[i].price_per_day
 
@@ -157,26 +161,46 @@ function get_product_price(i, products){
 
 }
 
-// Returnerar en budget eller premium div beroende på produktens pricerange
-function get_product_div(i, products, product_price){
+function get_product_price_for_week(i, products) {
 
-    const car_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${products[i].price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${ products[i].model }</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
-    
+    moms = 1.25
+
+    let product_price_per_week = -1;
+
+    if (moms_is_activated) {
+
+        product_price_per_week = Math.round(products[i].price_per_week * moms)
+
+    } else {
+
+        product_price_per_week = products[i].price_per_week
+
+    }
+
+    return product_price_per_week
+
+}
+
+// Returnerar en budget eller premium div beroende på produktens pricerange
+function get_product_div(i, products, product_price, product_price_per_week) {
+
+    const car_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
+
 
     return car_div
 
 }
 
 // Lägger till produktdivarna på hemsidan
-function add_products_to_page(i, products, car_div){
+function add_products_to_page(i, products, car_div) {
 
-    if( products[i].type === "Mindre bil" ){
+    if (products[i].type === "Mindre bil") {
 
-        small_cars_box.innerHTML +=  car_div
+        small_cars_box.innerHTML += car_div
 
     }
-    
-    else if( products[i].type === "Större bil" ){
+
+    else if (products[i].type === "Större bil") {
 
         large_cars_box.innerHTML += car_div
 
@@ -185,46 +209,46 @@ function add_products_to_page(i, products, car_div){
         camper_cars_box.innerHTML += car_div
     }
 
-    
+
 }
 
-function hide_unused_boxes(){
+function hide_unused_boxes() {
 
-    if( small_cars_box.innerHTML === `` ){
+    if (small_cars_box.innerHTML === ``) {
 
         small_cars_box.parentElement.style.display = "none"
 
-    } else{
+    } else {
 
         small_cars_box.parentElement.style.display = "flex"
 
     }
 
-    if( large_cars_box.innerHTML === `` ){
+    if (large_cars_box.innerHTML === ``) {
 
         large_cars_box.parentElement.style.display = "none"
 
-    } else{
+    } else {
 
         large_cars_box.parentElement.style.display = "flex"
 
     }
 
-    if( camper_cars_box.innerHTML === `` ){
+    if (camper_cars_box.innerHTML === ``) {
 
         camper_cars_box.parentElement.style.display = "none"
 
-    } else{
+    } else {
 
         camper_cars_box.parentElement.style.display = "flex"
 
     }
 
-    if(small_cars_box.innerHTML === `` && large_cars_box.innerHTML === `` && camper_cars_box.innerHTML === ``){
+    if (small_cars_box.innerHTML === `` && large_cars_box.innerHTML === `` && camper_cars_box.innerHTML === ``) {
 
         error_message_box.style.display = "flex"
 
-    } else{
+    } else {
 
         error_message_box.style.display = "none"
 
@@ -232,4 +256,4 @@ function hide_unused_boxes(){
 
 }
 
-add_products( { "has_filters": false }, {} )
+add_products({ "has_filters": false }, {})
