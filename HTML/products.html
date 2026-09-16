@@ -21,7 +21,7 @@
 
             <header>
 
-                <!-- Rubriker -->
+                <!-- Rubriken. -->
                 <div id="name_box">
 
                     <h1> <i> FJELLPORTENS </i> </h1>
@@ -30,6 +30,7 @@
 
                 </div>
 
+                <!-- Små beskrivning om företaget. -->
                 <div id="middle_line"></div>
 
                 <div id="header_info_box">
@@ -39,7 +40,7 @@
                 </div>
 
             </header>
-
+            <!-- Navigerings fönster med länkar till de andra sidorna. -->
             <nav>
 
                 <a class="nav_links" href="/index.html"> Hem </a>
@@ -51,13 +52,14 @@
 
             <main>
 
-                <!-- Ruta som filter och momsknapparna och filterinnehållet ligger i -->
+                <!-- Ruta som filter, momsknapparna och filterinnehållet ligger i. -->
                 <div class="filter_content_and_button_containers">
 
                     <div id="filter_content_container">
 
                         <div id="none_interval_select_tags_containers">
-                            <!-- filter alternativ -->
+
+                            <!-- Filter alternativ. -->
                             <div id="select_tags_containers">
 
                                 <select onchange="filter_products()" name="type" id="type_input" autocomplete="off">
@@ -146,7 +148,7 @@
 
                         </div>
 
-                        <!-- Filteralternativ med intervall -->
+                        <!-- Filteralternativ för pris intervallerna. -->
                         <div class="interval_select_tags_containers">
 
                             <select onchange="filter_products()" name="price_day_min" id="price_day_min_input"
@@ -164,8 +166,6 @@
                                 <option value="2900">2900 kr/dygn</option>
 
                             </select>
-
-                            <!-- streck mellan intervallknappar -->
 
                             <select selected onchange="filter_products()" name="price_day_max" id="price_day_max_input"
                                 autocomplete="off">
@@ -187,31 +187,34 @@
 
                     </div>
 
-                    <div id="filter_and_moms_btn_container" onchange="change_moms()">
+                    <!-- Momsknappen. -->
+                    <a onchange="change_moms()">
+                        <div id="filter_and_moms_btn_container">
 
-                        <div id="slider_and_text_container">
+                            <div id="slider_and_text_container">
 
-                            <label class="switch">
+                                <label class="switch">
 
-                                <input type="checkbox" onclick="change_moms()" autocomplete="off">
-                                <div class="slider" onclick="change_moms()"></div>
+                                    <input type="checkbox" autocomplete="off">
+                                    <div class="slider"></div>
 
-                            </label>
+                                </label>
 
-                            <div id="moms_text">
+                                <div id="moms_text">
 
-                                <p> Moms </p>
+                                    <p> Moms </p>
+
+                                </div>
 
                             </div>
 
+                            <button id="filter_btn" onclick="move_btn()">Filter</button>
+
                         </div>
-
-
-                        <button id="filter_btn" onclick="move_btn()">Filter</button>
-
-                    </div>
+                    </a>
                 </div>
 
+                <!-- Kategorierna för bilarterna. -->
                 <section class="categories_containers">
 
                     <div class="category_title_container">
@@ -248,6 +251,7 @@
 
                 </section>
 
+                <!-- Varnings meddelande som uppstår när filtret kan inte ta fram ett fordon. -->
                 <div id="error_message_container">
 
                     <p> The filters do not match any of our current products </p>
@@ -256,6 +260,7 @@
 
             </main>
 
+            <!-- Kontakt- och platsinformation. -->
             <footer>
 
                 <p id="field"></p>
@@ -292,6 +297,7 @@
 
             </footer>
 
+            <!-- Rättigheter för bakgrundsbilder och en länk som leder till en sida om rättigheterna. -->
             <div class="copyright_text_bottom_container">
 
                 <div class="copyright_text_container">
@@ -314,5 +320,6 @@
 
 </html>
 
+<!-- Javascript länkning. -->
 <script src="/script/script.js"> </script>
 <script src="/script/filter_content_transition.js"></script>

@@ -1,3 +1,5 @@
+// Filter animation effect
+
 const filter_container = document.getElementById('filter_content_container');
 
 let is_first_press = true;

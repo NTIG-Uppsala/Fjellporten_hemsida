@@ -34,16 +34,15 @@
 
         display: flex;
 
-        position: relative;
+        height: fit-content;
+        width: 30%;
 
         min-width: 10rem;
 
+        position: relative;
         margin-bottom: 1rem;
 
         flex-direction: column;
-
-        height: fit-content;
-        width: 30%;
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
 
@@ -146,11 +145,13 @@
         align-items: center;
         text-align: center;
 
+        z-index: 1;
+
         font-family: var(--product_title_font);
 
         box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.1);
 
-        z-index: 1;
+
 
 }
 
@@ -201,8 +202,6 @@
 
         border-radius: 5px;
 
-
-
 }
 
 #error_message_container p {
@@ -235,6 +234,7 @@
 
         height: fit-content;
         width: 100%;
+
         top: 0;
         flex-direction: column;
         justify-content: end;
@@ -323,6 +323,12 @@
         flex-direction: row;
         align-items: center;
         text-align: center;
+
+        margin-bottom: 0.5rem;
+
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+
         overflow-x: none;
 
         background-color: white;
@@ -331,10 +337,6 @@
 
         box-shadow: 1px 1px 5px 1px rgb(0, 0, 0, 0.2);
 
-        margin-bottom: 0.5rem;
-
-        margin-left: 0.5rem;
-        margin-right: 0.5rem;
 }
 
 #none_interval_select_tags_containers {
@@ -428,12 +430,14 @@
 
 .slider:before {
 
-        position: absolute;
         content: "";
         height: 1.2rem;
         width: 1.2rem;
+
         right: 0.2rem;
         top: 0.15rem;
+
+        position: absolute;
 
         background-color: white;
         content: "";
@@ -510,24 +514,25 @@ input:checked+.slider .moms_btn_off {
 }
 
 #moms_text {
+
         display: flex;
 
         font-size: 0.9rem;
 
         justify-content: center;
         align-items: center;
+
 }
 
 #moms_text p {
 
-
         font-size: 0.9rem;
+
+        margin: 0;
 
         font-weight: bold;
 
         font-family: var(--font_2);
-
-        margin: 0;
 
 }
 
