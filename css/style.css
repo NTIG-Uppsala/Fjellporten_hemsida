@@ -14,7 +14,7 @@ body {
     margin: 0;
     padding: 0;
 
-    background-image: url(/public/media/bakgrund_bild_ferg.jpeg);
+    background-image: url(/media/bakgrund_bild_ferg_compressed.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
