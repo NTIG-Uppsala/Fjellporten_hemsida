@@ -415,6 +415,8 @@ footer {
 
         footer {
 
+            width: 100%;
+
             flex-direction: column;
 
         }
@@ -460,8 +462,14 @@ footer {
 
         .footer_information_boxes {
 
-            margin-bottom: 0.5rem;
+            margin-bottom: 0rem;
+            margin-top: 0rem;
 
+        }
+
+        .footer_information_boxes p{
+
+            font-size: 1.2rem;
         }
 
     }
