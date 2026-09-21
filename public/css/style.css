@@ -382,6 +382,12 @@ footer {
 
     }
 
+    footer{
+
+        width: 95%;
+
+    }
+
     .footer_information_boxes {
 
         height: fit-content;
@@ -393,7 +399,7 @@ footer {
 
     .footer_information_boxes p {
 
-        font-size: 0.7rem;
+        font-size: 0.8rem;
 
     }
 
@@ -493,6 +499,11 @@ footer {
 
             line-height: 1.2rem;
 
+        }
+
+        .footer_information_boxes p{
+
+            font-size: 1.1rem;
         }
 
     }
