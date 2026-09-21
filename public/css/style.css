@@ -419,6 +419,8 @@ footer {
 
             flex-direction: column;
 
+            margin-top: 1rem;
+            margin-bottom: 1rem;
         }
 
         #name_box {
@@ -462,8 +464,7 @@ footer {
 
         .footer_information_boxes {
 
-            margin-bottom: 0rem;
-            margin-top: 0rem;
+            margin-bottom: 0.5rem;
 
         }
 
