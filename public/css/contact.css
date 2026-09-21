@@ -102,7 +102,7 @@
 
     justify-content: space-evenly;
     align-items: center;
-    
+
     text-align: center;
 
     flex-direction: column;
@@ -177,7 +177,7 @@
 
     justify-content: center;
 
-    text-align: center;
+    text-align: left;
 
 }
 
@@ -189,7 +189,7 @@
     margin-right: 2rem;
 
     font-size: 1.2rem;
-    
+
 }
 
 
