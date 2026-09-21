@@ -220,7 +220,7 @@
             "price_per_day": "1695",
             "price_per_day_lowseason": "1295",
             "price_per_week_lowseason": "7120",
-            "price_per_week": "9350kr",
+            "price_per_week": "9350",
             "deductible": "20000"
         },
         {
@@ -239,7 +239,7 @@
             "price_per_day": "2195",
             "price_per_day_lowseason": "2195",
             "price_per_week_lowseason": "12050",
-            "price_per_week": "9350kr",
+            "price_per_week": "9350",
             "deductible": "20000"
         },
         {
@@ -258,7 +258,7 @@
             "price_per_day": "2895",
             "price_per_day_lowseason": "2195",
             "price_per_week_lowseason": "12070",
-            "price_per_week": "15920kr",
+            "price_per_week": "15920",
             "deductible": "25000"
         },
         {
@@ -277,7 +277,7 @@
             "price_per_day": "3095",
             "price_per_day_lowseason": "2395",
             "price_per_week_lowseason": "14820",
-            "price_per_week": "17020kr",
+            "price_per_week": "17020",
             "deductible": "25000"
         }
     ]
