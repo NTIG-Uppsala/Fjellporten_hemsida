@@ -20,10 +20,52 @@ async function add_products(filters, price_filters) {
 
     // Hämtar information från json
 
-    const response = await fetch("/script/products.json")
-    const data = await response.json()
+    const products_response = await fetch("/script/products.json")
+    const products_data = await products_response.json()
 
-    let products = data.products;
+    const type = await fetch("/script/type.json")
+    const type_data = await type.json()
+
+    const gearbox = await fetch("/script/gearbox.json")
+    const gearbox_data = await gearbox.json()
+
+    const pricerange = await fetch("/script/pricerange.json")
+    const pricerange_data = await pricerange.json()
+
+    const fuel = await fetch("/script/fuel.json")
+    const fuel_data = await fuel.json()
+
+    let products = products_data.products;
+
+    for (let v of products) {
+        if (type_data.type[v.type] != undefined) {
+            v.type = type_data.type[v.type].type;
+        }
+        if (gearbox_data.gearbox[v.gearbox] != undefined) {
+            v.gearbox = gearbox_data.gearbox[v.gearbox].gearbox;
+        }
+        if (pricerange_data.pricerange[v.pricerange] != undefined) {
+            v.pricerange = pricerange_data.pricerange[v.pricerange].pricerange;
+        }
+        if (fuel_data.fuel[v.fuel] != undefined) {
+            v.fuel = fuel_data.fuel[v.fuel].fuel;
+        }
+    }
+    console.log(products);
+
+    listOfTypes = [];
+    
+    for (let type of type_data.type) {
+        listOfTypes.push(type.type); // få ut namnet på typen
+    }
+
+    optionsHTML = '<option value="none" selected>Välj biltyp</option>';
+    for (let type of listOfTypes) {
+    optionsHTML += '<option value=""' + type.type + '">"' + type.type + '"</option>';
+    
+    }
+
+    document.getElementById("type_input").innerHTML= optionsHTML;
 
     // Tömmer några divar
 
