@@ -92,18 +92,23 @@ async function add_products(filters, price_filters) {
     }
     document.getElementById("gearbox_input").innerHTML = optionsHTML;
 
+    listOfgearbox = [];
+    // skapar de olika vallen för drivmedel
+    for (let gearbox of gearbox_data.gearbox) {
+        listOfgearbox.push(gearbox.gearbox); // få ut namnet på drivmedel
+    }
+
+    optionsHTML = '<option value="none" selected>Välj växling</option>';
+    for (let gearbox of listOfgearbox) {
+        optionsHTML += '<option value="' + gearbox + '">' + gearbox + '</option>';
+    }
+    document.getElementById("gearbox_input").innerHTML = optionsHTML;
 
     listOfpricerange = [];
     // skapar de olika vallen för drivmedel
     for (let pricerange of pricerange_data.pricerange) {
         listOfpricerange.push(pricerange.pricerange); // få ut namnet på växellåda
     }
-
-    optionsHTML = '<option value="none" selected>Välj växellåda</option>';
-    for (let pricerange of listOfpricerange) {
-        optionsHTML += '<option value="' + pricerange + '">' + pricerange + '</option>';
-    }
-    document.getElementById("pricerange_input").innerHTML = optionsHTML;
 
 
 
@@ -186,7 +191,6 @@ function filter_products() {
         "type": type_input.value,
         "fuel": fuel_input.value,
         "gearbox": gearbox_input.value,
-        "pricerange": pricerange_input.value,
         "drive": drive_input.value,
         "seats": seats_input.value,
         "doors": doors_input.value
