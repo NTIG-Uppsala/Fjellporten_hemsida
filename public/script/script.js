@@ -80,6 +80,19 @@ async function add_products(filters, price_filters) {
     document.getElementById("fuel_input").innerHTML = optionsHTML;
 
 
+    listOfgearbox = [];
+    // skapar de olika vallen för växellåda
+    for (let gearbox of gearbox_data.gearbox) {
+        listOfgearbox.push(gearbox.gearbox); // få ut namnet på växellåda
+    }
+
+    optionsHTML = '<option value="none" selected>Välj växellåda</option>';
+    for (let gearbox of listOfgearbox) {
+        optionsHTML += '<option value="' + gearbox + '">' + gearbox + '</option>';
+    }
+    document.getElementById("gearbox_input").innerHTML = optionsHTML;
+
+
     listOfpricerange = [];
     // skapar de olika vallen för drivmedel
     for (let pricerange of pricerange_data.pricerange) {
