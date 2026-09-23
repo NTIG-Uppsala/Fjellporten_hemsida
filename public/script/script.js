@@ -54,18 +54,18 @@ async function add_products(filters, price_filters) {
     console.log(products);
 
     listOfTypes = [];
-    
+
+    // skapar de olika vallen för biltyp
     for (let type of type_data.type) {
         listOfTypes.push(type.type); // få ut namnet på typen
     }
 
     optionsHTML = '<option value="none" selected>Välj biltyp</option>';
     for (let type of listOfTypes) {
-    optionsHTML += '<option value=""' + type.type + '">"' + type.type + '"</option>';
-    
+        optionsHTML += '<option value="' + type + '">' + type + '</option>';
     }
 
-    document.getElementById("type_input").innerHTML= optionsHTML;
+    document.getElementById("type_input").innerHTML = optionsHTML;
 
     // Tömmer några divar
 

@@ -2,7 +2,7 @@
     "products": [
         {
             "id": "1",
-            "type": "0",
+            "type": "1",
             "pricerange": "0",
             "model": "Suzuki Ignis Allgrip",
             "gearbox": "0",
