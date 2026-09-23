@@ -7,6 +7,7 @@ const error_message_box = document.getElementById("error_message_container")
 const type_input = document.getElementById("type_input")
 const fuel_input = document.getElementById("fuel_input")
 const gearbox_input = document.getElementById("gearbox_input")
+const pricerange_input = document.getElementById("pricerange_input")
 const drive_input = document.getElementById("drive_input")
 const seats_input = document.getElementById("seats_input")
 const doors_input = document.getElementById("doors_input")
@@ -54,7 +55,6 @@ async function add_products(filters, price_filters) {
     console.log(products);
 
     listOfTypes = [];
-
     // skapar de olika vallen för biltyp
     for (let type of type_data.type) {
         listOfTypes.push(type.type); // få ut namnet på typen
@@ -64,8 +64,35 @@ async function add_products(filters, price_filters) {
     for (let type of listOfTypes) {
         optionsHTML += '<option value="' + type + '">' + type + '</option>';
     }
-
     document.getElementById("type_input").innerHTML = optionsHTML;
+
+
+    listOffuel = [];
+    // skapar de olika vallen för drivmedel
+    for (let fuel of fuel_data.fuel) {
+        listOffuel.push(fuel.fuel); // få ut namnet på drivmedel
+    }
+
+    optionsHTML = '<option value="none" selected>Välj drivmedel</option>';
+    for (let fuel of listOffuel) {
+        optionsHTML += '<option value="' + fuel + '">' + fuel + '</option>';
+    }
+    document.getElementById("fuel_input").innerHTML = optionsHTML;
+
+
+    listOfpricerange = [];
+    // skapar de olika vallen för drivmedel
+    for (let pricerange of pricerange_data.pricerange) {
+        listOfpricerange.push(pricerange.pricerange); // få ut namnet på växellåda
+    }
+
+    optionsHTML = '<option value="none" selected>Välj växellåda</option>';
+    for (let pricerange of listOfpricerange) {
+        optionsHTML += '<option value="' + pricerange + '">' + pricerange + '</option>';
+    }
+    document.getElementById("pricerange_input").innerHTML = optionsHTML;
+
+
 
     // Tömmer några divar
 
@@ -146,6 +173,7 @@ function filter_products() {
         "type": type_input.value,
         "fuel": fuel_input.value,
         "gearbox": gearbox_input.value,
+        "pricerange": pricerange_input.value,
         "drive": drive_input.value,
         "seats": seats_input.value,
         "doors": doors_input.value

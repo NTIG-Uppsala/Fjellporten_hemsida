@@ -1,11 +1,10 @@
 {
-    "gearbox": [ 
+    "gearbox": [
         {
             "gearbox": "Manuell"
         },
         {
             "gearbox": "Automat"
-
         }
     ]
 }
