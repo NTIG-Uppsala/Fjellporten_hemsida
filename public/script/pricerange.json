@@ -1,10 +1,10 @@
 {
     "pricerange": [
         {
-            "pricerange": "Budget"
+            "pricerange": "budget"
         },
         {
-            "pricerange": "Premium"
+            "pricerange": "premium"
         }
     ]
 }
