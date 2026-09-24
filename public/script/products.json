@@ -222,7 +222,7 @@
             "price_per_week_lowseason": "7120",
             "price_per_week": "9350",
             "deductible": "20000",
-            "type-specific": ""
+            "type_specific": "Campervan"
         },
         {
             "id": "14",
@@ -242,7 +242,7 @@
             "price_per_week_lowseason": "12050",
             "price_per_week": "9350",
             "deductible": "20000",
-            "type_specific": ""
+            "type_specific": "Halvintegrerad"
         },
         {
             "id": "15",
@@ -262,7 +262,7 @@
             "price_per_week_lowseason": "12070",
             "price_per_week": "15920",
             "deductible": "25000",
-            "type_specific": ""
+            "type_specific": "Campervan"
         },
         {
             "id": "16",
@@ -282,7 +282,7 @@
             "price_per_week_lowseason": "14820",
             "price_per_week": "17020",
             "deductible": "25000",
-            "type_specific": ""
+            "type_specific": "Helintegrerad"
         }
     ]
 }
