@@ -1,9 +1,9 @@
-// Divar
+// Divar för fordonen och ett felmeddelanden om dem saknas
 const small_cars_box = document.getElementById("small_cars_container")
 const large_cars_box = document.getElementById("large_cars_container")
 const camper_cars_box = document.getElementById("camper_cars_container")
 const error_message_box = document.getElementById("error_message_container")
-// Inputtaggar
+// Inputtaggar tittar om vilka filter har valts
 const type_input = document.getElementById("type_input")
 const fuel_input = document.getElementById("fuel_input")
 const gearbox_input = document.getElementById("gearbox_input")
@@ -13,15 +13,12 @@ const seats_input = document.getElementById("seats_input")
 const doors_input = document.getElementById("doors_input")
 const price_per_day_min_input = document.getElementById("price_day_min_input")
 const price_per_day_max_input = document.getElementById("price_day_max_input")
-// booleans
+// Booleans för om moms-knappen är aktiv eller filtret liknar fordon
 let moms_is_activated = true;
 let follows_filters = true;
 
 // Hämtar information från json filerna
-
 async function add_products(filters, price_filters) {
-    console.log("KÖR ADD PRODUCTS")
-    console.log(filters)
 
     const products_response = await fetch("/script/products.json")
     const products_data = await products_response.json()
@@ -41,7 +38,6 @@ async function add_products(filters, price_filters) {
     let products = products_data.products;
 
     //Jämför JSON filar för att få fram rätt information
-
     for (let v of products) {
         if (type_data.type[v.type] != undefined) {
             v.type = type_data.type[v.type].type;
@@ -81,12 +77,13 @@ async function add_products(filters, price_filters) {
 
         }
 
-    // Vilka produkter som skall visas filtreras
+    // Vilka produkter som ska visas filtreras
 
     } else if (filters.has_filters === true) {
 
         for (i in products) {
 
+            //För fram information om fordonen och definerar de från JSON filerna
             let product_price = get_product_price(i, products)
 
             let product_price_per_week = get_product_price_for_week(i, products)
@@ -97,12 +94,16 @@ async function add_products(filters, price_filters) {
 
             follows_filters = true;
 
+            // Definerar parametrar baserat på produkterna i JSON filen
             for (const [product_param, product_value] of Object.entries(products[i])) {
 
+                // Definerar filter parametrar
                 for (const [filter_param, filter_value] of Object.entries(filters)) {
 
+                    // Tittar om produkterna delar samma parametrar som filtret
                     if (product_param === filter_param) {
 
+                        // Om produkterna inte delar samma värde som filtret så visas inget
                         if (product_value != filter_value && filter_value != "none") {
 
                             follows_filters = false
@@ -112,6 +113,7 @@ async function add_products(filters, price_filters) {
                 }
             }
 
+            // Om produkternas värde är samma som filtrernas så skapas produkten och läggs up på webbplatsen
             if (follows_filters === true) {
 
                 if (Number(products[i].price_per_day) >= Number(price_filters.price_per_day_min)) {
@@ -131,8 +133,7 @@ async function add_products(filters, price_filters) {
     hide_unused_boxes()
 }
 
-// Förbereder information från JSON filerna för filtret när sidan först laddar
-
+// Definerar produkters attributer när sidan för laddar
 async function add_product_attributes() {
     
     const products_response = await fetch("/script/products.json")
@@ -215,9 +216,9 @@ async function add_product_attributes() {
 
 }
 
+// Alla parametrar som krävs för hemsidans filtrering
 function filter_products() {
 
-    // Alla parametrar som krävs för hemsidans filtrering
     let filters = {
 
         "has_filters": true,
@@ -260,7 +261,7 @@ function change_moms() {
     }
 }
 
-// Tar emot en produkts pris och retunerar ett nyt pris med moms
+// Tar emot en produkt pris och retunerar ett nyt pris med moms
 function get_product_price(i, products) {
 
     moms = 1.25
@@ -281,7 +282,7 @@ function get_product_price(i, products) {
 
 }
 
-// gör samma sak som den över men för price per week i popup
+// Gör samma sak som den ovan men för priset per veckan istället i popup-sen
 function get_product_price_for_week(i, products) {
 
     moms = 1.25
@@ -302,7 +303,7 @@ function get_product_price_for_week(i, products) {
 
 }
 
-// Returnerar en budget eller premium div beroende på produktens pricerange
+// Fyllar i popup-divsen med information om fordonet
 function get_product_div(i, products, product_price, product_price_per_week) {
 
     const car_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
@@ -312,6 +313,7 @@ function get_product_div(i, products, product_price, product_price_per_week) {
 
 }
 
+// Fyllar i popup-divsen med information specifikt om husbilarna
 function get_camper_div(i, products, product_price, product_price_per_week) {
 
     const camper_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="camper_pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> <p> Typ av husbil: ${products[i].type_specific} </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
@@ -345,6 +347,7 @@ function add_products_to_page(i, products, car_div, camper_div) {
 
 }
 
+// Sidan responsivitet för om produkten inte visas
 function hide_unused_boxes() {
 
     if (small_cars_box.innerHTML === ``) {
