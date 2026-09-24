@@ -17,6 +17,8 @@ const price_per_day_max_input = document.getElementById("price_day_max_input")
 let moms_is_activated = true;
 let follows_filters = true;
 
+// Hämtar information från json filerna
+
 async function add_products(filters, price_filters) {
     console.log("KÖR ADD PRODUCTS")
     console.log(filters)
@@ -38,6 +40,8 @@ async function add_products(filters, price_filters) {
 
     let products = products_data.products;
 
+    //Jämför JSON filar för att få fram rätt information
+
     for (let v of products) {
         if (type_data.type[v.type] != undefined) {
             v.type = type_data.type[v.type].type;
@@ -52,9 +56,6 @@ async function add_products(filters, price_filters) {
             v.fuel = fuel_data.fuel[v.fuel].fuel;
         }
     }
-    console.log(products);
-
-
 
     // Tömmer några divar
 
@@ -62,7 +63,7 @@ async function add_products(filters, price_filters) {
     large_cars_box.innerHTML = ``
     camper_cars_box.innerHTML = ``
 
-    // när funtionen kallas första gången är filters false, och filters är ej igång.
+    // När funtionen kallas första gången är filters false, och filters är ej igång.
 
     if (filters.has_filters === false) {
 
@@ -78,7 +79,7 @@ async function add_products(filters, price_filters) {
 
         }
 
-        // Vilka produkter som skall visas filtreras
+    // Vilka produkter som skall visas filtreras
 
     } else if (filters.has_filters === true) {
 
@@ -126,7 +127,7 @@ async function add_products(filters, price_filters) {
     hide_unused_boxes()
 }
 
-// Hämtar information från json
+// Förbereder information från JSON filerna för filtret när sidan först laddar
 
 async function add_product_attributes() {
     
@@ -163,8 +164,10 @@ async function add_product_attributes() {
     }
     console.log(products);
 
+    // Skapar valen för de specificerade attributerna av bilarna
     listOfTypes = [];
-    // skapar de olika vallen för biltyp
+    
+    // Bil typen
     for (let type of type_data.type) {
         listOfTypes.push(type.type); // få ut namnet på typen
     }
@@ -175,9 +178,9 @@ async function add_product_attributes() {
     }
     document.getElementById("type_input").innerHTML = optionsHTML;
 
-
     listOffuel = [];
-    // skapar de olika vallen för drivmedel
+    
+    // Drivmedel typen
     for (let fuel of fuel_data.fuel) {
         listOffuel.push(fuel.fuel); // få ut namnet på drivmedel
     }
@@ -188,21 +191,8 @@ async function add_product_attributes() {
     }
     document.getElementById("fuel_input").innerHTML = optionsHTML;
 
-
+    // Växel typen
     listOfgearbox = [];
-    // skapar de olika vallen för växellåda
-    for (let gearbox of gearbox_data.gearbox) {
-        listOfgearbox.push(gearbox.gearbox); // få ut namnet på växellåda
-    }
-
-    optionsHTML = '<option value="none" selected>Välj växellåda</option>';
-    for (let gearbox of listOfgearbox) {
-        optionsHTML += '<option value="' + gearbox + '">' + gearbox + '</option>';
-    }
-    document.getElementById("gearbox_input").innerHTML = optionsHTML;
-
-    listOfgearbox = [];
-    // skapar de olika vallen för drivmedel
     for (let gearbox of gearbox_data.gearbox) {
         listOfgearbox.push(gearbox.gearbox); // få ut namnet på drivmedel
     }
@@ -213,8 +203,8 @@ async function add_product_attributes() {
     }
     document.getElementById("gearbox_input").innerHTML = optionsHTML;
 
+    // Budget typen
     listOfpricerange = [];
-    // skapar de olika vallen för drivmedel
     for (let pricerange of pricerange_data.pricerange) {
         listOfpricerange.push(pricerange.pricerange); // få ut namnet på växellåda
     }

@@ -221,7 +221,8 @@
             "price_per_day_lowseason": "1295",
             "price_per_week_lowseason": "7120",
             "price_per_week": "9350",
-            "deductible": "20000"
+            "deductible": "20000",
+            "type-specific": ""
         },
         {
             "id": "14",
@@ -240,7 +241,8 @@
             "price_per_day_lowseason": "2195",
             "price_per_week_lowseason": "12050",
             "price_per_week": "9350",
-            "deductible": "20000"
+            "deductible": "20000",
+            "type_specific": ""
         },
         {
             "id": "15",
@@ -259,7 +261,8 @@
             "price_per_day_lowseason": "2195",
             "price_per_week_lowseason": "12070",
             "price_per_week": "15920",
-            "deductible": "25000"
+            "deductible": "25000",
+            "type_specific": ""
         },
         {
             "id": "16",
@@ -278,7 +281,8 @@
             "price_per_day_lowseason": "2395",
             "price_per_week_lowseason": "14820",
             "price_per_week": "17020",
-            "deductible": "25000"
+            "deductible": "25000",
+            "type_specific": ""
         }
     ]
 }
