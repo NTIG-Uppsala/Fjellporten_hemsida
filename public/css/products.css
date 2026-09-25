@@ -90,6 +90,48 @@
 
 }
 
+/* Visar information om en specifik bil när man hovrar */
+.camper_pop_up {
+
+        width: 100%;
+        height: fit-content;
+        top: 110%;
+
+        z-index: 2;
+        position: absolute;
+
+        text-align: center;
+
+        justify-content: center;
+        align-items: center;
+
+        background-color: white;
+
+        box-shadow: 1px 1px 15px 1px rgb(0, 0, 0, 0.2);
+
+        visibility: hidden;
+
+}
+
+/* text inuti popup */
+.camper_pop_up p {
+
+        font-size: 0.9rem;
+
+        line-height: 1.2rem;
+        margin-left: 10%;
+        margin-right: 10%;
+
+        font-family: var(--font_1);
+
+}
+
+.product_info_boxes:hover .camper_pop_up {
+
+        visibility: visible;
+
+}
+
 /* Rubrik för varje kategoribox */
 .category_title_container {
 
