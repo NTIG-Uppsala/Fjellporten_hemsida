@@ -77,7 +77,7 @@ async function add_products(filters, price_filters) {
 
         }
 
-    // Vilka produkter som ska visas filtreras
+        // Vilka produkter som ska visas filtreras
 
     } else if (filters.has_filters === true) {
 
@@ -135,7 +135,7 @@ async function add_products(filters, price_filters) {
 
 // Definerar produkters attributer när sidan för laddar
 async function add_product_attributes() {
-    
+
     const products_response = await fetch("/script/products.json")
     const products_data = await products_response.json()
 
@@ -171,7 +171,7 @@ async function add_product_attributes() {
 
     // Skapar valen för de specificerade attributerna av bilarna
     listOfTypes = [];
-    
+
     // Bil typen
     for (let type of type_data.type) {
         listOfTypes.push(type.type); // få ut namnet på typen
@@ -184,7 +184,7 @@ async function add_product_attributes() {
     document.getElementById("type_input").innerHTML = optionsHTML;
 
     listOffuel = [];
-    
+
     // Drivmedel typen
     for (let fuel of fuel_data.fuel) {
         listOffuel.push(fuel.fuel); // få ut namnet på drivmedel
@@ -316,7 +316,7 @@ function get_product_div(i, products, product_price, product_price_per_week) {
 // Fyllar i popup-divsen med information specifikt om husbilarna
 function get_camper_div(i, products, product_price, product_price_per_week) {
 
-    const camper_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="camper_pop_up"> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> <p> Typ av husbil: ${products[i].type_specific} </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
+    const camper_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="camper_pop_up"> <p> Typ av husbil: ${products[i].type_specific} </p> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
 
 
     return camper_div
@@ -336,12 +336,12 @@ function add_products_to_page(i, products, car_div, camper_div) {
 
         large_cars_box.innerHTML += car_div
 
-    } 
-    
-    else if (products[i].type === "Husbil")  {
+    }
+
+    else if (products[i].type === "Husbil") {
 
         camper_cars_box.innerHTML += camper_div
-    
+
     }
 
 
