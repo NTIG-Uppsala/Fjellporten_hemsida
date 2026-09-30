@@ -313,7 +313,7 @@ function get_product_div(i, products, product_price, product_price_per_week) {
 
 }
 
-// Fyllar i popup-divsen med information specifikt om husbilarna
+// Fyllar i popup-divsen med information specifikt om husbilarna (camper)
 function get_camper_div(i, products, product_price, product_price_per_week) {
 
     const camper_div = `<article class="product_info_boxes" id="${products[i].id}" > <div class="camper_pop_up"> <p> Typ av husbil: ${products[i].type_specific} </p> <p> Växellåda: ${products[i].gearbox} </p> <p> Drivmedel: ${products[i].fuel} </p> <p> Drivning: ${products[i].drive} </p> <p> Säten: ${products[i].seats}st </p> <p> Dörrar: ${products[i].doors}st </p> <p>  Markfrigång: ${products[i].ground_clearance}mm </p> <p> Baggage: ${products[i].luggage} </p> <p> Förbrukning: ${products[i].fuel_consumption} l/mil </p> <p> Pris/dygn: ${product_price} kr </p> <p> Pris/vecka: ${product_price_per_week} kr </p> <p> Självrisk: ${products[i].deductible} kr </p> </div> <div class="${products[i].pricerange}_product_title_container_gradient product_title_container" >  <h3>${products[i].model}</h3> </div> <div class="product_info_boxes_price"> <h4> ${product_price} kr/dygn </h4> </div> </article>`
