@@ -116,9 +116,9 @@ async function add_products(filters, price_filters) {
             // Om produkternas värde är samma som filtrernas så skapas produkten och läggs up på webbplatsen
             if (follows_filters === true) {
 
-                if (Number(products[i].price_per_day) >= Number(price_filters.price_per_day_min)) {
+                if (product_price >= Number(price_filters.price_per_day_min)) {
 
-                    if (Number(products[i].price_per_day) <= Number(price_filters.price_per_day_max)) {
+                    if (product_price <= Number(price_filters.price_per_day_max)) {
 
                         add_products_to_page(i, products, car_div, camper_div, product_price, product_price_per_week)
 
