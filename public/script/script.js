@@ -17,6 +17,24 @@ const price_per_day_max_input = document.getElementById("price_day_max_input")
 let moms_is_activated = true;
 let follows_filters = true;
 
+const toggle = document.getElementById("toggle");
+
+if (localStorage.moms === "true") {
+    toggle.checked = true;
+    // changermoms
+} else if (localStorage.moms === "false") {
+    toggle.checked = false;
+    moms_is_activated = false;
+}
+
+
+toggle.addEventListener("change", () => {
+    if (toggle.checked === true) {
+        localStorage.moms = "true";
+    } else if (toggle.checked === false) {
+        localStorage.moms = "false";
+    }
+});
 // Hämtar information från json filerna
 async function add_products(filters, price_filters) {
 

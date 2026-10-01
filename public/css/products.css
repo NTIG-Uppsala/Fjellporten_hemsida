@@ -457,7 +457,7 @@
         margin-left: 0.8rem;
         bottom: 0;
 
-        background-color: green;
+        background-color: grey;
 
         -webkit-transition: .4s;
         transition: .4s;
@@ -476,7 +476,7 @@
         height: 1.2rem;
         width: 1.2rem;
 
-        right: 0.2rem;
+        right: 1.6rem;
         top: 0.15rem;
 
         position: absolute;
@@ -492,58 +492,20 @@
 
 input:checked+.slider {
 
-        background-color: grey;
+        background-color: green;
 
 }
 
-input:focus+.slider {
 
-        box-shadow: 0 0 1px #2196F3;
-
-}
 
 input:checked+.slider::before {
 
         -webkit-transform: translateX(1.4rem);
-        -ms-transform: translateX(-1.4rem);
-        transform: translateX(-1.4rem);
+        -ms-transform: translateX(1.4rem);
+        transform: translateX(1.4rem);
 
 }
 
-
-.slider .moms_btn_on,
-.moms_btn_off {
-
-        color: white;
-
-        transform: translate(-50%, -50%);
-        font-size: 10px;
-        font-family: Verdana, sans-serif;
-        transform: translate(-50%, -50%);
-
-}
-
-input:checked+.slider .moms_btn_on {
-
-        display: block;
-}
-
-input:checked+.slider .moms_btn_off {
-
-        display: none;
-
-}
-
-.slider.round {
-
-        border-radius: 34px;
-
-}
-
-.slider.round::before {
-
-        border-radius: 50%;
-}
 
 #slider_and_text_container {
 
