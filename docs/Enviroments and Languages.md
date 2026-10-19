@@ -1,4 +1,4 @@
-# Enviroments and Languages
+# Environments and Languages
 
 ## Standardized Development Environment
 
