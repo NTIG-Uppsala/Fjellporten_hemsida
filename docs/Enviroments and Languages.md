@@ -13,13 +13,21 @@
 </ul>
 
 
-## Programming Languages
+## Programming Languages & Frameworks
 
-<ul>
+<ul> Programmming Languages:
 
 <li>HTML-5</li>
 <li>CSS</li>
 <li>JavaScript</li>
+
+</ul>
+
+## Frameworks (end-end):
+
+<ul>
+
+<li>Playwright - (Version 1.63.0)</li>
 
 </ul>
 
