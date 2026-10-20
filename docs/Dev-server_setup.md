@@ -6,9 +6,13 @@
 
     - Mål: Du och **ENDAST DU** kommer in på servern.
 
+
     ```
+    
     ssh root@ntig.dev -p 62104
     ```
+
+    **62104** betyder porten till dev-servern.
 
     <p>Första gången får ni frågan "Are you sure you want to continue connecting?" — svara yes.
     
