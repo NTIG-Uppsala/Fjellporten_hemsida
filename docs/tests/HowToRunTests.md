@@ -11,12 +11,12 @@
 
 <li>While having the project open in VS Code, click on the three dots (Check the image below)</li>
 
-![Test setup](../test_images/three_dots_new_terminal_vscode.png)
+![Test setup](../tests/test_images/three_dots_new_terminal_vscode.png)
 
 
 <li>When you've clicked on the three dots, press "Terminal" and then "New Terminal" as the image below shows</li>
 
-![Test setup](../test_images/new_terminal-vscode.png)
+![Test setup](../tests/test_images/new_terminal-vscode.png)
 
 
 <li>Now a new terminal has appeared. Type this command in the terminal to initialize a new project or adds Playwright to an existing project.</li>
@@ -81,7 +81,7 @@ npx playwright show-report
 
 <p>It should look like this!</p>
 
-![Test setup](../test_images/show-report.png)
+![Test setup](../tests/test_images/show-report.png)
 
 
 ## Running the Example Test in UI Mode
@@ -94,7 +94,7 @@ npx playwright test --ui
 
 <p>It should look like this!</p>
 
-![Test setup](../test_images/playwright_ui_mode.png)
+![Test setup](../tests/test_images/playwright_ui_mode.pngplaywright_ui_mode.png)
 
 See the [detailed guide on UI Mode](https://playwright.dev/docs/test-ui-mode) for watch filters, step details and trace integration.
 
