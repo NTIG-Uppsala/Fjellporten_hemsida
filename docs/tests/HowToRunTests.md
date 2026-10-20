@@ -4,6 +4,8 @@
 
 - Make sure you have installed PlayWright using this guide [Official PlayWright - Installation document](https://playwright.dev/docs/intro) ([2026-10-19 backup archive.org](https://web.archive.org/web/20261019095507/https://playwright.dev/docs/intro))
 
+- You've installed Node.js correctly using this [installation-guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+
 
 ## How to run tests using Playwright
 
