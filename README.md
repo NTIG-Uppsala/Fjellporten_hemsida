@@ -4,6 +4,9 @@
 This project is a car rental website for a fictional company (Fjellporten) based in northern Sweden.
 The website needs to easily and quickly be able to communicate to any prospective customers what cars are available and their price
 
+### Image of Fjellporten's home page
+![An example of Fjellporten's home page](docs/Fjellporten Front Page.png)
+
 For the duration of our work in this project we have been working according to scrum and there may be some reference to this in other documentation
 ## Definition of Done
 * Take pictures of related work before moving a blue post it note
