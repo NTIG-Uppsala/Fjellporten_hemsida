@@ -27,4 +27,4 @@ Guidelines for pushing to prod:
 ## Tests
 [How to run tests](https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/tests/HowToRunTests.md)
 ## Licences
-[Licences](Paste link here)
+[Licences]((https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/Licences.md))
