@@ -25,6 +25,6 @@ Guidelines for pushing to prod:
 ## Local developent enviroment
 [Instructions](Paste link here)
 ## Tests
-[How to run tests]([Paste link here](https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/tests/HowToRunTests.md))
+[How to run tests](https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/tests/HowToRunTests.md)
 ## Licences
 [Licences](Paste link here)
