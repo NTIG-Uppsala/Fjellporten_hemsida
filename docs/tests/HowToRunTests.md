@@ -94,7 +94,7 @@ npx playwright test --ui
 
 <p>It should look like this!</p>
 
-![Test setup](../tests/test_images/playwright_ui_mode.pngplaywright_ui_mode.png)
+![Test setup](../tests/test_images/playwright_ui_mode.png)
 
 See the [detailed guide on UI Mode](https://playwright.dev/docs/test-ui-mode) for watch filters, step details and trace integration.
 
