@@ -23,7 +23,7 @@ Guidelines for pushing to prod:
 [Environments and Languages](https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/Enviroments%20and%20Languages.md#environments-and-languages)
 
 ## Google drive
-Information/guides on how to change product information along with passwords can be found here.
+Information/guides on how to change product information along with passwords can be found here. <br>
 [Bergs Fjellporten](https://drive.google.com/drive/folders/1zH0VNRrlaxCELaQtd0go-EvGvRqz4ANO)
 
 ## Tests
