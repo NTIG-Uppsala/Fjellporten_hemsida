@@ -9,6 +9,7 @@
 <li>Visual Studio Code - (Version 1.142.0)</li>
 <li>Google Chrome - (Version ?)</li>
 <li>Brave - (Version 1.97.59)</li>
+<li>Node.js - (Version v24.20.0)</li>
 
 </ul>
 
