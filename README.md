@@ -25,8 +25,6 @@ Guidelines for pushing to prod:
 ## Google drive
 [Bergs Fjellporten](https://drive.google.com/drive/folders/1zH0VNRrlaxCELaQtd0go-EvGvRqz4ANO)
 
-## Local developent enviroment
-[Instructions](Paste link here)
 ## Tests
 [How to run tests](https://github.com/NTIG-Uppsala/Fjellporten_hemsida/blob/FJ_BU_V2/docs/tests/HowToRunTests.md)
 ## Licences
